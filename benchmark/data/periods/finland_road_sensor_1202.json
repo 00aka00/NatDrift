@@ -1,0 +1,145 @@
+{
+ "domain": "transport",
+ "name": "Road sensor 1202, one row per vehicle",
+ "publisher": "Fintraffic / Digitraffic (Finland)",
+ "page": "https://www.digitraffic.fi/en/road-traffic/lam/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.digitraffic.fi/en/terms-of-service/",
+ "same_season": true,
+ "note": "From Monday 17 January 2022, 16 January 2023, 15 January 2024. Derived: hour and seconds since the previous vehicle in the same lane.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 7,
+ "files": [
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_17.csv",
+   "bytes": 529467,
+   "sha256": "9a6c97d5bfebaa37b9779a8934de5c984b5ea2e5fc126973c39a3b60358a28fb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_18.csv",
+   "bytes": 543495,
+   "sha256": "eaf11ed8807488830098c5a257c6a625e4f1db0ade2856d78efb75a4bd50e6c3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_19.csv",
+   "bytes": 553182,
+   "sha256": "471909d5abf7c8d07b5e2fed2841c16624a82f51678485fc17c4648d4faf4445",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_20.csv",
+   "bytes": 571727,
+   "sha256": "dc1c8dbc1cd22c766533a5cac476e45faddd624c3fc92d037b5de32fc840c497",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_21.csv",
+   "bytes": 649164,
+   "sha256": "c859e2e76b919459c9217fc11eafa4b55d417d933ea4f6f1ac179fcc3bd8caeb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_22.csv",
+   "bytes": 495417,
+   "sha256": "fdd5f93994587e5e23219a4be7c93664f64bec0168168f8de6ff445dce115b64",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_22_23.csv",
+   "bytes": 453740,
+   "sha256": "44128172410e732336f2ba76fd6c8ec5d007a373a830947f400565d4f87fe2d7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_16.csv",
+   "bytes": 572733,
+   "sha256": "4e4baa25785d13878b39d50ae5c3b9b022675e3f6c1745c6218d3b2b6edd9aa7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_17.csv",
+   "bytes": 574539,
+   "sha256": "bdb363dff6fc29770e0e439cc2d82c2229f675bbc7be9467672980738eb6215e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_18.csv",
+   "bytes": 550159,
+   "sha256": "93bddcccc6c5486de9903bab15db7b5d7dfaf9205644065e34c8e978972f1405",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_19.csv",
+   "bytes": 602221,
+   "sha256": "b026f865bbceddcfc0469c8a6104228bdb5354a2792088ee2f94cb230c945b94",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_20.csv",
+   "bytes": 652079,
+   "sha256": "dc6655b4082e857b8ce73a8483e35162151ac0f43e25485f6302135c76fe41d5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_21.csv",
+   "bytes": 540562,
+   "sha256": "baed575487e1d72e0f54baf2c55fff5b87ae44b4369421a3081e9b459e76b169",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_23_22.csv",
+   "bytes": 477076,
+   "sha256": "4f848fdd89ca976afb6811221184db3b260f78a48f4a79c07b19e8e239554eb5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_15.csv",
+   "bytes": 529806,
+   "sha256": "668f937214aff33b63428d90fcf191ca12ebd7ee284e83532bf116f95a3da2b1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_16.csv",
+   "bytes": 543832,
+   "sha256": "df7fe25127cad27023020ed42fd26fb187c4dc3e8949954caa2c7acf7d8f7b9f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_17.csv",
+   "bytes": 507580,
+   "sha256": "372af14aa6e2b6e61f39096588c89f2fce46da112fb7e0573b2c92844ebbeb33",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_18.csv",
+   "bytes": 565520,
+   "sha256": "0cb2e2b14a5f5d4042a56de65bbdd86b095a96ae6cbb9ab6231135c1939ba479",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_19.csv",
+   "bytes": 624234,
+   "sha256": "538d955ab0b868c4e81035d56efa7fa8a22cef93899989814f2a2c93d3e3578f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_20.csv",
+   "bytes": 499971,
+   "sha256": "9fc43ae9d1480b4dda835b3f0cb7ba670a9d8632df5e6bdb6bbd90634bb1f0a6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://tie.digitraffic.fi/api/tms/v1/history/raw/lamraw_1202_24_21.csv",
+   "bytes": 466288,
+   "sha256": "27b2fc10622bc7f0c3be5f48c8d4754ad0ed76d7dcbe4107e7b13ed4f1084963",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "Programa Queimadas, fire detections in Brazil, all satellites",
+ "publisher": "INPE (Brazil)",
+ "page": "https://data.inpe.br/queimadas/dados-abertos/",
+ "licence": "CC BY-SA 4.0",
+ "licence_url": "https://data.inpe.br/queimadas/faq/",
+ "same_season": true,
+ "note": "1 to 11 January of 2023, 2024 and 2025. Dropped: municipality, coordinates, identifiers, and days without rain (the publisher's count was restarted and then grows by one per day, so it encodes the date). A radiative power of 0 means not given.",
+ "area": "environment",
+ "rows": [
+  17067,
+  48000,
+  26971
+ ],
+ "columns": 6,
+ "files": [
+  {
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202301.zip",
+   "bytes": 1872985,
+   "sha256": "72d9ce59a6dc278e9c7777f90714299eea345d125cf2666678e421340017ffea",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202401.csv",
+   "bytes": 24074215,
+   "sha256": "4237031cacf97bd4d988782fe537b48f711d3e42b601fe710182338eeb95d45f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/Brasil/focos_mensal_br_202501.csv",
+   "bytes": 10134994,
+   "sha256": "1c402d13737e8dd39092040cf4b5d553197d48f81c1a043d401c08b04edce479",
+   "date": "2026-12-23"
+  }
+ ]
+}

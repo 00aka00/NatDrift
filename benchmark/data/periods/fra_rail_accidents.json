@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Rail Equipment Accident/Incident Data (Form 54)",
+ "publisher": "US Federal Railroad Administration",
+ "page": "https://data.transportation.gov/Railroads/Rail-Equipment-Accident-Incident-Data/85tf-25kj",
+ "licence": "Public Domain U.S. Government",
+ "licence_url": "https://data.transportation.gov/api/views/metadata/v1/85tf-25kj",
+ "same_season": true,
+ "note": "Seven whole years each: 1997-2003, 2004-2010 and 2012-2018. Several codes exist only since the form of 1997. Causes are cut to their group (two characters), because single causes were added in 2003 and 2011.",
+ "area": "federal",
+ "rows": [
+  25345,
+  25523,
+  17547
+ ],
+ "columns": 25,
+ "files": [
+  {
+   "url": "https://data.transportation.gov/resource/85tf-25kj.csv?$select=date,time,incidentkey,accident_type_code,visibility_code,weather_condition_code,track_type_code,trackclass,train_direction_code,equipment_type_code,equipmentattended,recordedestimatedspeed,accidentcausecode,jointcd,reporting_railroad_class,hazmatcars,temperature,trackdensity,trainspeed,grosstonnage,headendlocomotives,loadedfreightcars,emptyfreightcars,derailedloadedfreightcars,equipmentdamagecost,trackdamagecost,totaldamagecost,totalpersonsinjured&$where=date%20%3E%3D%20'1997-01-01'%20AND%20date%20%3C%20'2004-01-01'&$order=date,incidentkey&$limit=60000",
+   "bytes": 4830364,
+   "sha256": "2f0414da2e8cd2f94e8499074061c105c79ba7706c57e16201568f8b3a4c92d6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.transportation.gov/resource/85tf-25kj.csv?$select=date,time,incidentkey,accident_type_code,visibility_code,weather_condition_code,track_type_code,trackclass,train_direction_code,equipment_type_code,equipmentattended,recordedestimatedspeed,accidentcausecode,jointcd,reporting_railroad_class,hazmatcars,temperature,trackdensity,trainspeed,grosstonnage,headendlocomotives,loadedfreightcars,emptyfreightcars,derailedloadedfreightcars,equipmentdamagecost,trackdamagecost,totaldamagecost,totalpersonsinjured&$where=date%20%3E%3D%20'2004-01-01'%20AND%20date%20%3C%20'2011-01-01'&$order=date,incidentkey&$limit=60000",
+   "bytes": 4860691,
+   "sha256": "7ae9a8a1c536a27c5d31a599fca4adf0e3c0b6342245bca32d1756de870797fb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.transportation.gov/resource/85tf-25kj.csv?$select=date,time,incidentkey,accident_type_code,visibility_code,weather_condition_code,track_type_code,trackclass,train_direction_code,equipment_type_code,equipmentattended,recordedestimatedspeed,accidentcausecode,jointcd,reporting_railroad_class,hazmatcars,temperature,trackdensity,trainspeed,grosstonnage,headendlocomotives,loadedfreightcars,emptyfreightcars,derailedloadedfreightcars,equipmentdamagecost,trackdamagecost,totaldamagecost,totalpersonsinjured&$where=date%20%3E%3D%20'2012-01-01'%20AND%20date%20%3C%20'2019-01-01'&$order=date,incidentkey&$limit=60000",
+   "bytes": 3358459,
+   "sha256": "1f27c816574478427e5b3617691f85e52d16582c6243df492a6f5fb9eae8ba9c",
+   "date": "2026-12-23"
+  }
+ ]
+}

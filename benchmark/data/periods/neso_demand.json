@@ -1,0 +1,55 @@
+{
+ "domain": "energy",
+ "name": "Historic Demand Data, half-hourly",
+ "publisher": "National Energy System Operator (Great Britain)",
+ "page": "https://www.neso.energy/data-portal/historic-demand-data",
+ "licence": "NESO Open Data Licence 1.0",
+ "licence_url": "https://www.neso.energy/data-portal/neso-open-licence",
+ "same_season": true,
+ "note": "2014-2015, 2018-2019, 2023-2024. Dropped: installed capacities (steps in time), cables and columns that are not in all years or hold one value. A demand of 0 MW (7 rows) is missing.",
+ "area": "environment",
+ "rows": [
+  35040,
+  35040,
+  35088
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/b9005225-49d3-40d1-921c-03ee2d83a2ff/download/demanddata_2014.csv",
+   "bytes": 1379848,
+   "sha256": "58fec6fe4cb12866032cc4b128de7d1999c4382796c51289a33a1170d3d934ba",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/cc505e45-65ae-4819-9b90-1fbb06880293/download/demanddata_2015.csv",
+   "bytes": 1380366,
+   "sha256": "da73a3a41b06f9005654cd4230ef9d906f68478463b1caa1773bdf53c97817be",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/fcb12133-0db0-4f27-a4a5-1669fd9f6d33/download/demanddata_2018.csv",
+   "bytes": 1389142,
+   "sha256": "a2e19b4eb4157a190d1e7f2c946ee92c4be2ae196f72d55545c870399d3efb2f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/dd9de980-d724-415a-b344-d8ae11321432/download/demanddata_2019.csv",
+   "bytes": 1554786,
+   "sha256": "0084d546dcdba0af21b7414f1a1b0ab308a9de8460884aa8e550fd0e858b38da",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/bf5ab335-9b40-4ea4-b93a-ab4af7bce003/download/demanddata_2023.csv",
+   "bytes": 1732679,
+   "sha256": "cb6f7b91dd6a5defbdd918e3db440b8e6cec5855ef18a8715bb8e294b50cfa23",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.neso.energy/dataset/8f2fe0af-871c-488d-8bad-960426f24601/resource/f6d02c0f-957b-48cb-82ee-09003f2ba759/download/demanddata_2024.csv",
+   "bytes": 1809707,
+   "sha256": "fa7895b6e9ab5eb1b450949d969cb18ffeb6005359fc71c79c87e1c47e59cac6",
+   "date": "2026-12-23"
+  }
+ ]
+}

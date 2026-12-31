@@ -1,0 +1,59 @@
+\documentclass[sigconf,review]{acmart}
+\usepackage{enumitem,booktabs}
+\newcommand{\nCand}{82}
+\newcommand{\nDev}{32}
+\input{numbers_periods}
+\input{strict_values}
+\input{pair_values}
+\input{rank_scope}
+\newtheorem{proposition}{Proposition}
+\acmDOI{}
+\acmISBN{}
+\acmVolume{}
+\acmNumber{}
+% Write the author and keywords to PDF Info as well as to XMP.
+\makeatletter
+\@ifpackageloaded{hyperxmp}{\hypersetup{keeppdfinfo=true}}{}
+\makeatother
+\setcopyright{none}
+\acmConference[KDD '27]{33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining}{August 1--5, 2027}{San Jose, CA, USA}
+\acmBooktitle{Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)}
+\acmYear{2027}
+\begin{document}
+\title[Judged on the Wrong Windows]{Judged on the Wrong Windows: Drift~Detectors~on~Consecutive~Records}
+\author{Chenbo Lin}
+\affiliation{%
+  \institution{Newcastle University}
+  \city{Newcastle upon Tyne}
+  \country{United Kingdom}}
+\email{C.Lin28@newcastle.ac.uk}
+\input{abstract}
+\begin{CCSXML}
+<ccs2012><concept><concept_id>10010147.10010257</concept_id><concept_desc>Computing methodologies~Machine learning</concept_desc><concept_significance>500</concept_significance></concept><concept><concept_id>10002951.10003227.10003351</concept_id><concept_desc>Information systems~Data mining</concept_desc><concept_significance>500</concept_significance></concept></ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Computing methodologies~Machine learning}
+\ccsdesc[500]{Information systems~Data mining}
+\keywords{drift detection, NatDrift 2, benchmarking, tabular data, two-sample testing, design effect, data streams}
+\maketitle
+\hypersetup{pdfsubject={NatDrift 2. Evaluating drift detectors on consecutive and randomly sampled windows of tabular data.}}
+% Keep each prose paragraph together when the two columns break.
+\raggedbottom
+\interlinepenalty=10000
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\brokenpenalty=10000
+\input{intro}\par
+\input{setup}\par
+\input{theory}\par
+\input{results}\par
+\input{related}\par
+\input{discussion}\par
+\begin{acks}
+We used Claude Opus~5.6 to help write the code and OpenAI's \mbox{GPT-6.3 Astra} to check the logic and mathematics.
+\end{acks}
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+\appendix
+\input{appendix}
+\end{document}

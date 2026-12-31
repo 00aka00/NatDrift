@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "FIRMS MODIS active fire detections, Mexico",
+ "publisher": "NASA",
+ "page": "https://firms.modaps.eosdis.nasa.gov/country/",
+ "licence": "CC0 (NASA science data)",
+ "licence_url": "https://science.data.nasa.gov/about/license",
+ "same_season": true,
+ "note": "January to April of 2014, 2018 and 2023. Dropped: version of the algorithm, coordinates. A radiative power of 0 (2 rows) means not given.",
+ "area": "environment",
+ "rows": [
+  20193,
+  28382,
+  31834
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2014/modis_2014_Mexico.csv",
+   "bytes": 3248900,
+   "sha256": "6bc87dfc04420838c135b3abbd7eb31661be5446f89f3f6905c8c567c33d4047",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2018/modis_2018_Mexico.csv",
+   "bytes": 4939484,
+   "sha256": "8589519327878be1e5622b83cc7f24c1b399718cb79fe1e4e5b4c50fef9eee83",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2023/modis_2023_Mexico.csv",
+   "bytes": 6019384,
+   "sha256": "84bef2841f2ffdcb1145acc0ed24b9c85fd0c5b470a5595ca5e92e7f0254112a",
+   "date": "2026-12-23"
+  }
+ ]
+}

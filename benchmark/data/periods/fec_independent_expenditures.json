@@ -1,0 +1,37 @@
+{
+ "domain": "business and finance",
+ "name": "Independent expenditures, bulk files by election cycle",
+ "publisher": "US Federal Election Commission",
+ "page": "https://www.fec.gov/campaign-finance-data/independent-expenditures-file-description/",
+ "licence": "US federal government work",
+ "licence_url": "https://www.fec.gov/campaign-finance-data/independent-expenditures-file-description/",
+ "same_season": true,
+ "note": "Filings received from 1 January to 8 September of the election years 2012, 2016 and 2022. Amended filings repeat an expenditure.",
+ "area": "federal",
+ "rows": [
+  17488,
+  48000,
+  20654
+ ],
+ "columns": 8,
+ "files": [
+  {
+   "url": "https://www.fec.gov/files/bulk-downloads/2012/independent_expenditure_2012.csv",
+   "bytes": 26951945,
+   "sha256": "e4aea9f18bfb07c94c678ad46ac980cf8932effc8c4531f0e5f0e901969d63f5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.fec.gov/files/bulk-downloads/2016/independent_expenditure_2016.csv",
+   "bytes": 42350280,
+   "sha256": "8a993a0416467adb9f4c9d7b6652a0f0895e2485293c9946a56de0be5693ffac",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.fec.gov/files/bulk-downloads/2022/independent_expenditure_2022.csv",
+   "bytes": 16646736,
+   "sha256": "f1a026a7f7b2d4c1bcfa4abfdefc781de4246ba623a5f094761349163a497b72",
+   "date": "2026-12-23"
+  }
+ ]
+}

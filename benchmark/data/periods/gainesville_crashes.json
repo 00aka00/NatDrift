@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Traffic Crashes",
+ "publisher": "City of Gainesville, Florida (Gainesville Police Department)",
+ "page": "https://data.cityofgainesville.org/d/iecn-3sxx",
+ "licence": "Public Domain",
+ "licence_url": "https://data.cityofgainesville.org/api/views/iecn-3sxx.json",
+ "same_season": true,
+ "note": "Four years each (2011-2014, 2016-2019, 2021-2024) to reach 17,000 rows.",
+ "area": "city",
+ "rows": [
+  20499,
+  25404,
+  17922
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://data.cityofgainesville.org/resource/iecn-3sxx.csv?$select=accident_date,accident_hour_of_day,intersecttype,direction,totalpeopleinvolved,numberofbicyclesinvolved,numberofpedestriansinvolved,totalvehiclesinvolved,numberofmopedsinvolved,numberofmotorcylesinvolved,numberofbusesinvolved,totalfatalities&$where=accident_date%20%3E%3D%20'2011-01-01'%20AND%20accident_date%20%3C%20'2015-01-01'&$order=accident_date,case_number&$limit=48000",
+   "bytes": 1756307,
+   "sha256": "5dee59bddbfd2879ee5bee6ab00b507d4a0c7a534231082adaccc80f5fcf0777",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.cityofgainesville.org/resource/iecn-3sxx.csv?$select=accident_date,accident_hour_of_day,intersecttype,direction,totalpeopleinvolved,numberofbicyclesinvolved,numberofpedestriansinvolved,totalvehiclesinvolved,numberofmopedsinvolved,numberofmotorcylesinvolved,numberofbusesinvolved,totalfatalities&$where=accident_date%20%3E%3D%20'2016-01-01'%20AND%20accident_date%20%3C%20'2020-01-01'&$order=accident_date,case_number&$limit=48000",
+   "bytes": 2226229,
+   "sha256": "b3fd3d98113a5a32152f71de2742581bde7161feaad623b77d24a4a8b2952d6c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.cityofgainesville.org/resource/iecn-3sxx.csv?$select=accident_date,accident_hour_of_day,intersecttype,direction,totalpeopleinvolved,numberofbicyclesinvolved,numberofpedestriansinvolved,totalvehiclesinvolved,numberofmopedsinvolved,numberofmotorcylesinvolved,numberofbusesinvolved,totalfatalities&$where=accident_date%20%3E%3D%20'2021-01-01'%20AND%20accident_date%20%3C%20'2025-01-01'&$order=accident_date,case_number&$limit=48000",
+   "bytes": 1574452,
+   "sha256": "f7ac9fc32b3c631212ab6dc6bf9a5190ab389e83309fc8b8caeb29a92fe5774c",
+   "date": "2026-12-23"
+  }
+ ]
+}

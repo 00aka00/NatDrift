@@ -1,0 +1,55 @@
+{
+ "domain": "industrial sensors",
+ "name": "Quality prediction in a mining process: iron ore flotation plant",
+ "publisher": "OpenML 43311",
+ "page": "https://www.openml.org/d/43311",
+ "licence": "CC0 (as stated on OpenML)",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "same_season": false,
+ "note": "13 days and 6 hours from 10 March, 3 June and 27 August 2017, 20-second values. The time stamp gives only the hour; rows inside an hour keep the order of the file. The log is empty from 16 to 29 March.",
+ "area": "archives",
+ "rows": [
+  26814,
+  48000,
+  48000
+ ],
+ "columns": 22,
+ "files": [
+  {
+   "url": "https://openml.org/data/v1/download/22102136/Quality-Prediction-in-a-Mining-Process.arff",
+   "bytes": 8388608,
+   "sha256": "77cbfb8cf53d1fb942cde4d30531e293a3096f48b0623b7177051a834bafe4bd",
+   "ranges": [
+    [
+     2914,
+     8391522
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22102136/Quality-Prediction-in-a-Mining-Process.arff",
+   "bytes": 16777216,
+   "sha256": "7a2eb864fc8a82c904cab78be7739ad326242c02204a93dedb77c82fee5e347b",
+   "ranges": [
+    [
+     77789513,
+     94566729
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22102136/Quality-Prediction-in-a-Mining-Process.arff",
+   "bytes": 14878951,
+   "sha256": "cdf6878a66a052e5c4a48928c0841f170c95d9dbd2bfb1492d4dbe8a43e713f3",
+   "ranges": [
+    [
+     170364614,
+     185243565
+    ]
+   ],
+   "date": "2026-12-23"
+  }
+ ]
+}

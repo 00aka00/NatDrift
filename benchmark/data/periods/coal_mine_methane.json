@@ -1,0 +1,55 @@
+{
+ "domain": "industrial sensors",
+ "name": "Methane concentration and machine data in a coal mine longwall",
+ "publisher": "Sikora and Wrobel (OpenML 42701)",
+ "page": "https://www.openml.org/d/42701",
+ "licence": "CC0 (as stated on OpenML)",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "same_season": false,
+ "note": "First 48,000 seconds of 2 March, 28 March and 23 April 2014. Only seven weeks: the archive did not serve the later half of the file.",
+ "area": "archives",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://openml.org/data/v1/download/22044589/Methane.arff",
+   "bytes": 8388608,
+   "sha256": "99ca90d207a3c915485e70e257a98759d93d61172c510d84a082906d72a9c7e9",
+   "ranges": [
+    [
+     893,
+     8389501
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22044589/Methane.arff",
+   "bytes": 8388608,
+   "sha256": "59f1a358357f64b3f3599f5d5357d418515f78a13ccae4c3cf47b522cdb67d79",
+   "ranges": [
+    [
+     259578254,
+     267966862
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22044589/Methane.arff",
+   "bytes": 8388608,
+   "sha256": "b5761849264dd90349c49cfbb3d25765d135e3ecf80240a60b2abdf4c1cef39c",
+   "ranges": [
+    [
+     537796875,
+     546185483
+    ]
+   ],
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "311 Service, Information, and Feedback Requests",
+ "publisher": "City of Somerville, Massachusetts",
+ "page": "https://data.somervillema.gov/d/4pyi-uqq6",
+ "licence": "ODbL 1.0",
+ "licence_url": "http://opendatacommons.org/licenses/odbl/1.0/",
+ "same_season": true,
+ "note": "January-May 2016, 2019 and 2023.",
+ "area": "city",
+ "rows": [
+  42871,
+  40153,
+  44973
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://data.somervillema.gov/resource/4pyi-uqq6.csv?$select=date_created,classification,category,type,origin_of_request,most_recent_status,ward,emergency_readiness_and_response_planning,green_space_care_and_maintenance,infrastructure_maintenance_and_repairs,noise_and_activity_disturbances,reliable_service_delivery,navigating_city_services_and_policies,public_space_cleanliness_and_environmental_health,voting_and_election_information&$where=date_created%20%3E%3D%20'2016-01-01'%20AND%20date_created%20%3C%20'2016-06-01'&$order=date_created,id&$limit=48000",
+   "bytes": 6382365,
+   "sha256": "2ae31c07f8df6a96f9ec1ad13296c7c4fa4fbcde8dd2f244fa3d64bc5e634a3c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.somervillema.gov/resource/4pyi-uqq6.csv?$select=date_created,classification,category,type,origin_of_request,most_recent_status,ward,emergency_readiness_and_response_planning,green_space_care_and_maintenance,infrastructure_maintenance_and_repairs,noise_and_activity_disturbances,reliable_service_delivery,navigating_city_services_and_policies,public_space_cleanliness_and_environmental_health,voting_and_election_information&$where=date_created%20%3E%3D%20'2019-01-01'%20AND%20date_created%20%3C%20'2019-06-01'&$order=date_created,id&$limit=48000",
+   "bytes": 5889871,
+   "sha256": "813b509d2bbcbfb0dd133eb1f850600783b13bbe2fbb34d75ad75c5befd4b929",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.somervillema.gov/resource/4pyi-uqq6.csv?$select=date_created,classification,category,type,origin_of_request,most_recent_status,ward,emergency_readiness_and_response_planning,green_space_care_and_maintenance,infrastructure_maintenance_and_repairs,noise_and_activity_disturbances,reliable_service_delivery,navigating_city_services_and_policies,public_space_cleanliness_and_environmental_health,voting_and_election_information&$where=date_created%20%3E%3D%20'2023-01-01'%20AND%20date_created%20%3C%20'2023-06-01'&$order=date_created,id&$limit=48000",
+   "bytes": 6656510,
+   "sha256": "9af1d4072060b08c6877a033b3108f2009d8bd4d342957b0880d769c0784a0d0",
+   "date": "2026-12-23"
+  }
+ ]
+}

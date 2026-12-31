@@ -1,0 +1,37 @@
+{
+ "domain": "business and finance",
+ "name": "SECOP II electronic contracts",
+ "publisher": "Colombia Compra Eficiente",
+ "page": "https://www.datos.gov.co/d/jbjy-vk9h",
+ "licence": "CC BY-SA 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "same_season": true,
+ "note": "Contracts by time of signature from 1 January 2021, 2022, 2024. No supplier names or ids requested. The flag 'has been settled' (liquidaci_n) is left out: it shows the state at the download and so the age of the contract.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 18,
+ "files": [
+  {
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.csv?$select=fecha_de_firma,departamento,orden,sector,rama,entidad_centralizada,codigo_de_categoria_principal,tipo_de_contrato,modalidad_de_contratacion,justificacion_modalidad_de,tipodocproveedor,es_grupo,es_pyme,habilita_pago_adelantado,obligaci_n_ambiental,origen_de_los_recursos,destino_gasto,valor_del_contrato,duraci_n_del_contrato&$where=fecha_de_firma%20%3E%3D%20'2021-01-01'%20AND%20fecha_de_firma%20%3C%20'2021-02-01'&$order=fecha_de_firma,id_contrato&$limit=48000",
+   "bytes": 15375034,
+   "sha256": "179a32320bb79febf7d61c909dbc4645a269add5f48cab5349e5b7b347ba39b9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.csv?$select=fecha_de_firma,departamento,orden,sector,rama,entidad_centralizada,codigo_de_categoria_principal,tipo_de_contrato,modalidad_de_contratacion,justificacion_modalidad_de,tipodocproveedor,es_grupo,es_pyme,habilita_pago_adelantado,obligaci_n_ambiental,origen_de_los_recursos,destino_gasto,valor_del_contrato,duraci_n_del_contrato&$where=fecha_de_firma%20%3E%3D%20'2022-01-01'%20AND%20fecha_de_firma%20%3C%20'2022-02-01'&$order=fecha_de_firma,id_contrato&$limit=48000",
+   "bytes": 15399632,
+   "sha256": "ba4e7b0a5237ffbbe77e22738ca683b2bf75fba4423ce4eaae290103595114a2",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.datos.gov.co/resource/jbjy-vk9h.csv?$select=fecha_de_firma,departamento,orden,sector,rama,entidad_centralizada,codigo_de_categoria_principal,tipo_de_contrato,modalidad_de_contratacion,justificacion_modalidad_de,tipodocproveedor,es_grupo,es_pyme,habilita_pago_adelantado,obligaci_n_ambiental,origen_de_los_recursos,destino_gasto,valor_del_contrato,duraci_n_del_contrato&$where=fecha_de_firma%20%3E%3D%20'2024-01-01'%20AND%20fecha_de_firma%20%3C%20'2024-02-01'&$order=fecha_de_firma,id_contrato&$limit=48000",
+   "bytes": 15141021,
+   "sha256": "dd3690f8e87795239195f5cd4324cf39a8e8326cba15a2120eea4daf3dc72352",
+   "date": "2026-12-23"
+  }
+ ]
+}

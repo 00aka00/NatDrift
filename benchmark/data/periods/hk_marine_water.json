@@ -1,0 +1,145 @@
+{
+ "domain": "air and water quality",
+ "name": "Marine water quality, monthly samples at all stations and depths",
+ "publisher": "Environmental Protection Department, Hong Kong",
+ "page": "https://data.gov.hk/en-data/dataset/hk-epd-marineteam-marine-water-quality-historical-data-en",
+ "licence": "DATA.GOV.HK terms (free reuse with attribution)",
+ "licence_url": "https://data.gov.hk/en/terms-and-conditions",
+ "same_season": true,
+ "note": "2005-2011, 2012-2018, 2019-2025: seven years are needed for 17,000 samples. Values below a detection limit (<x) are x/2. Unionised ammonia below the limit is written 0.001 until 2011, 0 in 2017 and <0.001 in the other years: all set to 0.001. Dropped: Total Inorganic Nitrogen (a sum of other columns).",
+ "area": "environment",
+ "rows": [
+  18288,
+  20191,
+  19232
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2005-en.csv",
+   "bytes": 553157,
+   "sha256": "f513cb25476c8200293e34569bcaf30fd7a38e451462ec9e3e8769be04dd3c42",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2006-en.csv",
+   "bytes": 553034,
+   "sha256": "a0c0aaa43caff0161ab1d6658ae2ab417bb902bf4ab3d6355ba9e4cad831ebae",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2007-en.csv",
+   "bytes": 551103,
+   "sha256": "fb38de7a7ee4aea5e0008300e66168da9830086175c4e2e1dcf6a654ee7dc37e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2008-en.csv",
+   "bytes": 547976,
+   "sha256": "c591033ed6e769ba975fa88d3a07af67342525a604539f6dc130e5a94b3f80e6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2009-en.csv",
+   "bytes": 550927,
+   "sha256": "13f7d92abea5f57d6b8e657a1edf13059c0e38685ea5ece3b395a675601b09d1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2010-en.csv",
+   "bytes": 550416,
+   "sha256": "026101b4594bd1fe1d8486ab93a11022febcd60b7f458f5e07927568871bf75f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2011-en.csv",
+   "bytes": 548091,
+   "sha256": "439fbe5a1cd330c2fc28ca7564bc8685120418417b6d01553f85884626bdf088",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2012-en.csv",
+   "bytes": 606482,
+   "sha256": "09f91fa322cbf84b76560a86fa5f32b8c834574435bae41c2d33646db07a8589",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2013-en.csv",
+   "bytes": 606260,
+   "sha256": "e628427c23c8c48c67935d91f3b57b90553685c7beca54f993576771f1c1a6f6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2014-en.csv",
+   "bytes": 606362,
+   "sha256": "cfab08393ef1017b6c06c5d984fd245fcb5015d5084766860918793863c89703",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2015-en.csv",
+   "bytes": 604540,
+   "sha256": "14002902c9512b6d4a39687ed279fc8fab9f72dbd76e6a9741184fb7423afa1c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2016-en.csv",
+   "bytes": 601838,
+   "sha256": "c23a131c7ed6fc98e1adc18890db5d7d201ade8457f8ca9faaf6a7178d7bbc9e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2017-en.csv",
+   "bytes": 600841,
+   "sha256": "7d15dc1fde0187d592568919f8ffd59fb48645ff4e1dc180ab6fbe75f089fc11",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2018-en.csv",
+   "bytes": 606325,
+   "sha256": "14db4864070ff741b27b0dc4f491551cacc96586a88e5a86871b8a885947a8cd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2019-en.csv",
+   "bytes": 607897,
+   "sha256": "c1361ba1d223041e3c977adb21e01507e9a4cf164c6c955110bfe5c24868882b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2020-en.csv",
+   "bytes": 452225,
+   "sha256": "c6d911b4fdff5aa049ca22144299e448bad3f5b7e369f67d6bd2763a7821ce06",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2021-en.csv",
+   "bytes": 568017,
+   "sha256": "5c178c0ae0fec11e2e42a6866ba670da61ec55074731e7c6084bd875e109802f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2022-en.csv",
+   "bytes": 583876,
+   "sha256": "5d1d68dfd2a99f47c0e3b7b20f1caf933eee31bf438ebaa14c3d8ba5eb4cc087",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2023-en.csv",
+   "bytes": 610658,
+   "sha256": "4d4f13b5290b9e9a8c244a285b71f86bb71a72a07be03adf74218f3dc29d9ef2",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2024-en.csv",
+   "bytes": 618074,
+   "sha256": "d62717a8c501486eaf0f854f165efe1a8c9c515ec0e341bed9ea6f640593b3ba",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cd.epic.epd.gov.hk/marinepsi/en/marinehistorical/marine-historical-2025-en.csv",
+   "bytes": 615378,
+   "sha256": "aea95e986aec10c7f5d962609cb4ffdccc64d5469a48dcbb32549943fef634e4",
+   "date": "2026-12-23"
+  }
+ ]
+}

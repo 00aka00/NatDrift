@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Hourly vehicle counts by lane and class",
+ "publisher": "Kanton Basel-Stadt (Switzerland)",
+ "page": "https://data.bs.ch/explore/dataset/100006/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "One row per hour and lane from 1 January 2024, 2025, 2026 (UTC).",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 15,
+ "files": [
+  {
+   "url": "https://data.bs.ch/api/explore/v2.1/catalog/datasets/100006/exports/csv?select=datetimefrom,sitename,directionname,lanename,valuesedited,total,mr,pw,pw0,lief,lief0,lief_aufl,lw,lw0,sattelzug,bus,andere&where=datetimefrom%3E%3Ddate%272024-01-01%27%20and%20datetimefrom%3Cdate%272024-02-01%27&order_by=datetimefrom,sitecode,lanecode&delimiter=%3B",
+   "bytes": 6855220,
+   "sha256": "b1101c5d42dcde1f7585fa0f8ce913b1e357034c7b648fcbafbab35d94776623",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.bs.ch/api/explore/v2.1/catalog/datasets/100006/exports/csv?select=datetimefrom,sitename,directionname,lanename,valuesedited,total,mr,pw,pw0,lief,lief0,lief_aufl,lw,lw0,sattelzug,bus,andere&where=datetimefrom%3E%3Ddate%272025-01-01%27%20and%20datetimefrom%3Cdate%272025-02-01%27&order_by=datetimefrom,sitecode,lanecode&delimiter=%3B",
+   "bytes": 6742367,
+   "sha256": "4cf01f786f084c03a914d478d7cdf52dda4f67a1d62ac63be907f189df31816a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.bs.ch/api/explore/v2.1/catalog/datasets/100006/exports/csv?select=datetimefrom,sitename,directionname,lanename,valuesedited,total,mr,pw,pw0,lief,lief0,lief_aufl,lw,lw0,sattelzug,bus,andere&where=datetimefrom%3E%3Ddate%272026-01-01%27%20and%20datetimefrom%3Cdate%272026-02-01%27&order_by=datetimefrom,sitecode,lanecode&delimiter=%3B",
+   "bytes": 5792403,
+   "sha256": "8882066fff5f8a41c102262029062d41f13254a689783190c6430149dcf1ff3e",
+   "date": "2026-12-23"
+  }
+ ]
+}

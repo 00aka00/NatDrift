@@ -1,0 +1,25 @@
+{
+ "domain": "public safety",
+ "name": "UCDP Georeferenced Event Dataset (GED) 25.1",
+ "publisher": "Uppsala Conflict Data Program, Uppsala University",
+ "page": "https://ucdp.uu.se/downloads/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://ucdp.uu.se/downloads/",
+ "same_season": true,
+ "note": "Events of organised violence by their first day, five whole years each: 1995-1999, 2005-2009 and 2015-2019.",
+ "area": "federal",
+ "rows": [
+  19197,
+  32517,
+  48000
+ ],
+ "columns": 13,
+ "files": [
+  {
+   "url": "https://ucdp.uu.se/downloads/ged/ged251-csv.zip",
+   "bytes": 29307888,
+   "sha256": "e256f1fb20a579d8b2f910e5bae212f486d3002adaa2e4359ace740c737da05d",
+   "date": "2026-12-23"
+  }
+ ]
+}

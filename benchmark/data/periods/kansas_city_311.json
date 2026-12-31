@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "311 Call Center Service Requests",
+ "publisher": "City of Kansas City, Missouri",
+ "page": "https://data.kcmo.org/d/7at3-sxhp",
+ "licence": "Public Domain",
+ "licence_url": "https://data.kcmo.org/api/views/7at3-sxhp.json",
+ "same_season": true,
+ "note": "January-May 2012, 2015 and 2018. category, type, detail and request_type left out: new coding scheme without a one-to-one key.",
+ "area": "city",
+ "rows": [
+  36621,
+  35267,
+  48000
+ ],
+ "columns": 11,
+ "files": [
+  {
+   "url": "https://data.kcmo.org/resource/7at3-sxhp.csv?$select=creation_date,creation_time,source,department,work_group,status,exceeded_est_timeframe,days_to_close,zip_code,neighborhood,county,council_district,police_district&$where=creation_date%20%3E%3D%20'2012-01-01'%20AND%20creation_date%20%3C%20'2012-06-01'&$order=creation_date,case_id&$limit=60000",
+   "bytes": 5723482,
+   "sha256": "62d75d5ccad054b7a5ada3b5ed6f47fa31c3f335f1c114646a85acf11a34d1ec",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.kcmo.org/resource/7at3-sxhp.csv?$select=creation_date,creation_time,source,department,work_group,status,exceeded_est_timeframe,days_to_close,zip_code,neighborhood,county,council_district,police_district&$where=creation_date%20%3E%3D%20'2015-01-01'%20AND%20creation_date%20%3C%20'2015-06-01'&$order=creation_date,case_id&$limit=60000",
+   "bytes": 5486346,
+   "sha256": "a42b0df5003b78226d8537c2e0d5da1bbe50036193814514e678e7ee3d82c8d0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.kcmo.org/resource/7at3-sxhp.csv?$select=creation_date,creation_time,source,department,work_group,status,exceeded_est_timeframe,days_to_close,zip_code,neighborhood,county,council_district,police_district&$where=creation_date%20%3E%3D%20'2018-01-01'%20AND%20creation_date%20%3C%20'2018-06-01'&$order=creation_date,case_id&$limit=60000",
+   "bytes": 7664911,
+   "sha256": "b62285f01945ca47224c6e76abb962851dee485e38d01db6f1da18042eca002e",
+   "date": "2026-12-23"
+  }
+ ]
+}

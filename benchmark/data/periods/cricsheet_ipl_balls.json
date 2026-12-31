@@ -1,0 +1,25 @@
+{
+ "domain": "sport and other",
+ "name": "Indian Premier League ball-by-ball data",
+ "publisher": "Cricsheet",
+ "page": "https://cricsheet.org/downloads/",
+ "licence": "ODC-By 1.0",
+ "licence_url": "https://cricsheet.org/licensing/",
+ "same_season": true,
+ "note": "One row per ball. Seasons 2008-2010, 2015-2017 and 2022-2024. Players, teams and venues are left out.",
+ "area": "federal",
+ "rows": [
+  41593,
+  41610,
+  48000
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://cricsheet.org/downloads/ipl_csv2.zip",
+   "bytes": 6856404,
+   "sha256": "2c9e5da3d7c64e3e1655a3d30f7667728eadd43f6e6843cdab6fdbd974fb0d23",
+   "date": "2026-12-23"
+  }
+ ]
+}

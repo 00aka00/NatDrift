@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Crime Data from 2020 to 2024",
+ "publisher": "Los Angeles Police Department",
+ "page": "https://data.lacity.org/d/2nrs-mtv8",
+ "licence": "CC0 1.0",
+ "licence_url": "https://data.lacity.org/api/views/2nrs-mtv8.json",
+ "same_season": false,
+ "note": "By day of report.",
+ "area": "events",
+ "rows": [
+  35574,
+  35474,
+  27315
+ ],
+ "columns": 13,
+ "files": [
+  {
+   "url": "https://data.lacity.org/resource/2nrs-mtv8.csv?$select=date_rptd,date_occ,time_occ,area,part_1_2,crm_cd,vict_age,vict_sex,vict_descent,premis_cd,weapon_used_cd,status,lat,lon&$where=date_rptd%20%3E%3D%20'2023-11-16T00:00:00'%20AND%20date_rptd%20%3C%20'2024-01-11T00:00:00'&$order=date_rptd,dr_no&$limit=48000",
+   "bytes": 4311686,
+   "sha256": "707494e7c656f569872e310d55568eb3ee5940b0447b863cd5a177b2d12c6781",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.lacity.org/resource/2nrs-mtv8.csv?$select=date_rptd,date_occ,time_occ,area,part_1_2,crm_cd,vict_age,vict_sex,vict_descent,premis_cd,weapon_used_cd,status,lat,lon&$where=date_rptd%20%3E%3D%20'2024-01-11T00:00:00'%20AND%20date_rptd%20%3C%20'2024-03-07T00:00:00'&$order=date_rptd,dr_no&$limit=48000",
+   "bytes": 4299803,
+   "sha256": "651e9122cc7c9fb834e240c77d5da9d70eefadd8f0e4e63e73b6096a9abc5336",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.lacity.org/resource/2nrs-mtv8.csv?$select=date_rptd,date_occ,time_occ,area,part_1_2,crm_cd,vict_age,vict_sex,vict_descent,premis_cd,weapon_used_cd,status,lat,lon&$where=date_rptd%20%3E%3D%20'2024-03-07T00:00:00'%20AND%20date_rptd%20%3C%20'2024-05-02T00:00:00'&$order=date_rptd,dr_no&$limit=48000",
+   "bytes": 3300793,
+   "sha256": "956b2fe395b6099b736c468bb038d5058ce6416d7eae8da8cca8bbc240e13e8b",
+   "date": "2026-12-25"
+  }
+ ]
+}

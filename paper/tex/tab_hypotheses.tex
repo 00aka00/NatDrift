@@ -1,0 +1,34 @@
+% Numeric entries from code/tables_periods.py. Display labels updated for the manuscript.
+\begin{tabular}{@{}llrlrrrl@{}}
+\toprule
+ & Comparison & \multicolumn{2}{l}{Difference [95\% interval]} & Holm $p$ & Event & Scheduled & Outcome \\
+\midrule
+H1 & divide $-$ unmodified & $+$.017 & [.004, .029] & .010 & $+$.025 & $-$.001 & supported \\
+H2 & drop $-$ unmodified, 16 detectors & $+$.018 & [.007, .030] & .006 & $+$.024 & $+$.007 & supported \\
+H3 & divide on dated blocks \emph{and} random injection & $+$.022 / $-$.021 & [.012, .032] / [$-$.027, $-$.015] & <.001 &  &  & supported \\
+H4 & half agreement $-$ random agreement & $+$.340 & [.256, .426] & <.001 & $+$.354 & $+$.311 & supported \\
+\midrule
+S1 & divide $-$ unmodified, interleaved & $+$.022 & [.012, .032] & .002 & $+$.023 & $+$.020 & supported \\
+S2 & drop $-$ unmodified, interleaved, 12 detectors & $+$.019 & [.009, .031] & .020 & $+$.023 & $+$.011 & supported \\
+S3 & divide $-$ unmodified, no clock columns & $+$.005 & [$-$.010, .020] & 1.000 & $+$.012 & $-$.001 & not resolved \\
+S4 & divide $-$ drop & .000 & [$-$.009, .008] & 1.000 & $+$.003 & $-$.007 & not resolved \\
+S5 & drop $-$ drop by name, 16 detectors & $+$.009 & [.000, .019] & .328 & $+$.010 & $+$.007 & not resolved \\
+S6 & drop $-$ drop at random & $+$.018 & [.007, .031] & .045 & $+$.025 & $+$.004 & supported \\
+S7 & matched reference $-$ unmodified & $+$.018 & [.007, .030] & .029 & $+$.026 & .000 & supported \\
+S8 & 1{,}500 reference rows $-$ unmodified & $+$.020 & [.007, .032] & .045 & $+$.030 & $-$.003 & supported \\
+S9 & both modifications $-$ choice by random injection & $+$.035 & [.013, .059] & .045 & $+$.022 & $+$.063 & supported \\
+S10 & $T^2$ chart $-$ ensemble, unmodified & $+$.035 & [.005, .066] & .174 & $+$.038 & $+$.029 & not resolved \\
+S11 & $T^2$ chart $-$ ensemble, both modifications & $+$.016 & [$-$.010, .044] & .960 & $+$.011 & $+$.027 & not resolved \\
+S12 & $T^2$ chart $-$ on shuffled past rows & $+$.043 & [.023, .066] & .004 & $+$.044 & $+$.041 & supported \\
+S13 & past choice $-$ random-injection choice & $+$.032 & [.009, .057] & .095 & $+$.024 & $+$.049 & not resolved \\
+S14 & gain of divide $\sim$ predicted gain & $+$.436 & [.219, .620] & .003 &  &  & supported \\
+S15 & divide on edited blocks \emph{and} random, dated & $+$.033 / $-$.019 & [.023, .042] / [$-$.025, $-$.013] & <.001 &  &  & supported \\
+S16 & divide $-$ divide by shuffled $D$ & $+$.016 & [.003, .028] & .143 & $+$.025 & $-$.004 & not resolved \\
+S17 & gap between windows $\sim$ predicted gap & $+$.589 & [.385, .748] & <.001 &  &  & supported \\
+S18 & divide $-$ choice by random injection & $-$.007 & [$-$.028, .015] & 1.000 & $-$.006 & $-$.011 & not resolved \\
+\midrule
+E1 & ensemble $-$ choice by injected drift & $-$.002 & [$-$.015, .011] & .747 & $-$.013 & $+$.021 & not confirmed \\
+E2 & ensemble $-$ C2ST-RF & $-$.007 & [$-$.022, .009] & .745 & $-$.013 & $+$.006 & not confirmed \\
+E3 & ensemble $-$ ensemble of injected top five & $-$.013 & [$-$.019, $-$.006] & <.001 & $-$.014 & $-$.010 & reversed \\
+\bottomrule
+\end{tabular}

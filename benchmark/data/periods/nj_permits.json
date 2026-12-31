@@ -1,0 +1,37 @@
+{
+ "domain": "property and permits",
+ "name": "NJ Construction Permit Data",
+ "publisher": "State of New Jersey, Department of Community Affairs",
+ "page": "https://data.nj.gov/d/w9se-dmra",
+ "licence": "Public Domain",
+ "licence_url": "https://data.nj.gov/api/views/w9se-dmra.json",
+ "same_season": true,
+ "note": "Permits of March 2022, 2023 and 2025. status and certcount left out: they count the certificates issued up to the day of the download. The portal removes records after 60 months.",
+ "area": "city",
+ "rows": [
+  46354,
+  43132,
+  35245
+ ],
+ "columns": 21,
+ "files": [
+  {
+   "url": "https://data.nj.gov/resource/w9se-dmra.csv?$select=permitdate,munitype,county,permittypedesc,buildfee,plumbfee,electfee,firefee,dcafee,certfee,elevfee,otherfee,totalfee,cubic,squarefeet,constcost,salegained,rentgained,usegroup,censusdesc,public,storage,sourcedesc&$where=permitdate%20%3E%3D%20'2022-03-01'%20AND%20permitdate%20%3C%20'2022-04-01'&$order=permitdate,pk&$limit=48000",
+   "bytes": 7913466,
+   "sha256": "743a27bd336ecc830ec652f20d3b1000ea7ddc35615aa50eca9c01605012c624",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.nj.gov/resource/w9se-dmra.csv?$select=permitdate,munitype,county,permittypedesc,buildfee,plumbfee,electfee,firefee,dcafee,certfee,elevfee,otherfee,totalfee,cubic,squarefeet,constcost,salegained,rentgained,usegroup,censusdesc,public,storage,sourcedesc&$where=permitdate%20%3E%3D%20'2023-03-01'%20AND%20permitdate%20%3C%20'2023-04-01'&$order=permitdate,pk&$limit=48000",
+   "bytes": 7384072,
+   "sha256": "fd91fa871b891e09e7404ad94180237acad780950575313cb9b32977600222a4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.nj.gov/resource/w9se-dmra.csv?$select=permitdate,munitype,county,permittypedesc,buildfee,plumbfee,electfee,firefee,dcafee,certfee,elevfee,otherfee,totalfee,cubic,squarefeet,constcost,salegained,rentgained,usegroup,censusdesc,public,storage,sourcedesc&$where=permitdate%20%3E%3D%20'2025-03-01'%20AND%20permitdate%20%3C%20'2025-04-01'&$order=permitdate,pk&$limit=48000",
+   "bytes": 6059006,
+   "sha256": "7415295107bad86931a405fe1cbfd551050e6cdb60845c5fcd14003cb88e6435",
+   "date": "2026-12-23"
+  }
+ ]
+}

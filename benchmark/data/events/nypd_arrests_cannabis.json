@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "NYPD Arrests Data (Historic)",
+ "publisher": "New York City Police Department",
+ "page": "https://data.cityofnewyork.us/d/8h9b-rp9u",
+ "licence": "Terms of the city",
+ "licence_url": "https://opendata.cityofnewyork.us/overview/",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  22674,
+  24891,
+  20596
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://data.cityofnewyork.us/resource/8h9b-rp9u.csv?$select=arrest_date,ofns_desc,law_cat_cd,arrest_boro,arrest_precinct,jurisdiction_code,age_group,perp_sex,perp_race,latitude,longitude&$where=arrest_date%20%3E%3D%20'2020-12-09T00:00:00'%20AND%20arrest_date%20%3C%20'2021-02-03T00:00:00'&$order=arrest_date,arrest_key&$limit=48000",
+   "bytes": 2969238,
+   "sha256": "c32053efc9ad294bcbee95bd3529da9880efb1f8a67ee1b371a9f63b3a8278e1",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/8h9b-rp9u.csv?$select=arrest_date,ofns_desc,law_cat_cd,arrest_boro,arrest_precinct,jurisdiction_code,age_group,perp_sex,perp_race,latitude,longitude&$where=arrest_date%20%3E%3D%20'2021-02-03T00:00:00'%20AND%20arrest_date%20%3C%20'2021-03-31T00:00:00'&$order=arrest_date,arrest_key&$limit=48000",
+   "bytes": 3265757,
+   "sha256": "6b6561cf56c7cf5b7eab340e2143f3cc8b1be416ebb481ec3b8b1724f312fae0",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/8h9b-rp9u.csv?$select=arrest_date,ofns_desc,law_cat_cd,arrest_boro,arrest_precinct,jurisdiction_code,age_group,perp_sex,perp_race,latitude,longitude&$where=arrest_date%20%3E%3D%20'2021-03-31T00:00:00'%20AND%20arrest_date%20%3C%20'2021-05-26T00:00:00'&$order=arrest_date,arrest_key&$limit=48000",
+   "bytes": 2711456,
+   "sha256": "a26f483d29322a142b7c73a3551f99fce966a72f8b92b2256e9877552240bf05",
+   "date": "2026-12-25"
+  }
+ ]
+}

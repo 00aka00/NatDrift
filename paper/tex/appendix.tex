@@ -1,0 +1,241 @@
+\setcounter{topnumber}{4}\setcounter{dbltopnumber}{4}\setcounter{totalnumber}{8}
+\renewcommand{\topfraction}{.95}\renewcommand{\dbltopfraction}{.95}\renewcommand{\textfraction}{.04}
+\renewcommand{\floatpagefraction}{.88}\renewcommand{\dblfloatpagefraction}{.80}
+\section{Tables}
+\label{app:tables}
+Table~\ref{tab:periods} lists the \nTab{} tables. Each covers one process over time. The source manifest (\texttt{SOURCES.csv}) records the publisher, licence, file size and checksum. We distribute prepared versions of the main tables.
+
+Of \nCand{} candidates, three lacked sufficient rows or usable columns, one download failed and one licence description was inconsistent. An archive restricted automated access to ten further tables. A script retrieved those files through a different client after the refusal. We excluded all ten from analysis and distribution. Eight contained scheduled records, leaving the collection weighted towards event logs. Giving the two groups equal weight yields a forward AUROC change of \kindsPOne{} for reweighting.
+
+\begin{table*}[p]
+\centering\scriptsize
+\caption{The \nTab{} evaluation tables. Rows are in thousands for $P_1$, $P_2$ and $P_3$. Col.\ and Drop give the number of features and the number removed by the selection rule. Gain is $\operatorname{rms}(D)/\operatorname{mean}(D)$. The last two columns give forward AUROC for the 12-detector ensemble before and after reweighting.}
+\label{tab:periods}
+\setlength{\tabcolsep}{3.5pt}
+\input{tab_periods}
+\end{table*}
+
+\paragraph{Tables with high scores.}
+On \pnSolved{} tables the two-sample ensemble exceeds .9 AUROC in the interleaved split. Potential changes in recording practice remain in four of them. Examples include the number of sources for a conflict report, the method for locating an earthquake, a residual class for power generation and new vehicle categories. Excluding these four leaves \pnNoRecordingTop{} history detectors in the top seven. The correlations of mean ranks with the earlier period comparison and with random windows containing injections are \pnNoRecordingPast{} and \pnNoRecordingUsual. Reweighting changes AUROC by \pnNoRecordingDivide{} \pnNoRecordingDivideCI. Excluding all \pnSolved{} high-scoring tables gives \pnNoSolvedTop, \pnNoSolvedPast, \pnNoSolvedUsual{} and \pnNoSolvedDivide{} \pnNoSolvedDivideCI, respectively. Excluding the \ckCoarseN{} tables with coarse timestamps gives a change of \ckExact{} \ckExactCI.
+
+\paragraph{Privacy and intended use.}
+Publishers de-identified the crash, complaint and inspection records. The prepared data exclude personal names, addresses and coordinates. One crash table includes sex and age group. Linking rare combinations to outside data could expose individuals. The benchmark is intended for comparing detectors. Users must avoid re-identification and comparisons that rank offices or locations.
+
+\section{Planned Tests}
+\label{app:hypotheses}
+\begin{table*}[t]
+\centering\small
+\caption{Primary (H), secondary (S) and earlier-study (E) tests. H3, H4, S1, S2, S13, S15, S17 and E1--E3 use the interleaved split. The other tests use the forward split. For H3 and S15 both effects must have the specified signs. We use the larger component $p$-value, or one if either sign is wrong. S14 and S17 use Spearman correlations. Intervals are pointwise. Holm correction applies within each family.}
+\label{tab:hypotheses}
+\setlength{\tabcolsep}{5pt}
+\input{tab_hypotheses}
+\end{table*}
+Table~\ref{tab:hypotheses} summarises the interleaved and forward tests. All four primary tests and ten of the \nSec{} secondary tests passed the Holm threshold of .05.
+
+\section{Development and Follow-up Analyses}
+\label{app:registration}
+On the \nDev{} development tables we first saw the reversal for reweighting. That observation motivated the model in Section~\ref{sec:theory} and the four-way comparison. A large advantage for one $T^2$ chart shrank after we removed clock features. The primary tests cover feature modifications and within-table rankings.
+
+Tests of mean differences use two-sided paired $t$-tests. The two predictions across tables use Spearman correlations. The event, model-loss and equal-history analyses extend the initial comparisons. We compute the intervals for each time split conditional on its fitted models, windows and edits.
+
+\section{Which Columns to Drop}
+\label{app:drop}
+For methods without explicit feature weights we evaluate feature removal. In the model of Section~\ref{sec:theory} at $a=1$, the signal-to-noise ratio for equal weights on a retained set $K$ is proportional to $\sum_{j\in K}D_j/\sqrt{\sum_{j\in K}D_j^2}$.
+
+\begin{proposition}[Which columns to drop]
+\label{prop:drop}
+Let all $D_j>0$. The best set $K$ holds the $k$ columns with the smallest design effects, for some $k$. If it is better to drop the other columns at $a=1$, it is also better at every $a<1$.
+\end{proposition}
+\begin{proof}
+Write $S=\sum_KD_j$, $Q=\sum_KD_j^2$, $\rho^2=S^2/Q$. Adding a column with design effect $d$ raises $S/\sqrt Q$ if and only if $d(\rho^2-1)<2S$, and removing a member does not raise it if and only if $d(\rho^2+1)\le 2S$. So every member of the best set satisfies the second condition, and any smaller $d$ outside would satisfy the first and should have been a member. For the second claim, adding a set $U$ of columns to $K$ hurts if and only if $1+\sum_{u\in U}D_u^a/\sum_{j\in K}D_j^a<\sqrt{1+\sum_UD_u^2/Q}$. Each term $D_u^a/\sum_{K}D_j^a=1/\sum_{K}(D_j/D_u)^a$ increases in $a$ because $D_j\le D_u$. If the inequality holds at $a=1$, it holds below.
+\end{proof}
+
+\noindent We sort features by increasing $D_j$ and choose the prefix maximising this objective. Under random sampling with equal shift energy across features ($a=0$), retaining $k$ of $p$ features multiplies the model SNR by $\sqrt{k/p}$.
+
+\section{Window Matching and Calibration}
+\label{app:cells}
+Table~\ref{tab:cells} shows how the comparisons change when all four settings use the same available window sizes and every positive window for a dated change draws all its rows from $P_3$. We resample paired differences $\Delta_{\mathrm c}-\Delta_{\mathrm r}$ by table and count signs before rounding. Intervals use the 2.5th and 97.5th percentiles.
+
+\paragraph{Selection before testing.}
+In each equal-history split, we spread the blocks evenly across the eligible part of each stage. The selector compares 18 unedited windows with one edited copy per edit and strength. Both sampling schemes use the same 1,800 records, the same edit assignments and the same random seeds for the edits. We select the method with highest AUROC among those available to both selectors. Ties follow the fixed method order. In the chronological split a third selector uses the first 15 blocks of $P_1$ to fit, the last 15 as reference windows and the 15 fitting blocks of $P_2$ as later windows. We restrict all three selectors to the common candidate set.
+
+\paragraph{Keeping calibration fixed.}
+In Table~\ref{tab:calchecks} we standardise each version of the ensemble using consecutive calibration windows for both test arrangements, then repeat with random calibration for both. The individual-detector comparison uses the 12 original scores and their 12 reweighted counterparts. We compute each AUROC on raw scores, take the paired differences within a table and average over the 12 detectors.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Consecutive minus random gains in AUROC from reweighting. The first two rows in each panel use the same calibration scheme on both sides. The third averages individual changes in AUROC without combining scores.}
+\label{tab:calchecks}
+\setlength{\tabcolsep}{3pt}
+\input{cal_checks}
+\end{table}
+
+\paragraph{Calibration and label coverage.}
+Each calibration estimates means and scales for the 12 scores and a cutoff for their clipped average. With 24 windows, the order statistic at $\lceil .95(24+1)\rceil$ is the maximum. We count strict exceedances. For $m$ eligible calibration blocks we use the loss at rank $\min\{m,\lceil .95(m+1)\rceil\}$ as the cutoff. For the high-loss analysis we require at least 10 eligible calibration windows, at least one eligible window from each test period and at least five windows on each side of the loss threshold. Table~\ref{tab:strictmore} includes a stricter coverage requirement.
+
+\paragraph{Equal review capacity.}
+For a separate retrospective comparison, we rank eligible windows in each completed test batch. A reviewer inspects the top 5\%, rounded to the nearest whole window, with uniform tie breaking in expectation. This gives \chroBudgetN{} reviews in the chronological split and \wholeBudgetN{} in the whole-period split. Recall under random and consecutive calibration is \chroBudgetRand{} and \chroBudgetBlock{} in the chronological split, and \wholeBudgetRand{} and \wholeBudgetBlock{} with whole periods held out. At the same workload, reweighting the consecutively calibrated ensemble changes recall by \chroWeightCapacity{} and \wholeWeightCapacity{}. This comparison ranks a completed batch and uses no online threshold.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Equal histories. We report changes in test AUROC with 95\% intervals. The order control refits the same seven methods. Family differences compare methods with distinct scoring rules. The high-loss rows give the minimum label coverage per window and the number of eligible tables.}
+\label{tab:strictmore}
+\setlength{\tabcolsep}{3.25pt}
+\input{strict_detail}
+\par\smallskip
+\begin{minipage}{.99\columnwidth}\scriptsize
+$^{a}$ Family gap with BBSD omitted on every table.
+$^{b}$ Reweighting after excluding the \ckCoarseN{} tables with coarse timestamps.
+$^{c}$ Summary $T^2$ chart minus the ensemble of 16, with 50\% coverage.
+\end{minipage}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Changes in AUROC of the 12-detector ensemble. The matched comparison uses 100 and 300 rows where available, with no mixing of periods in the positive windows.}
+\label{tab:cells}
+\input{tab_cells}
+\par\smallskip
+\begin{minipage}{.98\columnwidth}\footnotesize
+For Divide in the matched comparison, $\Delta_{\mathrm c}>\Delta_{\mathrm r}$ for both sources on 52 of \nTab{} tables. The stricter condition $\Delta_{\mathrm c}>0>\Delta_{\mathrm r}$ holds for both on 21 tables.
+\end{minipage}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig/tables}
+\caption{Effect of reweighting by table under the original interleaved split. Orange points compare consecutive windows across periods. Blue points compare random windows with and without injected changes. Reweighting improves \nUpReal{} of \nFour{} tables in the first comparison and \nUpUsual{} in the second.}
+\Description{Two panels of vertical stems sorted by height. Most orange dots lie above zero, most blue dots slightly below.}
+\label{fig:tables}
+\end{figure*}
+
+\paragraph{High-loss windows.}
+In the original forward split, \haN{} of \harmTables{} tables with a target support this comparison. The family difference in AUROC is \haHarmfulKinds{} \haHarmfulKindsCI{}. The summary $T^2$ chart scores \haHarmfulChart{} \haHarmfulChartCI{} above the ensemble of \nDet{} (Holm $p=\haHarmfulChartP$). With equal histories, \chroLossN{} tables qualify in the chronological split and \wholeLossN{} in the whole-period split. The corresponding family differences are \chroLossFamilyCI{} and \wholeLossFamilyCI{} (Table~\ref{tab:strictmore}). In the chronological split the chart falls below the ensemble (difference \chroLossChartCI{}). The shorter tests leave fewer windows above the loss threshold and change which tables qualify.
+
+A detector can find more high-loss windows simply by flagging more windows overall. In the chronological split, random calibration yields \chroRandRecall{} recall and flags \chroRandFpr{} of the other windows. Consecutive calibration gives \chroRecall{} and \chroFpr{}, respectively.
+
+\section{Detector Comparisons by Group}
+\label{app:leads}
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Paired differences in AUROC. The first comparison uses family means. The second compares the chart on block means with the two-sample method selected for each table on random windows with injections. The third compares the chart on block summaries with the random forest. We use the forward split for $P_2$ to $P_3$ and the interleaved split for $P_1$ to $P_2$.}
+\label{tab:leads}
+\setlength{\tabcolsep}{9pt}
+\input{tab_leads}
+\end{table*}
+Table~\ref{tab:leads} separates tables with and without clock features. The individual charts have their clearest lead on tables with clock features and a small reference sample. In a separate check on \pnDevN{} eligible development tables, history detectors occupy \pnTopDev{} of the first seven places. The mean ranks on the development and evaluation tables correlate by \pnDevAgree. Restricting target windows to the later half of $P_3$ on the evaluation tables places \pnTopSeason{} history detectors in the top seven.
+
+\paragraph{Within-period detection.}
+Comparing later and earlier windows of $P_2$ gives mean AUROC \psPlaceboHistory{} for history methods and \psPlaceboCommon{} for two-sample methods. In the forward split the summary $T^2$ chart flags more reference windows and more target windows than the random forest (Table~\ref{tab:detectors}).
+
+\section{Changes on a Documented Date}
+\label{app:events}
+
+For the event alarm comparison we use the chronological split and leave the selection stretch unused. The Baton Rouge table supplies 82 complete blocks in $P_2$. We shorten the unused stretch by five blocks there. All tables retain 15 fitting blocks, 24 calibration blocks and 24 test blocks on each side of the event.
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{Mean AUROC for seven history detectors (hist.) and \nDet{} two-sample detectors (com.) around documented events. Event comparisons use the forward split. The first configuration uses all features and $n$ reference rows. The second removes hour and weekday and uses 1,500 reference rows. The final pair of columns uses this second configuration for the earlier interleaved comparison.}
+\label{tab:events}
+\setlength{\tabcolsep}{6pt}
+\input{tab_events}
+\end{table*}
+
+The forward difference in AUROC between history and two-sample methods is \evLead{} \evLeadCI{} and falls to \evLeadLarge{} \evLeadLargeCI{} with a larger reference and clock features removed (Table~\ref{tab:events}). On the chronological split, random calibration flagged \auditEventRandomRef{} of the blocks before the event and \auditEventRandomHit{} after it.
+
+For each event, $P_3$ begins on the documented date and $P_2$ precedes it. Periods are usually eight weeks long. For stay-at-home orders we leave a three-week gap between periods to allow for changes in behaviour before the orders took effect. Sources for the dates are listed in \texttt{notes/event\_dates.md}. Six sources also contributed other years to the development set.
+
+To compare the event with the preceding transition on the same basis, we use the interleaved split for both transitions with all features and $n$ reference rows. The history-minus-two-sample difference increases by \evExcess{} \evExcessCI{} from the earlier transition to the event. Table~\ref{tab:events} shows substantial variation across events. For example, neither family clearly identifies the taxi surcharge in the green taxi records.
+
+\section{Injection Type and Fitting Order}
+\label{app:usual}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Sensitivity to injection type on random windows. The first two columns give rank agreement with consecutive windows across periods when each edit is used alone or omitted. The remaining columns show mean AUROC for that edit alone.}
+\label{tab:injections}
+\setlength{\tabcolsep}{4.5pt}
+\input{tab_injections}
+\end{table}
+
+\paragraph{Type of change.}
+Shuffling a feature within a window preserves its marginal distribution. Most history methods use block summaries that remain unchanged by such a permutation. The MMD variant uses the joint distribution within a block. The random forest also responds strongly to this edit. Swapping columns produces the closest agreement with the period ranking (Table~\ref{tab:injections}). Among tables with and without clock features, agreement is \siAllClockUsual{} and \siAllNoClockUsual{} for random windows with injections, \siAllClockInjected{} and \siAllNoClockInjected{} for consecutive windows with injections, and \siAllClockPast{} and \siAllNoClockPast{} for the earlier period comparison.
+
+\paragraph{Fitting order.}
+The interleaved comparison uses partial shuffling controls for five history methods. Ordered fitting raises mean AUROC by \ysOrderedConsecutive{} for consecutive dated windows and lowers it by \ysOrderedUsualAbs{} for random injections. For the summary $T^2$ chart, KS and Wasserstein methods we retain the centre estimated on ordered blocks and change how variation is estimated. For the nearest-block and MMD methods we change the blocks used for comparison. Among the resulting 21 methods (five history and \nDet{} two-sample methods), the ranking from the shuffled variants tested on random windows with injections correlates by \pnMatched{} with the ranking on the original consecutive-window period comparison restricted to these methods. Table~\ref{tab:detectors} reports the forward AUROCs for these five controls.
+
+\section{Detectors and Modifications}
+\label{app:settings}
+
+\begin{table*}[tp]
+\centering\footnotesize
+\caption{Mean AUROC in the original splits, with alarm rates in per cent. Late uses the later half of $P_3$, Large uses 1,500 reference rows, and High loss uses prediction loss as the target. Shuffled gives the five partial controls for fitting order. Alarm rates use the unmodified detectors and a nominal 5\% cutoff. The two rightmost columns use the interleaved split. BBSD uses \harmTables{} tables. Dashes mark entries not reported here.}
+\label{tab:detectors}
+\setlength{\tabcolsep}{5.2pt}
+\input{overview}
+\end{table*}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{AUROC changes for the 12-detector ensemble. The forward column uses consecutive windows from different periods. The other columns use the interleaved split. Four modifications were evaluated in all four combinations.}
+\label{tab:repairs}
+\setlength{\tabcolsep}{3pt}
+\input{tab_repairs}
+\end{table}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Mean AUROC change from reweighting by group and window length. Intervals are over tables.}
+\label{tab:splits}
+\setlength{\tabcolsep}{4pt}
+\input{tab_splits}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/repairs}
+\caption{Mean AUROC changes for each modification on consecutive windows in the forward split and random windows with injections in the interleaved split. Bars show 95\% intervals.}
+\Description{Dot plot with two dots for each of thirteen modifications.}
+\label{fig:repairs}
+\end{figure}
+
+\paragraph{Detector settings.}
+Distance-based detectors use standardised numeric variables and one-hot encodings for categories. We fill missing numeric entries with reference medians. MMD averages RBF kernels at .25, 1 and 4 times the median squared distance. The nearest-neighbour test uses $k=5$. The random forest uses 60 trees and out-of-bag scores. Boosted trees use 40 rounds, eight leaves and three-fold cross-fitting.
+
+\paragraph{Where reweighting helps.}
+The 12-detector ensemble gains more than .02 AUROC on \nHelped{} tables and loses more than .02 on \nHurt{} (largest loss \worstDivide). On the \ckWeatherN{} weather and ocean tables the mean difference is \ckWeather{} \ckWeatherCI. Longer windows show larger gains on average. Reweighting raises both forward alarm rates, from \alFwdNoneFalse{} to \alFwdDivideFalse{} in the reference period and from \alFwdNoneDetected{} to \alFwdDivideDetected{} in the target period. For high-loss windows the change in AUROC is \harmHarmful{} \harmHarmfulCI{} (Holm $p=\harmHarmfulP$). The change in rank correlation with loss is \harmRank{} \harmRankCI.
+
+\paragraph{Other modifications.}
+The selection rule removes \ckDropped{} features, including \ckDroppedClock{} clock features. Removing the same number of randomly chosen features performs worse (S6). Three alternatives with similar mean gains to reweighting are retaining stable combinations of features, matching the reference on clock values (S7) and increasing the reference size (S8). On the earlier period comparison, the AUROC changes for reweighting and feature removal are \secondDivide{} \secondDivideCI{} and \secondRule{} \secondRuleCI, respectively.
+
+\paragraph{Within-period variation.}
+The unmodified ensemble distinguishes the later half of $P_2$ from the earlier half with AUROC \ckPlaceboNone{} (\ckPlaceboDivide{} after reweighting). Comparing the same reference windows with the later half of $P_3$ gives a higher AUROC than comparing them with the earlier half (\ysLaterNone{} versus \ysLaterEarly). The split uses row order, so it only approximates seasonal alignment. Reweighting changes the later-half result by \pnSeasonDivide{} \pnSeasonDivideCI.
+
+\paragraph{Large reference sample.}
+With 1,500 reference rows the 12-detector ensemble scores \largeScore{} before and \largeScoreDivide{} after reweighting. The change is \largeForwardDivideEvent{} \largeForwardDivideEventCI{} on event logs and \largeForwardDivideScheduled{} \largeForwardDivideScheduledCI{} on scheduled records. Together, a larger reference and reweighting improve on the original small-reference ensemble by \largeTotal{} \largeTotalCI. The difference between the summary $T^2$ chart and the modified ensemble is \largeChart{} \largeChartCI.
+
+\paragraph{Injected changes.}
+For noise we perturb half the numeric features with standard deviations of .25, .5 or one reference standard deviation. We shift a third of the numeric features by .1, .25 or .5 reference standard deviations, or scale them by 1.1, 1.3 or 1.6. Shuffling permutes values within 15\%, 34\% or 60\% of features. Swapping exchanges two features of the same type in 10\%, 30\% or 100\% of records. To simulate missing entries we replace 5\%, 15\% or 40\% of entries in a third of the features with the reference median. We redraw the affected features for each window.
+
+\paragraph{Estimating design effects.}
+We estimate $D$ on disjoint blocks of 100 fitting rows, clipping numeric values at the .5th and 99.5th percentiles. For a categorical feature we sum variances over its level indicators. We use the resulting estimates at all three window lengths, with a floor of one tenth of the median $D$ for reweighting. For the predictions in Table~\ref{tab:model} we apply the same floor to the finite estimates and compute both summaries from the fitting blocks alone.
+
+\balance
+For KS and $\chi^2$ tests we rescale $-\log p$. For PSI, Jensen--Shannon divergence and mean shift we rescale the statistic. Wasserstein distances and the features used by MMD, energy distance, nearest neighbours, PCA error, correlation shift and logistic C2ST receive a factor of $D^{-1/2}$.
+
+\section{Earlier Results on Detector Selection}
+\label{app:earlier}
+An earlier comparison of 63 tables with random windows and \nDev{} ordered development tables favoured combining \nDet{} scores over selection by injections. In the present study, E1 and E2 give inconclusive comparisons with the selected detector and with the random forest. E3 reverses direction. The full ensemble scores below the ensemble of the five methods selected by injection (Table~\ref{tab:hypotheses}).
+
+\section{Release and Maintenance}
+\label{app:release}
+\paragraph{Data and interface.}
+The archive includes all three periods, gap indicators, clock features and available targets. From the code directory, \texttt{python strict\_report.py} reconstructs the chronological results from saved window scores. Adding \texttt{--frozen} reconstructs the whole-period comparison. The two runners also save row indices for each stage. The companion scripts \texttt{paired.py} and \texttt{rank\_scope.py} in \texttt{analysis/} compute the paired contrasts and the two measures of rank agreement.
+
+For the original splits, \texttt{python bench.py --test} runs a detector and a feature selection example. A custom detector returns one score per window, with larger values indicating more change. The cache key includes the method source, data, benchmark code and software versions. Use \texttt{--cache-tag} for external weights or configuration and \texttt{--refresh} to force a rerun.
+
+Of the \evN{} additional event tables we include seven prepared tables under open licences. For the others we provide the scores and loading code. We include 19 of the \nDev{} development tables and instructions for obtaining the rest.
+
+\paragraph{Maintenance.}
+Each release fixes the tables, window definitions and seeds. We will document corrections and recompute affected results with each new version.
+For questions about the release, contact \href{mailto:C.Lin28@newcastle.ac.uk}{C.Lin28@newcastle.ac.uk}.

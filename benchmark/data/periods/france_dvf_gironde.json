@@ -1,0 +1,37 @@
+{
+ "domain": "property and permits",
+ "name": "Property sales (DVF), Gironde",
+ "publisher": "Etalab and DGFiP (France)",
+ "page": "https://www.data.gouv.fr/fr/datasets/demandes-de-valeurs-foncieres-geolocalisees/",
+ "licence": "Licence Ouverte 2.0",
+ "licence_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+ "same_season": true,
+ "note": "Sales of 2021, 2023, 2025. The first line of every sale (a sale has one line per parcel or building part). Random order inside a day.",
+ "area": "world",
+ "rows": [
+  46522,
+  33566,
+  33608
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/departements/33.csv.gz",
+   "bytes": 3255430,
+   "sha256": "e4b4a95d474e0b0b4ae8b025ac9b1451d01a17bfd9cb496154f0c76992518b7e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/departements/33.csv.gz",
+   "bytes": 2511818,
+   "sha256": "f7f783a823dc1300e5e8495605e969fece9e11e96944d322c14674ef3ec02e30",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/departements/33.csv.gz",
+   "bytes": 2580124,
+   "sha256": "e1a50b26105c60225ba66b7d49eba939ee5d67e25903f2dee29959230f658661",
+   "date": "2026-12-23"
+  }
+ ]
+}

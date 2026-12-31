@@ -1,0 +1,196 @@
+table,set,contrast,columns,kept,clock_columns,predicted_gain,past_blocks,sizes,dropped,largest_kept
+air_italy,development,forward,11,10,0,1.082,6,50,AH 66.2,T 32.5; PT08.S5(O3) 26.6
+appliances,development,forward,24,24,0,1.000,12,50/100,,Tdewpoint 105.1; RH_4 104.0
+appliances,development,now,24,24,0,1.000,12,50,,T9 108.3; T3 105.0
+austin_animals,development,forward,6,6,1,1.000,6,50/100,,animal_type 2.9; breed 2.7
+austin_animals,development,now,6,6,1,1.000,12,50,,animal_type 2.4; hour* 2.2
+avocado,development,forward,10,8,0,1.054,12,50/100,XLarge Bags 0.7; type 0.6,Large Bags 0.3; region 0.2
+avocado,development,now,10,10,0,1.000,12,50,,type 0.5; XLarge Bags 0.3
+bank,development,forward,10,7,0,1.123,36,50/100/300,campaign 15.1; age 13.3; balance 5.0,marital 2.9; loan 1.9
+bank,development,now,10,6,0,1.333,36,50/100,contact 90.5; housing 29.3; campaign 15.8; age 10.8,loan 4.4; balance 4.3
+bike,development,forward,11,11,6,1.000,18,50/100,,mnth* 98.8; season* 96.6
+bike,development,now,11,11,6,1.000,24,50/100,,season* 103.4; mnth* 94.2
+br_crime,development,forward,7,6,1,1.500,30,50/100/300,hour* 25.2,new_zip 3.7; council 3.1
+br_crime,development,now,7,6,1,1.419,36,50/100,hour* 24.9,new_zip 4.7; council 3.4
+chi_crash,development,forward,25,19,3,1.729,42,50/100/300,crash_month* 102.4; crash_day_of_week* 88.0; roadway_surface_cond 46.3; weather_condition 43.4; crash_hour* 36.1; lighting_condition 35.2,injuries_no_indication 2.5; road_defect 2.4
+chi_crash,development,now,25,19,3,1.817,48,50/100/300,crash_month* 102.1; crash_day_of_week* 89.5; crash_hour* 39.1; roadway_surface_cond 38.2; weather_condition 35.1; lighting_condition 34.0,report_type 1.8; num_units 1.6
+chi_crime,development,forward,7,6,1,2.068,42,50/100/300,hour* 81.9,primary_type 2.4; location_description 2.3
+chi_crime,development,now,7,6,1,1.952,48,50/100/300,hour* 89.0,location_description 3.2; primary_type 3.1
+electricity,development,forward,3,3,1,1.000,36,50/100/300,,nswprice 41.3; nswdemand 12.5
+electricity,development,now,3,3,1,1.000,36,50/100,,nswprice 38.7; nswdemand 23.4
+fars,development,forward,21,17,3,2.411,72,50/100/300,MONTH* 99.8; DAY_WEEK* 50.6; WEATHER 6.3; LGT_COND 4.4,HOUR* 2.4; PEDS 2.0
+fars,development,now,21,17,3,2.396,72,50/100/300,MONTH* 99.8; DAY_WEEK* 52.4; WEATHER 7.4; LGT_COND 4.4,HOUR* 2.2; PEDS 2.0
+household,development,forward,7,7,1,1.000,120,50/100/300,,hour* 88.7; Voltage 77.7
+household,development,now,7,7,1,1.000,120,50/100/300,,hour* 89.5; Voltage 75.7
+kc_houses,development,forward,15,15,0,1.000,36,50/100/300,,yr_built 1.6; sqft_lot15 1.4
+kc_houses,development,now,15,15,0,1.000,36,50/100,,sqft_lot 1.2; sqft_living 1.2
+kick,development,forward,24,23,0,1.336,84,50/100/300,Auction 19.3,MMRAcquisitionAuctionCleanPrice 4.3; MMRAcquisitionAuctionAveragePrice 4.3
+kick,development,now,24,18,0,1.040,84,50/100/300,Auction 19.2; MMRCurrentRetailAveragePrice 18.5; MMRCurrentRetailCleanPrice 16.1; IsOnlineSale 15.3; MMRAcquisitionRetailAveragePrice 11.8; MMRAcquisitonRetailCleanPrice 10.3,VehOdo 6.5; Model 5.8
+la_crime,development,forward,8,7,1,2.212,42,50/100/300,hour* 73.0,vict_age 2.3; vict_sex 1.9
+la_crime,development,now,8,7,1,2.199,48,50/100/300,hour* 63.8,premis_desc 2.2; vict_age 1.9
+moco_stops,development,forward,16,14,1,1.654,42,50/100/300,hour* 68.7; arrest_type 23.7,charge 7.5; vehicle_type 7.3
+moco_stops,development,now,16,14,1,1.714,48,50/100/300,hour* 71.3; arrest_type 19.3,property_damage 8.4; subagency 7.3
+nba,development,forward,8,6,2,1.606,24,50/100,seasongame* 76.3; is_playoffs* 34.5,win_equiv 2.4; opp_elo_i 2.4
+nba,development,now,8,6,2,1.500,24,50/100,seasongame* 100.2; is_playoffs* 76.5,elo_i 3.2; opp_elo_i 2.9
+news,development,forward,57,43,8,1.860,30,50/100/300,kw_max_max 103.3; kw_avg_max 69.6; weekday_is_wednesday* 48.0; weekday_is_thursday* 45.5; weekday_is_monday* 41.4; weekday_is_tuesday* 39.5; is_weekend* 34.6; weekday_is_friday* 33.0; kw_avg_avg 23.2; weekday_is_sunday* 18.8; weekday_is_saturday* 16.6; kw_max_avg 8.2; kw_min_avg 6.3; kw_min_max 5.0,avg_positive_polarity 2.6; LDA_01 2.4
+news,development,now,57,43,8,1.831,36,50/100,kw_max_max 102.6; kw_avg_max 58.3; weekday_is_wednesday* 48.8; weekday_is_thursday* 45.9; weekday_is_monday* 44.9; weekday_is_tuesday* 36.6; weekday_is_friday* 34.0; is_weekend* 33.7; kw_avg_avg 21.3; weekday_is_sunday* 18.4; weekday_is_saturday* 18.3; kw_avg_min 8.4; kw_max_avg 8.2; kw_min_avg 5.3,num_hrefs 2.7; self_reference_avg_sharess 2.4
+nyc_crash,development,forward,9,8,1,2.302,42,50/100/300,hour* 57.5,number_of_pedestrians_injured 2.2; contributing_factor_vehicle_1 1.5
+nyc_crash,development,now,9,8,1,2.309,48,50/100/300,hour* 56.3,number_of_pedestrians_injured 2.1; number_of_cyclist_injured 1.4
+occupancy,development,forward,5,5,0,1.000,18,50/100,,HumidityRatio 103.5; Temperature 103.4
+occupancy,development,now,5,5,0,1.000,18,50/100,,Temperature 102.6; HumidityRatio 102.3
+powerlifting,development,forward,10,10,0,1.000,30,50/100/300,,event 75.9; division 62.3
+powerlifting,development,now,10,10,0,1.000,30,50/100,,event 78.0; division 55.4
+seattle_permits,development,forward,10,10,0,1.000,12,50/100,,housingunitsremoved 3.0; permittypedesc 2.9
+seattle_permits,development,now,10,8,0,1.030,12,50,housingunitsadded 4.6; housingunits 4.2,permittypedesc 2.0; housingunitsremoved 1.7
+sf_fire,development,forward,13,12,1,1.044,12,50/100,hour* 3.9,ems_units 1.7; suppression_units 1.7
+sf_fire,development,now,13,12,1,1.067,18,50,hour* 4.4,ems_units 1.9; ems_personnel 1.8
+steel,development,forward,9,9,3,1.000,18,50/100,,WeekStatus* 78.6; Day_of_week* 67.7
+steel,development,now,9,7,3,1.043,24,50/100,WeekStatus* 82.2; Day_of_week* 62.0,Lagging_Current_Reactive.Power_kVarh 26.6; Leading_Current_Power_Factor 19.3
+storms,development,forward,7,7,2,1.000,120,50/100/300,,MONTH_NAME* 100.1; CZ_TYPE 57.9
+storms,development,now,7,7,2,1.000,120,50/100/300,,MONTH_NAME* 99.8; CZ_TYPE 54.3
+taxi,development,forward,12,11,1,2.100,120,50/100/300,hour* 99.1,trip_type 6.9; RatecodeID 6.9
+taxi,development,now,12,11,1,2.355,120,50/100/300,hour* 100.8,minutes 4.9; fare_amount 4.1
+tetouan,development,forward,7,6,0,1.035,18,50/100,Wind Speed 97.1,Temperature 48.2; Humidity 41.2
+tetouan,development,now,7,7,0,1.000,24,50/100,,Wind Speed 98.7; Humidity 67.9
+traffic,development,forward,7,5,1,1.017,18,50/100,temp 87.2; rain_1h 49.7,clouds_all 24.2; weather_main 15.5
+traffic,development,now,7,6,1,1.153,24,50/100,temp 93.7,clouds_all 33.6; weather_main 16.8
+turbine,development,forward,10,8,0,1.093,18,50/100,AT 88.3; AP 72.7,AFDP 35.5; TEY 20.5
+turbine,development,now,10,8,0,1.143,18,50/100,AP 79.6; AT 77.7,AFDP 22.5; TAT 21.6
+vt_stops,development,forward,7,6,1,1.399,120,50/100/300,hour* 15.3,citation_issued 2.7; warning_issued 2.5
+vt_stops,development,now,7,6,1,1.236,120,50/100/300,hour* 12.7,citation_issued 3.5; warning_issued 3.1
+wildlife,development,forward,8,7,2,1.966,24,50/100,incident_month* 56.5,time_of_day* 3.6; num_engs 2.7
+wildlife,development,now,8,6,2,1.490,24,50/100,incident_month* 72.7; time_of_day* 13.7,phase_of_flt 5.8; species_id 5.5
+australia_austender_contracts,registered,forward,11,8,0,1.208,120,50/100/300,Agency Name 44.5; Division 30.0; Office Postcode 16.6,Supplier ABN Exempt 7.3; Supplier Country 6.2
+australia_austender_contracts,registered,now,11,9,0,1.111,120,50/100/300,Agency Name 49.4; Division 31.6,Office Postcode 16.5; Supplier ABN Exempt 12.3
+barcelona_iris_requests,registered,forward,6,5,0,1.120,120,50/100/300,days_open 8.8,ELEMENT 2.6; DETALL 2.5
+barcelona_iris_requests,registered,now,6,5,0,1.068,120,50/100/300,days_open 8.5,DETALL 2.8; AREA 2.8
+basel_road_traffic_counts,registered,forward,15,11,0,1.097,120,50/100/300,lief 36.3; lw 33.3; pw 29.2; mr 28.3,bus 7.0; sattelzug 5.8
+basel_road_traffic_counts,registered,now,15,11,0,1.061,120,50/100/300,lief 37.0; pw 35.9; lw 32.3; mr 28.1,bus 8.9; lw0 6.9
+beutenberg_weather_jena,registered,forward,20,20,0,1.000,120,50/100/300,,value_0 97.9; value_6 91.7
+beutenberg_weather_jena,registered,now,20,20,0,1.000,120,50/100/300,,value_6 98.1; value_9 98.1
+boston_fire,registered,forward,8,7,1,1.505,102,50/100/300,hour* 13.9,property_use 2.4; neighborhood 1.6
+boston_fire,registered,now,8,7,1,1.404,108,50/100/300,hour* 9.1,property_use 1.8; neighborhood 1.3
+buffalo_parking,registered,forward,6,5,1,1.339,102,50/100/300,hour* 59.8,police_district 10.4; council_district 10.0
+buffalo_parking,registered,now,6,5,1,1.335,102,50/100/300,hour* 63.6,police_district 11.5; council_district 9.8
+calgary_building_permits,registered,forward,12,12,0,1.000,90,50/100/300,,estprojectcost 4.0; housingunits 3.7
+calgary_building_permits,registered,now,12,12,0,1.000,90,50/100/300,,housingunits 3.9; permittype 2.7
+cfpb_complaints,registered,forward,7,4,1,1.527,120,50/100/300,hour* 77.7; Submitted via 14.5; Product 5.2,State 1.7; Company response to consumer 1.5
+cfpb_complaints,registered,now,7,4,1,1.474,120,50/100/300,hour* 75.1; Submitted via 16.2; Product 6.2,State 1.9; days_to_company 1.8
+cincinnati_fleet,registered,forward,14,14,0,1.000,102,50/100/300,,loc_work_order_loc_name 3.2; dept_equip_dept_name 3.0
+cincinnati_fleet,registered,now,14,14,0,1.000,108,50/100/300,,downtime_hrs_shop 2.6; loc_work_order_loc_name 2.4
+clickstream_clothing_shop,registered,forward,9,6,1,1.344,78,50/100/300,order* 32.8; country 25.0; page 1 (main category) 5.2,page 2.8; model photography 1.9
+clickstream_clothing_shop,registered,now,9,7,1,1.313,84,50/100/300,order* 30.3; country 26.0,page 1 (main category) 4.9; page 3.1
+coal_mine_methane,registered,forward,19,19,0,1.000,120,50/100/300,,RH1712 100.7; CM861 99.7
+coal_mine_methane,registered,now,19,19,0,1.000,120,50/100/300,,CM861 100.8; P_864 100.8
+colombia_secop2_contracts,registered,forward,18,17,1,1.771,120,50/100/300,hour* 86.9,orden 13.0; destino_gasto 9.5
+colombia_secop2_contracts,registered,now,18,17,1,1.968,120,50/100/300,hour* 93.3,orden 11.0; destino_gasto 9.2
+connecticut_sales,registered,forward,5,5,0,1.000,96,50/100/300,,nonusecode 1.5; assessedvalue 1.5
+connecticut_sales,registered,now,5,5,0,1.000,96,50/100/300,,salesratio 2.9; assessedvalue 2.4
+cricsheet_ipl_balls,registered,forward,9,7,3,1.884,102,50/100/300,innings* 43.9; over* 5.0,runs_off_bat 1.8; wides 1.1
+cricsheet_ipl_balls,registered,now,9,7,3,1.850,102,50/100/300,innings* 41.7; over* 5.2,runs_off_bat 1.9; extras 1.1
+cwfis_hotspots,registered,forward,24,24,1,1.000,84,50/100/300,,temp 75.8; sensor 67.3
+cwfis_hotspots,registered,now,24,24,1,1.000,84,50/100/300,,temp 74.4; hour* 72.8
+dc_parking,registered,forward,6,4,1,1.535,120,50/100/300,hour* 91.7; VIOLATION_CODE 10.9,FINE_AMOUNT 4.9; PENALTY_1 3.9
+dc_parking,registered,now,6,5,1,1.468,120,50/100/300,hour* 93.0,ISSUING_AGENCY_SHORT 11.5; VIOLATION_CODE 10.4
+delaware_wells,registered,forward,21,21,0,1.000,48,50/100/300,,proposeddrillmethod 6.9; groutmaterial 6.7
+delaware_wells,registered,now,21,21,0,1.000,48,50/100/300,,proposeddrillmethod 5.5; welltype 4.9
+denver_crashes,registered,forward,11,6,0,1.193,120,50/100/300,road_condi 30.5; bicycle_in 11.8; pedestrian 9.5; light_cond 8.1; road_locat 3.8,tu1_travel 1.6; tu2_travel 1.6
+denver_crashes,registered,now,11,11,0,1.000,120,50/100/300,,bicycle_in 42.5; pedestrian 37.2
+eccc_vancouver,registered,forward,7,7,0,1.000,42,50/100/300,,DEW_POINT_TEMP 81.9; TEMP 77.7
+eccc_vancouver,registered,now,7,7,0,1.000,42,50/100/300,,DEW_POINT_TEMP 85.5; TEMP 81.8
+energinet_settlement,registered,forward,24,23,0,1.017,42,50/100/300,OffshoreWindGe100MW_MWh 56.8,CentralPowerMWh 35.5; ExchangeGE_MWh 32.9
+energinet_settlement,registered,now,24,23,0,1.000,42,50/100/300,OffshoreWindGe100MW_MWh 62.7,CentralPowerMWh 51.2; ExchangeSE_MWh 40.4
+fcc_complaints,registered,forward,6,4,2,1.241,120,50/100/300,hour_created* 61.6; hour_of_issue* 18.6,issue 5.2; method 3.4
+fcc_complaints,registered,now,6,5,2,1.183,120,50/100/300,hour_created* 63.2,hour_of_issue* 16.2; issue 7.8
+fda_510k,registered,forward,9,9,0,1.000,42,50/100/300,,review_days 1.7; COUNTRY_CODE 1.4
+fda_510k,registered,now,9,8,0,1.085,48,50/100/300,review_days 4.2,THIRDPARTY 1.8; CLASSADVISECOMM 1.3
+fdic_bank_financials,registered,forward,19,19,0,1.000,66,50/100/300,,EEFFR 1.1; NCLNLSR 1.0
+fdic_bank_financials,registered,now,19,19,0,1.000,66,50/100/300,,NIMY 1.3; LNAG 1.3
+fec_independent_expenditures,registered,forward,7,7,0,1.000,120,50/100/300,,ele_type 72.7; can_office 52.7
+fec_independent_expenditures,registered,now,7,7,0,1.000,120,50/100/300,,ele_type 69.5; can_office 63.2
+finland_road_sensor_1202,registered,forward,7,5,1,1.516,120,50/100/300,hour* 99.5; gap_s 29.2,speed_kmh 5.7; length_m 4.5
+finland_road_sensor_1202,registered,now,7,5,1,1.535,120,50/100/300,hour* 98.0; gap_s 23.4,speed_kmh 6.1; faulty 4.4
+firms_mexico,registered,forward,9,9,2,1.000,66,50/100/300,,bright_t31 35.1; satellite 29.9
+firms_mexico,registered,now,9,9,2,1.000,72,50/100/300,,satellite 56.3; hour* 55.1
+flotation_plant,registered,forward,20,20,0,1.000,120,50/100/300,,%_Iron_Concentrate 97.8; Ore_Pulp_pH 95.5
+flotation_plant,registered,now,20,20,0,1.000,120,50/100/300,,Ore_Pulp_pH 96.8; Flotation_Column_01_Air_Flow 96.4
+fra_rail_accidents,registered,forward,24,21,1,2.953,60,50/100/300,temperature 65.0; weather_condition_code 4.4; visibility_code 3.9,accidentcausecode 1.7; recordedestimatedspeed 1.6
+fra_rail_accidents,registered,now,24,21,1,2.955,60,50/100/300,temperature 62.4; visibility_code 3.4; weather_condition_code 3.1,recordedestimatedspeed 2.0; totalpersonsinjured 1.8
+france_dvf_gironde,registered,forward,7,7,0,1.000,78,50/100/300,,nombre_pieces_principales 1.3; surface_terrain 1.2
+france_dvf_gironde,registered,now,7,7,0,1.000,84,50/100/300,,nature_mutation 1.4; nombre_pieces_principales 1.3
+fta_transit_events,registered,forward,18,17,1,1.026,66,50/100/300,path_condition 3.4,rail_bus_ferry 1.8; hour* 1.7
+fta_transit_events,registered,now,18,18,1,1.000,66,50/100/300,,path_condition 2.7; total_injuries 1.9
+fulton_food_temps,registered,forward,12,11,1,1.048,78,50/100/300,hour* 41.5,zipcode 16.8; risk_type 15.7
+fulton_food_temps,registered,now,12,11,1,1.027,78,50/100/300,hour* 38.7,zipcode 17.0; risk_type 17.0
+gainesville_crashes,registered,forward,10,10,1,1.000,60,50/100/300,,totalpeopleinvolved 1.4; accident_hour_of_day* 1.3
+gainesville_crashes,registered,now,10,10,1,1.000,60,50/100/300,,numberofmopedsinvolved 1.3; direction 1.1
+geonet_quakes,registered,forward,10,10,0,1.000,120,50/100/300,,magnitude 14.3; evaluationmethod 10.3
+geonet_quakes,registered,now,10,10,0,1.000,120,50/100/300,,magnitude 7.8; evaluationmethod 7.6
+geosphere_vienna,registered,forward,14,14,0,1.000,60,50/100/300,,tb50 101.6; tb20 101.3
+geosphere_vienna,registered,now,14,14,0,1.000,66,50/100/300,,tb50 101.1; tb20 100.5
+gfz_kp_daily,registered,forward,11,9,0,1.589,18,50/100,F10.7adj 80.0; F10.7obs 79.9,Kp7 6.9; Kp6 6.8
+gfz_kp_daily,registered,now,11,9,0,1.542,24,50/100,F10.7adj 87.7; F10.7obs 87.6,Ap 8.6; Kp2 8.4
+hk_marine_water,registered,forward,24,22,0,1.125,48,50/100/300,Temperature (deg C) 93.7; pH 61.7,Dissolved Oxygen (mg/L) 36.3; Salinity (psu) 29.9
+hk_marine_water,registered,now,24,22,0,1.116,48,50/100/300,Temperature (deg C) 95.9; pH 48.0,Dissolved Oxygen (mg/L) 41.4; Turbidity (NTU) 27.8
+inpe_queimadas,registered,forward,6,6,1,1.000,120,50/100/300,,hour* 89.2; satelite 69.5
+inpe_queimadas,registered,now,6,6,1,1.000,120,50/100/300,,hour* 95.0; satelite 76.2
+ireland_planning_applications,registered,forward,7,6,0,1.327,90,50/100/300,days_to_decision 7.8,ApplicationType 1.5; NumResidentialUnits 1.4
+ireland_planning_applications,registered,now,7,6,0,1.150,90,50/100/300,days_to_decision 4.9,NumResidentialUnits 1.4; PlanningAuthority 1.3
+irish_buoys,registered,forward,9,9,0,1.000,72,50/100/300,,AtmosphericPressure 85.2; AirTemperature 74.3
+irish_buoys,registered,now,9,9,0,1.000,72,50/100/300,,AirTemperature 77.4; AtmosphericPressure 76.9
+isu_soil,registered,forward,13,13,0,1.000,42,50/100/300,,soil50t 102.4; soil24t 102.4
+isu_soil,registered,now,13,13,0,1.000,42,50/100/300,,soil50t 102.3; soil24t 102.3
+japan_npa_traffic_accidents,registered,forward,25,21,2,2.192,120,50/100/300,hour* 72.7; 昼夜* 65.2; 天候 21.8; 路面状態 19.5,信号機 2.1; 用途別（当事者A） 2.1
+japan_npa_traffic_accidents,registered,now,25,21,2,2.182,120,50/100/300,hour* 74.0; 昼夜* 62.7; 天候 21.6; 路面状態 20.8,用途別（当事者A） 2.4; 信号機 1.8
+kansas_city_311,registered,forward,11,9,1,1.578,84,50/100/300,hour* 35.2; source 7.8,work_group 4.0; department 3.5
+kansas_city_311,registered,now,11,9,1,1.799,84,50/100/300,hour* 40.1; source 8.7,department 2.7; days_to_close 2.7
+knmi_debilt,registered,forward,18,15,0,1.070,108,50/100/300,TD 84.7; T 76.3; P 63.3,DD 33.9; VV 29.0
+knmi_debilt,registered,now,18,15,0,1.072,108,50/100/300,TD 82.8; P 76.4; T 74.9,FX 29.4; FH 29.3
+lombardy_energy_certificates,registered,forward,24,24,0,1.000,96,50/100/300,,ci_efficienza_media 2.0; nuova_costruzione 1.9
+lombardy_energy_certificates,registered,now,24,24,0,1.000,96,50/100/300,,nuova_costruzione 2.6; comune 1.6
+london_fire_incidents,registered,forward,14,13,1,2.254,120,50/100/300,HourOfCall* 32.6,PropertyCategory 2.5; StopCodeDescription 2.0
+london_fire_incidents,registered,now,14,13,1,2.246,120,50/100/300,HourOfCall* 34.3,PropertyCategory 2.2; StopCodeDescription 2.2
+madrid_traffic_accidents,registered,forward,21,16,2,1.209,66,50/100/300,DIA SEMANA* 48.8; CPSV Mojada 44.2; CPSV Seca Y Limpia 42.8; CPFA Lluvia 40.8; CPFA Seco 40.8,hour* 5.9; TIPO ACCIDENTE 4.6
+madrid_traffic_accidents,registered,now,21,16,2,1.310,72,50/100/300,DIA SEMANA* 53.3; CPFA Seco 43.0; CPFA Lluvia 42.8; CPSV Mojada 42.7; CPSV Seca Y Limpia 42.2,hour* 6.0; Nº VICTIMAS * 5.1
+meteofrance_synop,registered,forward,22,19,0,1.170,102,50/100/300,pmer 49.0; tend24 36.7; tend 26.7,pres 14.2; rafper 13.2
+meteofrance_synop,registered,now,22,20,0,1.048,108,50/100/300,tend24 42.9; pmer 39.0,tend 25.7; u 23.1
+meteoswiss_bern,registered,forward,22,22,0,1.000,60,50/100/300,,tso020hs 100.9; tso010hs 100.0
+meteoswiss_bern,registered,now,22,22,0,1.000,66,50/100/300,,tso020hs 100.8; tso010hs 99.8
+msha_accidents,registered,forward,19,17,2,1.300,78,50/100/300,SCHEDULE_CHARGE 9.4; NO_INJURIES 3.2,TRANS_TERM 2.2; SHIFT_BEGIN_TIME* 1.7
+msha_accidents,registered,now,19,19,2,1.000,84,50/100/300,,NO_INJURIES 1.9; hour* 1.9
+neso_demand,registered,forward,9,9,0,1.000,84,50/100/300,,EMBEDDED_WIND_GENERATION 61.7; TSD 47.5
+neso_demand,registered,now,9,9,0,1.000,84,50/100/300,,EMBEDDED_WIND_GENERATION 62.7; IFA_FLOW 49.7
+netherlands_rdw_vehicles,registered,forward,16,16,0,1.000,120,50/100/300,,massa_rijklaar 1.4; massa_ledig_voertuig 1.4
+netherlands_rdw_vehicles,registered,now,16,16,0,1.000,120,50/100/300,,wielbasis 3.3; massa_ledig_voertuig 3.0
+netherlands_train_stops_utrecht,registered,forward,12,10,1,2.102,96,50/100/300,hour* 85.8; Service:Partly cancelled 11.4,Stop:Departure cancelled 3.9; Stop:Platform change 3.1
+netherlands_train_stops_utrecht,registered,now,12,10,1,2.158,102,50/100/300,hour* 80.8; Service:Partly cancelled 8.1,Stop:Platform change 3.3; Stop:Departure delay 2.9
+nj_permits,registered,forward,21,17,0,1.651,102,50/100/300,county 67.4; munitype 21.7; sourcedesc 14.6; censusdesc 10.4,usegroup 6.5; certfee 4.7
+nj_permits,registered,now,21,16,0,1.715,108,50/100/300,county 63.8; munitype 19.1; sourcedesc 14.0; censusdesc 10.3; usegroup 6.4,otherfee 3.3; salegained 3.3
+ny_solar,registered,forward,19,19,0,1.000,48,50/100/300,,municipality_type 3.6; inverter_manufacturer 3.3
+ny_solar,registered,now,19,19,0,1.000,54,50/100/300,,pv_module_quantity 7.5; expected_kwh_annual_production 7.3
+queensland_rocklea,registered,forward,14,13,0,1.016,42,50/100/300,Barometric Pressure (hPa) 77.3,Air Temperature (degC) 54.8; Visibility-reducing Particles (Mm^-1) 39.8
+queensland_rocklea,registered,now,14,13,0,1.032,42,50/100/300,Barometric Pressure (hPa) 72.7,Air Temperature (degC) 48.1; PM10 (ug/m^3) 32.5
+retrosheet_gamelogs,registered,forward,25,21,1,1.100,60,50/100/300,home_league 5.0; attendance 4.7; visitor_league 4.2; minutes 3.2,v_walks 1.7; day_night* 1.7
+retrosheet_gamelogs,registered,now,25,23,1,1.122,60,50/100/300,attendance 5.5; minutes 2.7,h_strikeouts 1.8; h_walks 1.6
+rmi_humain,registered,forward,15,15,0,1.000,42,50/100/300,,temp_soil_avg_50cm 101.8; temp_soil_avg_20cm 99.2
+rmi_humain,registered,now,15,15,0,1.000,42,50/100/300,,temp_soil_avg_50cm 101.2; temp_soil_avg_20cm 96.0
+rte_eco2mix,registered,forward,23,23,0,1.000,84,50/100/300,,gaz_cogen 101.0; nucleaire 97.3
+rte_eco2mix,registered,now,23,23,0,1.000,84,50/100/300,,gaz_cogen 100.8; nucleaire 98.5
+sba_7a_loans,registered,forward,13,13,0,1.000,108,50/100/300,,TermInMonths 1.8; RevolverStatus 1.6
+sba_7a_loans,registered,now,13,13,0,1.000,108,50/100/300,,InitialInterestRate 1.7; CollateralInd 1.6
+singapore_hdb_resale,registered,forward,6,6,0,1.000,108,50/100/300,,floor_area_sqm 1.2; town 1.1
+singapore_hdb_resale,registered,now,6,6,0,1.000,108,50/100/300,,lease_commence_date 1.2; floor_area_sqm 1.1
+slf_weissfluhjoch,registered,forward,12,12,0,1.000,84,50/100/300,,HS 101.0; TA_30MIN_MEAN 90.1
+slf_weissfluhjoch,registered,now,12,12,0,1.000,84,50/100/300,,HS 100.9; TA_30MIN_MEAN 91.2
+somerville_311,registered,forward,14,13,1,1.817,96,50/100/300,hour* 43.2,type 5.2; category 5.0
+somerville_311,registered,now,14,12,1,1.775,96,50/100/300,hour* 46.7; origin_of_request 7.2,category 4.7; navigating_city_services_and_policies 3.9
+taiwan_real_price_new_taipei,registered,forward,17,17,0,1.000,96,50/100/300,,建物現況格局-廳 3.9; 建物現況格局-房 3.4
+taiwan_real_price_new_taipei,registered,now,17,17,0,1.000,96,50/100/300,,建物現況格局-廳 3.8; 建物現況格局-房 3.1
+toronto_ttc_bus_delays,registered,forward,6,4,2,1.517,72,50/100/300,Day* 77.0; hour* 17.6,Bound 2.2; Min Gap 1.5
+toronto_ttc_bus_delays,registered,now,6,4,2,1.568,72,50/100/300,Day* 76.3; hour* 17.2,Bound 1.7; Min Delay 1.5
+ucdp_ged_events,registered,forward,12,12,0,1.000,78,50/100/300,,event_clarity 6.8; date_prec 4.9
+ucdp_ged_events,registered,now,12,12,0,1.000,84,50/100/300,,country 5.4; region 5.1
+uscg_nrc_incidents,registered,forward,20,18,1,1.626,72,50/100/300,SOURCE 17.3; INCIDENT_DTG 4.6,hour* 2.7; RESPONSIBLE_ORG_TYPE 1.7
+uscg_nrc_incidents,registered,now,20,19,1,1.061,72,50/100/300,INCIDENT_DTG 4.5,hour* 2.1; OFFSHORE 2.1
+zurich_mythenquai,registered,forward,12,12,0,1.000,108,50/100/300,,water_level 100.7; water_temperature 100.4
+zurich_mythenquai,registered,now,12,12,0,1.000,108,50/100/300,,water_temperature 100.8; water_level 100.6

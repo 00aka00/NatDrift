@@ -1,0 +1,55 @@
+{
+ "domain": "weather and ocean",
+ "name": "Roof weather station Beutenberg, Jena, 10-minute values",
+ "publisher": "Max Planck Institute for Biogeochemistry (OpenML 46219)",
+ "page": "https://www.openml.org/d/46219",
+ "licence": "CC BY 4.0 (as stated on OpenML)",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "January to November of 2010, 2015 and 2020. The archive renamed the columns to value_0 ... value_20 and filled absent time stamps with empty rows, which are left out.",
+ "area": "archives",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 20,
+ "files": [
+  {
+   "url": "https://openml.org/data/v1/download/22120683/Weather-Beutenberg.arff",
+   "bytes": 8388608,
+   "sha256": "07941efd2005cdbb3ff738f3f05246d2598ad3cf9928f394cd5430b517e43372",
+   "ranges": [
+    [
+     46089998,
+     54478606
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22120683/Weather-Beutenberg.arff",
+   "bytes": 8388608,
+   "sha256": "ba0a4cb0bd8c6969423164b2ecd06725287e7e78468addd2d842adf17b69c5fc",
+   "ranges": [
+    [
+     84822258,
+     93210866
+    ]
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://openml.org/data/v1/download/22120683/Weather-Beutenberg.arff",
+   "bytes": 8388608,
+   "sha256": "f26f4a92a39e09db4126c58cf78c69ac6e80472d24d1fc2902b61f975a1b775b",
+   "ranges": [
+    [
+     123477515,
+     131866123
+    ]
+   ],
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "domain": "health and science",
+ "name": "GeoNet earthquake catalogue",
+ "publisher": "GeoNet / Earth Sciences New Zealand",
+ "page": "https://quakesearch.geonet.org.nz/",
+ "licence": "CC BY 3.0 NZ",
+ "licence_url": "https://www.geonet.org.nz/policy",
+ "same_season": true,
+ "note": "Two whole years each: 2013-2014, 2017-2018 and 2022-2023. The magnitude type is left out because its coding changed.",
+ "area": "federal",
+ "rows": [
+  44962,
+  48000,
+  42144
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2013-01-01T0:00:00&enddate=2013-02-01T0:00:00",
+   "bytes": 406528,
+   "sha256": "ebcfe61d9e9213ec1cde78e80650fa488956cfaf25cb0a384f00f55fa9e15584",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2013-02-01T0:00:00&enddate=2014-01-01T0:00:00",
+   "bytes": 5954424,
+   "sha256": "53e0afafd49c28cde80e3d437902ff994a455f370096148067e27919e350022f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2014-01-01T0:00:00&enddate=2015-01-01T0:00:00",
+   "bytes": 6026510,
+   "sha256": "b86e1e70813ae779f82ae6e5c05bd628d9663d97327ddf256e40613f7417f7c5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2017-01-01T0:00:00&enddate=2017-03-01T0:00:00",
+   "bytes": 1245071,
+   "sha256": "0cc8c786cbddbf363f19a0513cd1a2f3e9a96e31083623f8a4462465c6b991df",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2017-03-01T0:00:00&enddate=2018-01-01T0:00:00",
+   "bytes": 4487525,
+   "sha256": "7916771b0bfe5a8869cd4c21aab6117f8254dcb9ca7f66f37322518561ef6e94",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2018-01-01T0:00:00&enddate=2019-01-01T0:00:00",
+   "bytes": 3906433,
+   "sha256": "a82ebad583a31073796b342a09393f7497bba7fb2c8f7afc9695cd7dbc9427e9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2022-01-01T0:00:00&enddate=2023-01-01T0:00:00",
+   "bytes": 4421359,
+   "sha256": "2281e22ac8bebdd6339990fc0f62727492627733926e901698de52985f67d50b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://quakesearch.geonet.org.nz/csv?startdate=2023-01-01T0:00:00&enddate=2024-01-01T0:00:00",
+   "bytes": 4618769,
+   "sha256": "b4c5117dbe71d0446d1004e44fdffa80523eeee1c2e75425694d5757c34096ab",
+   "date": "2026-12-23"
+  }
+ ]
+}

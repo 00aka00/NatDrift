@@ -1,0 +1,55 @@
+{
+ "domain": "air and water quality",
+ "name": "Air quality monitoring, Rocklea, hourly",
+ "publisher": "Queensland Government",
+ "page": "https://www.data.qld.gov.au/dataset/air-quality-monitoring-2013",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "2013-2014, 2018-2019, 2023-2024. The light scattering column was renamed from Bsp to Visibility-reducing Particles (same unit). Dropped: solar radiation (missing in 2023-2024).",
+ "area": "environment",
+ "rows": [
+  17520,
+  17520,
+  17544
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://data.des.qld.gov.au/__data/assets/file/0016/84004/rocklea-aq-2013.csv",
+   "bytes": 807031,
+   "sha256": "338c4091baf111a5fa4b2ef9566ee008c99fd332138abf388aab2de26dd1b662",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.des.qld.gov.au/__data/assets/file/0017/84005/rocklea-aq-2014.csv",
+   "bytes": 813520,
+   "sha256": "f8d685e8aacfb70e4dc8ce9c16e6ba20feaa92f9b99648a1b2ca3b1f7f53b1eb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.data.qld.gov.au/dataset/489af055-2f85-413d-8543-4b8817d15d93/resource/21cdca42-7b29-467c-a61b-62240f1da9af/download/rocklea-aq-2018.csv",
+   "bytes": 796337,
+   "sha256": "b6d0abb016113e18cee9639c1f5f3097482d8a7792313d9ff377639f79bb63e0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.data.qld.gov.au/dataset/827a95bc-7160-4510-9a75-b4b4d22042a6/resource/a2b3f8f2-665c-413f-96bf-7634017bfe47/download/rocklea-aq-2019.csv",
+   "bytes": 798254,
+   "sha256": "0f80e906e7c2ad6d1c5419b2b76e577518e77ee400c12b3ab3583ab09b39643a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.data.qld.gov.au/dataset/1e627b1a-5ac4-440e-bb78-7c7f2537b2de/resource/f4144c81-a0a5-4daa-94a9-002db3c76029/download/rocklea-aq-2023.csv",
+   "bytes": 783560,
+   "sha256": "6b32028ae0a1072bcbe49f6f00636f0079dee745ba8238d71ce24af05c4443de",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://files.science-data.qld.gov.au/air_quality/site/rocklea-aq-2024.csv",
+   "bytes": 781228,
+   "sha256": "042e0f65057421294b26467e58380d16afae4e35f8f1d32a76c2ccedfb8f8f74",
+   "date": "2026-12-23"
+  }
+ ]
+}

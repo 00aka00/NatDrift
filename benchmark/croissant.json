@@ -1,0 +1,4776 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "NatDrift",
+  "version": "2.1.0",
+  "description": "NatDrift 2.1 contains 67 public tables with three dated periods per table and scores from up to 23 drift detectors. It compares consecutive and randomly sampled windows under injected changes and changes between periods. The chronological and whole-period splits use 1,500 fitting records. Code is MIT licensed, scores are CC BY 4.0 and source tables retain their own terms. See DATA_LICENSES.md and SOURCES.csv.",
+  "license": "DATA_LICENSES.md",
+  "distribution": [
+    {
+      "@type": "cr:FileSet",
+      "@id": "tables",
+      "name": "tables",
+      "description": "67 tables with three dated periods, records in original order",
+      "encodingFormat": "application/x-npz",
+      "includes": "data/periods/*.npz"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "tables-meta",
+      "name": "tables-meta",
+      "description": "Publisher, licence, source files and notes of every table",
+      "encodingFormat": "application/json",
+      "includes": "data/periods/*.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "strict",
+      "name": "strict",
+      "description": "Chronological evaluation, 1500 common fitting rows and distinct calibration, selection and test blocks",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_strict/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "frozen",
+      "name": "frozen",
+      "description": "Fitting, calibration and selection on P1, testing in P2 and P3",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_frozen/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "strict-events",
+      "name": "strict-events",
+      "description": "Time-separated calibration and event-date scores",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_strict_events/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scores",
+      "name": "scores",
+      "description": "Statistics of 16 detectors per window, no repair",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_periods/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scores-history",
+      "name": "scores-history",
+      "description": "Statistics of the history detectors on the same windows",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_periods_history/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scores-repairs",
+      "name": "scores-repairs",
+      "description": "Scores for alternative configurations, including history, development, reference-size and feature-modification runs. More specific file sets below can overlap this group.",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_periods_*/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "events-meta",
+      "name": "events-meta",
+      "description": "15 further tables around a change on a documented date: publisher, licence, source files",
+      "encodingFormat": "application/json",
+      "includes": "data/events/*.json"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "events",
+      "name": "events",
+      "description": "Prepared tables for seven of the 15 event comparisons. The other eight provide score files and metadata only.",
+      "encodingFormat": "application/x-npz",
+      "includes": "data/events/*.npz"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scores-events",
+      "name": "scores-events",
+      "description": "Statistics of 23 detectors on the 15 tables, as usually run",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_events/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "scores-events-large",
+      "name": "scores-events-large",
+      "description": "The same without clock columns, common detectors with 1,500 reference rows",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_events_large/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "development",
+      "name": "development",
+      "description": "The same for the development tables",
+      "encodingFormat": "application/x-npz",
+      "includes": "results_periods_dev*/*.npz",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileSet",
+      "@id": "development-data",
+      "name": "development-data",
+      "includes": "data/stream/*.npz",
+      "encodingFormat": "application/x-npz",
+      "description": "Prepared records for the 19 redistributable development tables."
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "sources",
+      "name": "SOURCES.csv",
+      "description": "Publisher, licence and checksum for each source file.",
+      "contentUrl": "SOURCES.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "6a75a98b99579b94f6eca37a3a0f75ee1804a87f0b2fdb4b4693779e346d4e1e"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "results",
+      "name": "repairs.csv",
+      "description": "AUROCs for the original experiments, by table, protocol and modification.",
+      "contentUrl": "tables/repairs.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "282e9c8c9861400690ce149352a50be83934cf86a7c7f06fcc22b257101044fb",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "chronological-auroc",
+      "name": "strict_auroc.csv",
+      "description": "Detector AUROCs in the chronological split. A missing score indicates an unavailable combination.",
+      "contentUrl": "tables/strict_auroc.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "759ce59197d4a7788ce6de8e6c9c3dc9ebd9183c01b5227ce3047cb153e03d12",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "whole-period-auroc",
+      "name": "frozen_auroc.csv",
+      "description": "Detector AUROCs with whole periods held out. A missing score indicates an unavailable combination.",
+      "contentUrl": "tables/frozen_auroc.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "90442e037282d43da4239954ace354b8a6260ded5f9e53c4a07ec63f25c356d8",
+      "license": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "paired-estimates",
+      "name": "estimates.csv",
+      "description": "Paired estimates and bootstrap intervals for the two time splits.",
+      "contentUrl": "analysis/estimates.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "c5574036c778f5413e481bc2dbcea5603c21c075874dd3c8abd5640ec59a20b1"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "within-table",
+      "name": "injection_within.csv",
+      "description": "Per-table Spearman correlations for the 12 unmodified detectors on injected changes.",
+      "contentUrl": "analysis/injection_within.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "f37c987fd12a8eb310f621bca89ba4279be44806ac62f2a10a416d0f15093568"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "detector-gains",
+      "name": "by_detector.csv",
+      "description": "Mean change in AUROC for each reweighted detector.",
+      "contentUrl": "analysis/by_detector.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "69469826a172fb5882219030c25b947169982ad0ecdc30653e217e6b1cdb176c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "chronological-contrasts",
+      "name": "strict_by_table.csv",
+      "description": "Per-table comparisons for the chronological split.",
+      "contentUrl": "analysis/strict_by_table.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "24c0146d6f91b61a5a4cfc1f0e1df741f50e84fe61ded5c27607d28d137f8a7f"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "whole-period-contrasts",
+      "name": "frozen_by_table.csv",
+      "description": "Per-table comparisons with whole periods held out.",
+      "contentUrl": "analysis/frozen_by_table.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "a145c7935999c9aab7548e892a1701ddc13327e6faf03ef756a65d5aab1f62f5"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "sources-list",
+      "name": "sources-list",
+      "description": "Publisher, licence and checksum for each source file.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/name",
+          "name": "name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/publisher",
+          "name": "publisher",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "publisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/landing_page",
+          "name": "landing_page",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "landing_page"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/licence",
+          "name": "licence",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "licence"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/licence_url",
+          "name": "licence_url",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "licence_url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/file_url",
+          "name": "file_url",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "file_url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/bytes",
+          "name": "bytes",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "bytes"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/sha256",
+          "name": "sha256",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "sha256"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "sources-list/downloaded",
+          "name": "downloaded",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "sources"
+            },
+            "extract": {
+              "column": "downloaded"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "results-list",
+      "name": "results-list",
+      "description": "AUROCs for the original experiments, by table, protocol and modification.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/contrast",
+          "name": "contrast",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "contrast"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/repair",
+          "name": "repair",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "repair"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/changed",
+          "name": "changed",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "changed"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/KS_min",
+          "name": "KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/KS_Fisher",
+          "name": "KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/PSI",
+          "name": "PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/JS_max",
+          "name": "JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/Wasserstein",
+          "name": "Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/MeanShift",
+          "name": "MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/CorrShift",
+          "name": "CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/MMD",
+          "name": "MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/Energy",
+          "name": "Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/kNN",
+          "name": "kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/PCA_rec",
+          "name": "PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/IForest",
+          "name": "IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/BBSD",
+          "name": "BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/C2ST_LR",
+          "name": "C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/C2ST_RF",
+          "name": "C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/C2ST_GBDT",
+          "name": "C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average",
+          "name": "average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/single",
+          "name": "single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average12",
+          "name": "average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/single12",
+          "name": "single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "single12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average@50",
+          "name": "average@50",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average@50"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average12@50",
+          "name": "average12@50",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average12@50"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average@100",
+          "name": "average@100",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average@100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average12@100",
+          "name": "average12@100",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average12@100"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average@300",
+          "name": "average@300",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average@300"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/average12@300",
+          "name": "average12@300",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "average12@300"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/false",
+          "name": "false",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "false"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/detected",
+          "name": "detected",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "detected"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/placebo",
+          "name": "placebo",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "placebo"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/false_random",
+          "name": "false_random",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "false_random"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_KS_min",
+          "name": "ci_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_KS_Fisher",
+          "name": "ci_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_PSI",
+          "name": "ci_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_JS_max",
+          "name": "ci_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_Wasserstein",
+          "name": "ci_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_MeanShift",
+          "name": "ci_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_CorrShift",
+          "name": "ci_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_MMD",
+          "name": "ci_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_Energy",
+          "name": "ci_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_kNN",
+          "name": "ci_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_PCA_rec",
+          "name": "ci_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_IForest",
+          "name": "ci_IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_BBSD",
+          "name": "ci_BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_C2ST_LR",
+          "name": "ci_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_C2ST_RF",
+          "name": "ci_C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_C2ST_GBDT",
+          "name": "ci_C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_average",
+          "name": "ci_average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_single",
+          "name": "ci_single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_average12",
+          "name": "ci_average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ci_single12",
+          "name": "ci_single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ci_single12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_KS_min",
+          "name": "cw_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_KS_Fisher",
+          "name": "cw_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_PSI",
+          "name": "cw_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_JS_max",
+          "name": "cw_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_Wasserstein",
+          "name": "cw_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_MeanShift",
+          "name": "cw_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_CorrShift",
+          "name": "cw_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_MMD",
+          "name": "cw_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_Energy",
+          "name": "cw_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_kNN",
+          "name": "cw_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_PCA_rec",
+          "name": "cw_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_IForest",
+          "name": "cw_IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_BBSD",
+          "name": "cw_BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_C2ST_LR",
+          "name": "cw_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_C2ST_RF",
+          "name": "cw_C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_C2ST_GBDT",
+          "name": "cw_C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_average",
+          "name": "cw_average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_single",
+          "name": "cw_single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_average12",
+          "name": "cw_average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/cw_single12",
+          "name": "cw_single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "cw_single12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_KS_min",
+          "name": "rd_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_KS_Fisher",
+          "name": "rd_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_PSI",
+          "name": "rd_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_JS_max",
+          "name": "rd_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_Wasserstein",
+          "name": "rd_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_MeanShift",
+          "name": "rd_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_CorrShift",
+          "name": "rd_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_MMD",
+          "name": "rd_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_Energy",
+          "name": "rd_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_kNN",
+          "name": "rd_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_PCA_rec",
+          "name": "rd_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_IForest",
+          "name": "rd_IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_BBSD",
+          "name": "rd_BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_C2ST_LR",
+          "name": "rd_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_C2ST_RF",
+          "name": "rd_C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_C2ST_GBDT",
+          "name": "rd_C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_average",
+          "name": "rd_average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_single",
+          "name": "rd_single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_average12",
+          "name": "rd_average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rd_single12",
+          "name": "rd_single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rd_single12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_KS_min",
+          "name": "rf_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_KS_Fisher",
+          "name": "rf_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_PSI",
+          "name": "rf_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_JS_max",
+          "name": "rf_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_Wasserstein",
+          "name": "rf_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_MeanShift",
+          "name": "rf_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_CorrShift",
+          "name": "rf_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_MMD",
+          "name": "rf_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_Energy",
+          "name": "rf_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_kNN",
+          "name": "rf_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_PCA_rec",
+          "name": "rf_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_IForest",
+          "name": "rf_IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_BBSD",
+          "name": "rf_BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_C2ST_LR",
+          "name": "rf_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_C2ST_RF",
+          "name": "rf_C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_C2ST_GBDT",
+          "name": "rf_C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_average",
+          "name": "rf_average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_single",
+          "name": "rf_single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_average12",
+          "name": "rf_average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/rf_single12",
+          "name": "rf_single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "rf_single12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_KS_min",
+          "name": "ri_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_KS_Fisher",
+          "name": "ri_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_PSI",
+          "name": "ri_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_JS_max",
+          "name": "ri_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_Wasserstein",
+          "name": "ri_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_MeanShift",
+          "name": "ri_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_CorrShift",
+          "name": "ri_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_MMD",
+          "name": "ri_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_Energy",
+          "name": "ri_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_kNN",
+          "name": "ri_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_PCA_rec",
+          "name": "ri_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_IForest",
+          "name": "ri_IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_BBSD",
+          "name": "ri_BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_C2ST_LR",
+          "name": "ri_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_C2ST_RF",
+          "name": "ri_C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_C2ST_GBDT",
+          "name": "ri_C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_average",
+          "name": "ri_average",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_average"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_single",
+          "name": "ri_single",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_single"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_average12",
+          "name": "ri_average12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_average12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "results-list/ri_single12",
+          "name": "ri_single12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "results"
+            },
+            "extract": {
+              "column": "ri_single12"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "chronological-auroc-list",
+      "name": "chronological-auroc-list",
+      "description": "Detector AUROCs in the chronological split. A missing score indicates an unavailable combination.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/condition",
+          "name": "condition",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "condition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/KS_min",
+          "name": "KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/KS_Fisher",
+          "name": "KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/PSI",
+          "name": "PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/JS_max",
+          "name": "JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/Wasserstein",
+          "name": "Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/MeanShift",
+          "name": "MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/CorrShift",
+          "name": "CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/MMD",
+          "name": "MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/Energy",
+          "name": "Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/kNN",
+          "name": "kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/PCA_rec",
+          "name": "PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/IForest",
+          "name": "IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/BBSD",
+          "name": "BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/C2ST_LR",
+          "name": "C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/C2ST_RF",
+          "name": "C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/C2ST_GBDT",
+          "name": "C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/T2_blocks",
+          "name": "T2_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "T2_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/T2_summary",
+          "name": "T2_summary",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "T2_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/Z_blocks",
+          "name": "Z_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "Z_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/kNN_blocks",
+          "name": "kNN_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "kNN_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/KS_blocks",
+          "name": "KS_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "KS_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/MMD_blocks",
+          "name": "MMD_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "MMD_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/W1_blocks",
+          "name": "W1_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "W1_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_KS_min",
+          "name": "weighted_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_KS_Fisher",
+          "name": "weighted_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_PSI",
+          "name": "weighted_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_JS_max",
+          "name": "weighted_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_Wasserstein",
+          "name": "weighted_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_MeanShift",
+          "name": "weighted_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_CorrShift",
+          "name": "weighted_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_MMD",
+          "name": "weighted_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_Energy",
+          "name": "weighted_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_kNN",
+          "name": "weighted_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_PCA_rec",
+          "name": "weighted_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted_C2ST_LR",
+          "name": "weighted_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_T2_blocks",
+          "name": "shuffled_T2_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_T2_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_T2_summary",
+          "name": "shuffled_T2_summary",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_T2_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_Z_blocks",
+          "name": "shuffled_Z_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_Z_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_kNN_blocks",
+          "name": "shuffled_kNN_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_kNN_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_KS_blocks",
+          "name": "shuffled_KS_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_KS_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_MMD_blocks",
+          "name": "shuffled_MMD_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_MMD_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/shuffled_W1_blocks",
+          "name": "shuffled_W1_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "shuffled_W1_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/ens12",
+          "name": "ens12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "ens12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/weighted12",
+          "name": "weighted12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "weighted12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-auroc-list/ens16",
+          "name": "ens16",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-auroc"
+            },
+            "extract": {
+              "column": "ens16"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "whole-period-auroc-list",
+      "name": "whole-period-auroc-list",
+      "description": "Detector AUROCs with whole periods held out. A missing score indicates an unavailable combination.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/condition",
+          "name": "condition",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "condition"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/KS_min",
+          "name": "KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/KS_Fisher",
+          "name": "KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/PSI",
+          "name": "PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/JS_max",
+          "name": "JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/Wasserstein",
+          "name": "Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/MeanShift",
+          "name": "MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/CorrShift",
+          "name": "CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/MMD",
+          "name": "MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/Energy",
+          "name": "Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/kNN",
+          "name": "kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/PCA_rec",
+          "name": "PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/IForest",
+          "name": "IForest",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "IForest"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/BBSD",
+          "name": "BBSD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "BBSD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/C2ST_LR",
+          "name": "C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/C2ST_RF",
+          "name": "C2ST_RF",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "C2ST_RF"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/C2ST_GBDT",
+          "name": "C2ST_GBDT",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "C2ST_GBDT"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/T2_blocks",
+          "name": "T2_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "T2_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/T2_summary",
+          "name": "T2_summary",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "T2_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/Z_blocks",
+          "name": "Z_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "Z_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/kNN_blocks",
+          "name": "kNN_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "kNN_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/KS_blocks",
+          "name": "KS_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "KS_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/MMD_blocks",
+          "name": "MMD_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "MMD_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/W1_blocks",
+          "name": "W1_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "W1_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_KS_min",
+          "name": "weighted_KS_min",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_KS_min"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_KS_Fisher",
+          "name": "weighted_KS_Fisher",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_KS_Fisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_PSI",
+          "name": "weighted_PSI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_PSI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_JS_max",
+          "name": "weighted_JS_max",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_JS_max"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_Wasserstein",
+          "name": "weighted_Wasserstein",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_Wasserstein"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_MeanShift",
+          "name": "weighted_MeanShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_MeanShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_CorrShift",
+          "name": "weighted_CorrShift",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_CorrShift"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_MMD",
+          "name": "weighted_MMD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_MMD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_Energy",
+          "name": "weighted_Energy",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_Energy"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_kNN",
+          "name": "weighted_kNN",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_kNN"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_PCA_rec",
+          "name": "weighted_PCA_rec",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_PCA_rec"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted_C2ST_LR",
+          "name": "weighted_C2ST_LR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted_C2ST_LR"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_T2_blocks",
+          "name": "shuffled_T2_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_T2_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_T2_summary",
+          "name": "shuffled_T2_summary",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_T2_summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_Z_blocks",
+          "name": "shuffled_Z_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_Z_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_kNN_blocks",
+          "name": "shuffled_kNN_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_kNN_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_KS_blocks",
+          "name": "shuffled_KS_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_KS_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_MMD_blocks",
+          "name": "shuffled_MMD_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_MMD_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/shuffled_W1_blocks",
+          "name": "shuffled_W1_blocks",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "shuffled_W1_blocks"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/ens12",
+          "name": "ens12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "ens12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/weighted12",
+          "name": "weighted12",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "weighted12"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-auroc-list/ens16",
+          "name": "ens16",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-auroc"
+            },
+            "extract": {
+              "column": "ens16"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "paired-estimates-list",
+      "name": "paired-estimates-list",
+      "description": "Paired estimates and bootstrap intervals for the two time splits.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "paired-estimates-list/split",
+          "name": "split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "paired-estimates"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "paired-estimates-list/contrast",
+          "name": "contrast",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "paired-estimates"
+            },
+            "extract": {
+              "column": "contrast"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "paired-estimates-list/estimate",
+          "name": "estimate",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "paired-estimates"
+            },
+            "extract": {
+              "column": "estimate"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "paired-estimates-list/lo",
+          "name": "lo",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "paired-estimates"
+            },
+            "extract": {
+              "column": "lo"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "paired-estimates-list/hi",
+          "name": "hi",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "paired-estimates"
+            },
+            "extract": {
+              "column": "hi"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "within-table-list",
+      "name": "within-table-list",
+      "description": "Per-table Spearman correlations for the 12 unmodified detectors on injected changes.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "within-table-list/split",
+          "name": "split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "within-table"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "within-table-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "within-table"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "within-table-list/rho_12_CI_RI",
+          "name": "rho_12_CI_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "within-table"
+            },
+            "extract": {
+              "column": "rho_12_CI_RI"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "detector-gains-list",
+      "name": "detector-gains-list",
+      "description": "Mean change in AUROC for each reweighted detector.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/split",
+          "name": "split",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "split"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/detector",
+          "name": "detector",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "detector"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/CI",
+          "name": "CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/RI",
+          "name": "RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/CD",
+          "name": "CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "detector-gains-list/RD",
+          "name": "RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "detector-gains"
+            },
+            "extract": {
+              "column": "RD"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "chronological-contrasts-list",
+      "name": "chronological-contrasts-list",
+      "description": "Per-table comparisons for the chronological split.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/bound",
+          "name": "bound",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "bound"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/ratio",
+          "name": "ratio",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "ratio"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_CD",
+          "name": "raw_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_CD",
+          "name": "cal_c_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_CD",
+          "name": "matched_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_CD",
+          "name": "cal_r_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_CI",
+          "name": "raw_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_CI",
+          "name": "cal_c_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_CI",
+          "name": "matched_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_CI",
+          "name": "cal_r_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_RD",
+          "name": "raw_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_RD",
+          "name": "cal_c_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_RD",
+          "name": "cal_r_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_RD",
+          "name": "matched_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_RI",
+          "name": "raw_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_RI",
+          "name": "cal_c_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_RI",
+          "name": "cal_r_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_RI",
+          "name": "matched_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_gap_D",
+          "name": "raw_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/raw_gap_I",
+          "name": "raw_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "raw_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_gap_D",
+          "name": "matched_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/matched_gap_I",
+          "name": "matched_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "matched_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_gap_D",
+          "name": "cal_c_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_c_gap_I",
+          "name": "cal_c_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_gap_D",
+          "name": "cal_r_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/cal_r_gap_I",
+          "name": "cal_r_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/available_CD",
+          "name": "available_CD",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "available_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/available_RD",
+          "name": "available_RD",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "available_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/available_CI",
+          "name": "available_CI",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "available_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/available_RI",
+          "name": "available_RI",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "available_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "chronological-contrasts-list/all_signs",
+          "name": "all_signs",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "chronological-contrasts"
+            },
+            "extract": {
+              "column": "all_signs"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "whole-period-contrasts-list",
+      "name": "whole-period-contrasts-list",
+      "description": "Per-table comparisons with whole periods held out.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/table",
+          "name": "table",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "table"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/bound",
+          "name": "bound",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "bound"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/ratio",
+          "name": "ratio",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "ratio"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_CD",
+          "name": "raw_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_CD",
+          "name": "cal_c_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_CD",
+          "name": "matched_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_CD",
+          "name": "cal_r_CD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_CI",
+          "name": "raw_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_CI",
+          "name": "cal_c_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_CI",
+          "name": "matched_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_CI",
+          "name": "cal_r_CI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_RD",
+          "name": "raw_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_RD",
+          "name": "cal_c_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_RD",
+          "name": "cal_r_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_RD",
+          "name": "matched_RD",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_RI",
+          "name": "raw_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_RI",
+          "name": "cal_c_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_RI",
+          "name": "cal_r_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_RI",
+          "name": "matched_RI",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_gap_D",
+          "name": "raw_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/raw_gap_I",
+          "name": "raw_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "raw_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_gap_D",
+          "name": "matched_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/matched_gap_I",
+          "name": "matched_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "matched_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_gap_D",
+          "name": "cal_c_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_c_gap_I",
+          "name": "cal_c_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_c_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_gap_D",
+          "name": "cal_r_gap_D",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_gap_D"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/cal_r_gap_I",
+          "name": "cal_r_gap_I",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "cal_r_gap_I"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/available_CD",
+          "name": "available_CD",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "available_CD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/available_RD",
+          "name": "available_RD",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "available_RD"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/available_CI",
+          "name": "available_CI",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "available_CI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/available_RI",
+          "name": "available_RI",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "available_RI"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "whole-period-contrasts-list/all_signs",
+          "name": "all_signs",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "whole-period-contrasts"
+            },
+            "extract": {
+              "column": "all_signs"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "citeAs": "Chenbo Lin. NatDrift 2.1.0. Newcastle University. Research dataset and benchmark.",
+  "creator": {
+    "@type": "sc:Person",
+    "name": "Chenbo Lin",
+    "affiliation": {
+      "@type": "sc:Organization",
+      "name": "Newcastle University"
+    }
+  },
+  "keywords": [
+    "drift detection",
+    "data streams",
+    "benchmarking",
+    "tabular data",
+    "NatDrift 2"
+  ]
+}

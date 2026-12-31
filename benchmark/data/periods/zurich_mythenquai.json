@@ -1,0 +1,25 @@
+{
+ "domain": "weather and ocean",
+ "name": "Weather station Mythenquai on Lake Zurich, 10 minutes",
+ "publisher": "City of Zurich",
+ "page": "https://data.stadt-zuerich.ch/dataset/sid_wapo_wetterstationen",
+ "licence": "CC0",
+ "licence_url": "http://www.opendefinition.org/licenses/cc-zero",
+ "same_season": true,
+ "note": "1 January to 8 November of 2010, 2017 and 2024 (the 2010 series stops on 9 November).",
+ "area": "environment",
+ "rows": [
+  44905,
+  44502,
+  45065
+ ],
+ "columns": 12,
+ "files": [
+  {
+   "url": "https://data.stadt-zuerich.ch/dataset/sid_wapo_wetterstationen/download/messwerte_mythenquai_seit2007-heute.parquet",
+   "bytes": 9509130,
+   "sha256": "828d717907428406695e08d6c4c083348d8067cd058a7cb99e9da722701a486c",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "domain": "public safety",
+ "name": "Accident Injuries data set (Part 50 reports)",
+ "publisher": "US Mine Safety and Health Administration",
+ "page": "https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp",
+ "licence": "US public domain (Department of Labor)",
+ "licence_url": "https://www.dol.gov/general/aboutdol/copyright",
+ "same_season": true,
+ "note": "Accidents and injuries at mines, three whole years each: 2000-2002, 2009-2011 and 2018-2020. The occupation is left out because its list of codes was extended in 2003 and 2014.",
+ "area": "federal",
+ "rows": [
+  48000,
+  32762,
+  19078
+ ],
+ "columns": 22,
+ "files": [
+  {
+   "url": "https://arlweb.msha.gov/OpenGovernmentData/DataSets/Accidents.zip",
+   "bytes": 52488010,
+   "sha256": "2b82784aece6b964155ee56337779f88a10604940a9884bafc885ed97641bb18",
+   "date": "2026-12-23"
+  }
+ ]
+}

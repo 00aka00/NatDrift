@@ -1,0 +1,25 @@
+{
+ "domain": "health and science",
+ "name": "Releasable 510(k) premarket notification database",
+ "publisher": "US Food and Drug Administration",
+ "page": "https://www.fda.gov/medical-devices/510k-clearances/downloadable-510k-files",
+ "licence": "CC0 1.0 (same records on openFDA)",
+ "licence_url": "https://open.fda.gov/license/",
+ "same_season": true,
+ "note": "Clearances of medical devices by decision date, six whole years each: 1999-2004, 2007-2012 and 2015-2020.",
+ "area": "federal",
+ "rows": [
+  21075,
+  18114,
+  18079
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://www.accessdata.fda.gov/premarket/ftparea/pmn96cur.zip",
+   "bytes": 6985876,
+   "sha256": "cf0b6856784d37038397416b1c98d106da6b7445b979b48914018ffaf0b2c009",
+   "date": "2026-12-23"
+  }
+ ]
+}

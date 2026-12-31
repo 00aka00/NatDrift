@@ -1,0 +1,37 @@
+{
+ "domain": "weather and ocean",
+ "name": "klima-v2-1h, station 5904 Vienna Hohe Warte, hourly",
+ "publisher": "GeoSphere Austria",
+ "page": "https://data.hub.geosphere.at/dataset/klima-v2-1h",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "2010-2012, 2016-2018, 2022-2024.",
+ "area": "environment",
+ "rows": [
+  26304,
+  26304,
+  26304
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl,rf,p,ff,dd,ffx,ddx,rr,rrm,cglo,so_h,tb10,tb20,tb50,tsmin&station_ids=5904&start=2010-01-01T00:00&end=2012-12-31T23:00&output_format=csv",
+   "bytes": 2499480,
+   "sha256": "27ce700c4b3d464ed71023820c455d5fa85d48cf130b332f332f24bdf0e5d375",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl,rf,p,ff,dd,ffx,ddx,rr,rrm,cglo,so_h,tb10,tb20,tb50,tsmin&station_ids=5904&start=2016-01-01T00:00&end=2018-12-31T23:00&output_format=csv",
+   "bytes": 2502731,
+   "sha256": "6efad0d49b27d8ad90aee06c0873749916a6c16d11cf3aaa513666d8801e9347",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1h?parameters=tl,rf,p,ff,dd,ffx,ddx,rr,rrm,cglo,so_h,tb10,tb20,tb50,tsmin&station_ids=5904&start=2022-01-01T00:00&end=2024-12-31T23:00&output_format=csv",
+   "bytes": 2499870,
+   "sha256": "87554fa35280414b3982a741024bbd16b880c901cc6cfe00588af9a7838a4822",
+   "date": "2026-12-23"
+  }
+ ]
+}

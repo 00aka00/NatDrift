@@ -1,0 +1,64 @@
+\section{The NatDrift 2 Benchmark}
+\label{sec:bench}
+
+\subsection{Tables and periods}
+\label{sec:tables}
+We collected \nRowsMillion{} million records from \nTab{} public tables, each from a different publisher. The collection includes \nEvent{} event logs, such as crash reports, permits and complaints, and \nSched{} tables of scheduled observations, such as hourly power readings. Of \nCand{} candidate sources, we retained those with sufficient records, timestamps, at least five usable features and terms allowing access and redistribution. Appendix~\ref{app:tables} describes the exclusions and the composition of the collection.
+
+For each table we selected three periods $P_1<P_2<P_3$ by date and row count, retaining up to 48,000 records per period. For \nSame{} tables the periods cover the same part of different years to limit seasonal differences. For the other three they are weeks or months apart. Records follow timestamp order. In \ckCoarseN{} tables the finest available timestamp covers a day or more, and records within it are randomly ordered.
+
+We remove identifiers, full timestamps and free text. We identify \emph{clock features}, such as hour and weekday, by name. The archive preserves row order and gaps. It uses all periods to identify shared columns and their numeric types.
+
+\subsection{Windows and time splits}
+\label{sec:windows}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/protocol}
+\caption{Where fitting, calibration, selection and test records come from. White gaps mark unused blocks. The two top rows separate the stages in time. Widths are schematic.}
+\Description{The chronological split fits in early P2, then calibrates, selects and tests in that order. The whole-period split finishes selection in P1. The other rows show the original protocols.}
+\label{fig:protocol}
+\end{figure}
+
+A \emph{consecutive} window contains adjacent rows within a recorded segment. A \emph{random} window mixes rows from the same period. In a \emph{dated} comparison the detector distinguishes two periods. In an \emph{injected} comparison it distinguishes edited from unedited windows. Six edits add noise, shift or rescale values, shuffle or swap columns, or simulate missing entries. Each has three strengths (Appendix~\ref{app:settings}).
+
+\paragraph{Two time splits with equal histories.}
+Both use blocks of 100 records (Figure~\ref{fig:protocol}). In the \emph{chronological split}, we use the first 15 complete blocks of $P_2$ for fitting. Three successive stretches of $P_2$ supply 24 blocks for calibration, 18 for choosing a method and 24 for testing. We leave at least two unused blocks between stages. The positive sample for the dated comparison consists of 24 blocks from $P_3$.
+
+The \emph{whole-period split} finishes all fitting, calibration and selection in $P_1$. It reserves 18 blocks of $P_2$ and 18 of $P_3$ for testing. The first test period thus begins after selection, and the fitted reference is older than in the chronological split.
+
+For each split, the 1,500 fitting records determine which features to keep, the categorical levels, imputation values and, where labels are available, the binary target. We discard constant features and those observed on fewer than half the fitting records. We form random windows by permuting the records within each stage without replacement. For each stage the same edit types, strengths and seeds apply to both arrangements. Selection and testing use independent draws. In the whole-period split the test edits cover all 18 windows in each arrangement. In the chronological split we edit the first 18 of 24, so the edited subsets can differ.
+
+\paragraph{Interleaved and forward splits.}
+The \emph{interleaved split} fits on roughly a quarter of the 600-row chunks distributed across $P_2$. We repeat the dated comparison on $P_1$ and $P_2$. The \emph{forward split} fits and calibrates in the first half of $P_2$ and tests in the second half and $P_3$. Both use category frequencies and a target definition from the full reference period. To screen for changes in recording practice~\cite{breck2019data}, they omit columns that are constant in the reference period, less than half observed in either period or separated by a distance of at least .95 between periods (KS or total variation). This can remove genuine shifts. The two time splits above omit this between-period screen.
+
+The original comparisons use 50, 100 and 300 rows for consecutive windows and 100 and 300 for random windows. Random dated windows draw 10, 20, 40 or 100\% of their rows from $P_3$. Appendix~\ref{app:cells} matches sizes and restricts this fraction to 100\%.
+
+\subsection{Detectors and reference samples}
+\label{sec:detectors}
+Our \nDet{} \emph{two-sample detectors} (labelled \emph{common} in the tables) compare each window with a reference sample. Per-feature methods include minimum and Fisher-combined $p$-values from Kolmogorov--Smirnov (KS) and $\chi^2$ tests~\cite{massey1951kolmogorov,rabanser2019failing}, the population stability index (PSI), Jensen--Shannon divergence, Wasserstein distance and mean shift. Other methods use correlation shift, MMD~\cite{gretton2012kernel}, energy distance~\cite{szekely2013energy}, nearest neighbours~\cite{schilling1986multivariate}, PCA reconstruction error, isolation forest~\cite{liu2008isolation} and BBSD~\cite{lipton2018detecting}. The classifier two-sample tests (C2ST) use logistic regression, a random forest or boosted trees~\cite{lopezpaz2017revisiting,hediger2022use}.
+
+In the original splits a window of $n$ records has a fresh reference sample of $n$ random rows. A separate pool of up to 1,500 fitting rows supports preprocessing and fitted models. In the large-reference configuration the detectors reuse this pool as the direct reference. We adapt class weighting and the nearest-neighbour calculation to the unequal group sizes.
+
+Seven \emph{history detectors} use past blocks of the same length as the test window. They include KS and Wasserstein distances standardised by past block variation~\cite{soin2022chexstray,merkow2024scalable}, distance to the five nearest block summaries~\cite{redyuk2021automating}, a mean squared $z$-score, MMD to nearby blocks, and two $T^2$ charts~\cite{hotelling1947multivariate,runger1996batch,mason2001applying} with shrinkage covariance estimates~\cite{ledoit2004well}. One chart uses block means. The other also uses spreads and category proportions. We chose the latter chart on the development data. In the forward split, history detectors use \psRowsMin{} to \psRowsMax{} fitting rows per table (median \psRowsMedian).
+
+In both equal-history splits, every two-sample method compares the incoming window with all 1,500 fitting records. Every history detector uses the same rows in 15 blocks. For an order control we permute those rows, regroup them and refit all seven methods, including their centres and scales. The number of records and the test windows stay fixed.
+
+\subsection{Modifications}
+\label{sec:repairs}
+We compare each modification with the original detector on the same windows, using the same injected changes and random seeds. Our case study uses a feature's \emph{design effect} $D$, the variance of its block mean relative to that expected for independent rows (Section~\ref{sec:theory}).
+
+\emph{Divide} downweights features with large $D$. For additive or maximum statistics we rescale each feature's contribution. For several distance tests and logistic C2ST we rescale the input features. Twelve detectors support this adjustment. The exceptions are isolation forest, BBSD and the two tree-based C2STs. \emph{Drop} removes selected features and applies to all \nDet{} methods.
+
+We vary the exponent of $D$, estimate $D$ after shuffling the history and compare feature removal with random removal. Other alternatives use column names or associations with row order~\cite{pinto2019automatic}, match the reference on clock values~\cite{wong2003wsare,cobb2022context}, retain low-variance principal components~\cite{kuncheva2014pca} or combinations that vary least across blocks~\cite{blythe2012feature}, or change the reference sample. Appendix~\ref{app:settings} lists all \nRep{} modifications.
+
+\subsection{Scores and analysis}
+\label{sec:score}
+We compute AUROC as the probability that a positive window outscores a reference window, counting ties as one half. We give each table equal weight. The original splits average over available window sizes and, for injections, edit types and strengths. In the equal-history splits we pool the 18 edited windows within each test and compare them with all unedited reference windows. We also report the fraction of windows above a threshold calibrated for a nominal 5\% alarm rate on reference windows.
+
+A \emph{family mean} averages the AUROCs of individual methods. An \emph{ensemble} averages their scores first. We standardise each score on calibration windows, clip it at five standard deviations in either direction and average the available scores for each window. Each ensemble uses calibration windows grouped in the same way as its test windows unless we explicitly hold calibration fixed. BBSD requires labels and is omitted when unavailable. In the original interleaved comparison we swap the roles of two reference subsets for calibration and evaluation and average the results.
+
+\paragraph{Paired comparisons.}
+\label{sec:registration}
+We used \nDev{} tables for development and \nTab{} for evaluation. To compare rankings, we rank the available methods by AUROC within a table, average tied ranks, rescale to $[0,1]$ and take each method's mean over the tables on which it is available. Spearman's $\rho$ compares the resulting mean ranks. To measure agreement on individual tables, we compute $\rho$ within each table first and then average the correlations. For a modification, we subtract the original AUROC from the modified AUROC on the same windows.
+
+Brackets give pointwise 95\% intervals from 10,000 bootstrap resamples of tables. Each draw keeps all conditions for a table together. We recompute the mean rankings and their correlations within each draw before taking differences. The interleaved and forward tests in Table~\ref{tab:hypotheses} use Holm correction within each family. The equal-history results are follow-up analyses of the same tables (Appendix~\ref{app:registration}).

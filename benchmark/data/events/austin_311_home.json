@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Austin 311 Public Data",
+ "publisher": "City of Austin, Texas",
+ "page": "https://data.austintexas.gov/d/xwdj-i9he",
+ "licence": "Public Domain",
+ "licence_url": "https://data.austintexas.gov/api/views/xwdj-i9he.json",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  24328,
+  24846,
+  21056
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://data.austintexas.gov/resource/xwdj-i9he.csv?$select=sr_created_date,sr_type_desc,sr_department_desc,sr_method_received_desc,sr_closed_date,sr_location_zip_code,sr_location_council_district,sr_location_lat,sr_location_long&$where=sr_created_date%20%3E%3D%20'2019-10-22T00:00:00'%20AND%20sr_created_date%20%3C%20'2019-12-17T00:00:00'&$order=sr_created_date,sr_number&$limit=48000",
+   "bytes": 3747106,
+   "sha256": "0100bd79959a6f308b4acaf9172b9d9df4e8baa50881ebdddf2578549be5592c",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.austintexas.gov/resource/xwdj-i9he.csv?$select=sr_created_date,sr_type_desc,sr_department_desc,sr_method_received_desc,sr_closed_date,sr_location_zip_code,sr_location_council_district,sr_location_lat,sr_location_long&$where=sr_created_date%20%3E%3D%20'2020-01-07T00:00:00'%20AND%20sr_created_date%20%3C%20'2020-03-03T00:00:00'&$order=sr_created_date,sr_number&$limit=48000",
+   "bytes": 3836695,
+   "sha256": "2c262721c2e18c291b877718d38f0e03bd450db30056ea5c0f44bc2ae4eb016e",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.austintexas.gov/resource/xwdj-i9he.csv?$select=sr_created_date,sr_type_desc,sr_department_desc,sr_method_received_desc,sr_closed_date,sr_location_zip_code,sr_location_council_district,sr_location_lat,sr_location_long&$where=sr_created_date%20%3E%3D%20'2020-03-24T00:00:00'%20AND%20sr_created_date%20%3C%20'2020-05-19T00:00:00'&$order=sr_created_date,sr_number&$limit=48000",
+   "bytes": 3284093,
+   "sha256": "00fc1cff250a5d7448320dfe60c4f4dfedd245669af9561efbe1e6472b29ddc2",
+   "date": "2026-12-25"
+  }
+ ]
+}

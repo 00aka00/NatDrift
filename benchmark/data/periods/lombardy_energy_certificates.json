@@ -1,0 +1,55 @@
+{
+ "domain": "energy",
+ "name": "Energy performance certificates (CENED+2)",
+ "publisher": "Regione Lombardia (Italy)",
+ "page": "https://www.dati.lombardia.it/d/bbky-sde5",
+ "licence": "CC0 1.0",
+ "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "same_season": true,
+ "note": "Certificates filed in March and April 2018, 2021, 2024. Random order inside a day.",
+ "area": "world",
+ "rows": [
+  28444,
+  38632,
+  48000
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F03%2F2018'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 3633030,
+   "sha256": "0a1706c5dbc9be3d392169f214548129c027238cf99c8ca8bf034090b5c73bd4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F04%2F2018'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 3007355,
+   "sha256": "af0f3f06a712d17cbcd558409a56835ebaf7f29963f045589835fc4942d95782",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F03%2F2021'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 4832468,
+   "sha256": "2c62e3d31b6e17df031ee13c2f462b4cfe2599624f5cfb3cdddf757aeb1b1cf3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F04%2F2021'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 4169246,
+   "sha256": "298a0faacdff503fb9decad45fdcf7eb67c20552b513cc13c1ec30b0e579b485",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F03%2F2024'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 6258353,
+   "sha256": "8a14aaaf0f2235dd9feb0dcc1deb50df6d68ce665da0acf2bc9adff9c535346c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.dati.lombardia.it/resource/bbky-sde5.csv?$select=data_ins,residenziale,classificazione_dpr,unita_immobiliare,nuova_costruzione,passaggio_proprieta,locazione,zona_climatica,anno_costruzione,superf_utile_riscaldata,superf_utile_raffrescata,volume_lordo_riscaldato,climatizzazione_estiva,prod_acqua_calda_sanitaria,classe_energetica,ep_gl_nren,ep_gl_ren,emissioni_co2,consumi_energia_elettrica,consumi_gas_naturale,rapporto_sv,ep_h_nd,ci_tipo_impianto_1,ci_vettore_energetico_1,ci_efficienza_media,comune&$where=data_ins%20like%20'%25%2F04%2F2024'&$order=data_ins,cod_ape&$limit=60000",
+   "bytes": 5642287,
+   "sha256": "719e7dbfed4ecc94ca306759fa3ceeb45771e06cdce459d2ee016b905ceb17a8",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "property and permits",
+ "name": "Well Permits",
+ "publisher": "State of Delaware, Department of Natural Resources and Environmental Control",
+ "page": "https://data.delaware.gov/d/2655-qn8j",
+ "licence": "Public Domain",
+ "licence_url": "https://data.delaware.gov/api/views/2655-qn8j.json",
+ "same_season": true,
+ "note": "Permits approved in 2001-2005, 2007-2011 and 2013-2017 (five years each to reach 17,000 rows). What was not measured is written as 0, as Unknown or left empty, in changing proportion; all are missing here.",
+ "area": "city",
+ "rows": [
+  20772,
+  19859,
+  18467
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://data.delaware.gov/resource/2655-qn8j.csv?$select=permitapprovaldate,welltype,wellstatus,totaldepthactual,estmaxcapacity,estdailyuse,maxwelldiameter,screentop,screenbase,screenmaterial,innercasingbase,innercasingmaterial,groutbase,groutmaterial,gravelbase,gravelmaterial,proposeddrillmethod,pumptestrate,pumpingwaterlevel,staticwaterlevel,county,watershed,basin,potable,replacement,confined,waterleveldate&$where=permitapprovaldate%20%3E%3D%20'2001-01-01'%20AND%20permitapprovaldate%20%3C%20'2006-01-01'&$order=permitapprovaldate,permitnumber&$limit=48000",
+   "bytes": 5515516,
+   "sha256": "19c31054f3feaf671ea72e3cd095d80ca86030d6465c0b7b970d4636babcccbd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.delaware.gov/resource/2655-qn8j.csv?$select=permitapprovaldate,welltype,wellstatus,totaldepthactual,estmaxcapacity,estdailyuse,maxwelldiameter,screentop,screenbase,screenmaterial,innercasingbase,innercasingmaterial,groutbase,groutmaterial,gravelbase,gravelmaterial,proposeddrillmethod,pumptestrate,pumpingwaterlevel,staticwaterlevel,county,watershed,basin,potable,replacement,confined,waterleveldate&$where=permitapprovaldate%20%3E%3D%20'2007-01-01'%20AND%20permitapprovaldate%20%3C%20'2012-01-01'&$order=permitapprovaldate,permitnumber&$limit=48000",
+   "bytes": 5465700,
+   "sha256": "a0404822766385aa1021c1490bc3aa6c72eecd6a3809fee1f603524c7b46dfbd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.delaware.gov/resource/2655-qn8j.csv?$select=permitapprovaldate,welltype,wellstatus,totaldepthactual,estmaxcapacity,estdailyuse,maxwelldiameter,screentop,screenbase,screenmaterial,innercasingbase,innercasingmaterial,groutbase,groutmaterial,gravelbase,gravelmaterial,proposeddrillmethod,pumptestrate,pumpingwaterlevel,staticwaterlevel,county,watershed,basin,potable,replacement,confined,waterleveldate&$where=permitapprovaldate%20%3E%3D%20'2013-01-01'%20AND%20permitapprovaldate%20%3C%20'2018-01-01'&$order=permitapprovaldate,permitnumber&$limit=48000",
+   "bytes": 5002621,
+   "sha256": "47aae6d1a7473bdde873953cc20cc7b383c9378813187745528c5eec87910a80",
+   "date": "2026-12-23"
+  }
+ ]
+}

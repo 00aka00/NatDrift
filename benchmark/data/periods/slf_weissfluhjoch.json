@@ -1,0 +1,25 @@
+{
+ "domain": "weather and ocean",
+ "name": "IMIS snow station Weissfluhjoch WFJ2, 30 minutes",
+ "publisher": "WSL Institute for Snow and Avalanche Research SLF",
+ "page": "https://measurement-data.slf.ch/",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.slf.ch/en/services-and-products/slf-data-service",
+ "same_season": true,
+ "note": "Two hydrological years from October 2009, 2015 and 2021.",
+ "area": "environment",
+ "rows": [
+  34783,
+  35088,
+  35040
+ ],
+ "columns": 12,
+ "files": [
+  {
+   "url": "https://measurement-data.slf.ch/imis/data/by_station/WFJ2.csv",
+   "bytes": 50875490,
+   "sha256": "c17000d84184518de93a92c0b8b9fcb10096d2ca141b289521ffd5d0b7ac10e7",
+   "date": "2026-12-23"
+  }
+ ]
+}

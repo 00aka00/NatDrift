@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "311 Service Requests from 2020 to Present",
+ "publisher": "New York City, 311",
+ "page": "https://data.cityofnewyork.us/d/erm2-nwe9",
+ "licence": "Terms of the city",
+ "licence_url": "https://opendata.cityofnewyork.us/overview/",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  42586,
+  43577,
+  33332
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?$select=created_date,agency,complaint_type,location_type,incident_zip,borough,open_data_channel_type,community_board,latitude,longitude&$where=created_date%20%3E%3D%20'2020-01-26T00:00:00'%20AND%20created_date%20%3C%20'2020-02-02T00:00:00'&$order=created_date,unique_key&$limit=48000",
+   "bytes": 6301658,
+   "sha256": "bb0fd06affa8b54e420fb14c6984a47759d6d0a1e33a966466b7a3aba002dc32",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?$select=created_date,agency,complaint_type,location_type,incident_zip,borough,open_data_channel_type,community_board,latitude,longitude&$where=created_date%20%3E%3D%20'2020-02-23T00:00:00'%20AND%20created_date%20%3C%20'2020-03-01T00:00:00'&$order=created_date,unique_key&$limit=48000",
+   "bytes": 6440417,
+   "sha256": "21db7d489a8cffb5f7b9387fe2199e75f61dee6a983f77a556cc405cf0941418",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/erm2-nwe9.csv?$select=created_date,agency,complaint_type,location_type,incident_zip,borough,open_data_channel_type,community_board,latitude,longitude&$where=created_date%20%3E%3D%20'2020-03-22T00:00:00'%20AND%20created_date%20%3C%20'2020-03-29T00:00:00'&$order=created_date,unique_key&$limit=48000",
+   "bytes": 4955209,
+   "sha256": "2875d3449672ed94ec9249f670ddf6783fba24301a8a9f735de47570bde039bb",
+   "date": "2026-12-25"
+  }
+ ]
+}

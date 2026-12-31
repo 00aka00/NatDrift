@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "CWFIS Fire M3 hotspots with fuel, weather and fire weather index, North America",
+ "publisher": "Natural Resources Canada",
+ "page": "https://cwfis.cfs.nrcan.gc.ca/downloads/hotspots/archive/",
+ "licence": "Open Government Licence - Canada",
+ "licence_url": "https://cwfis.cfs.nrcan.gc.ca/downloads/licence.txt",
+ "same_season": true,
+ "note": "21 March to 12 April of 2012, 2014 and 2016 (the 2016 file has holes of days before 21 March; one more day would pass 48,000 rows). A radiative power of 0 means not given; ecozones 5a, 6a and 6b are 5 and 6.",
+ "area": "environment",
+ "rows": [
+  20591,
+  33691,
+  47207
+ ],
+ "columns": 25,
+ "files": [
+  {
+   "url": "https://cwfis.cfs.nrcan.gc.ca/downloads/hotspots/archive/2012_hotspots.zip",
+   "bytes": 32256524,
+   "sha256": "88bafcff7717d19df3ae8d6a54d643417ccc749b11445be1cdba69dc7e978fd2",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cwfis.cfs.nrcan.gc.ca/downloads/hotspots/archive/2014_hotspots.zip",
+   "bytes": 54815373,
+   "sha256": "f2b910e673f349a7b1ad64ee818bacdec997a14c876f43719591df4218a1077e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cwfis.cfs.nrcan.gc.ca/downloads/hotspots/archive/2016_hotspots.zip",
+   "bytes": 26394939,
+   "sha256": "f7e53d3efe07ab0e313da57abbe306a53de164fcd58a421c2a8677789f11e75b",
+   "date": "2026-12-23"
+  }
+ ]
+}

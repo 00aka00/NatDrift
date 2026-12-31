@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Registered vehicles by first Dutch registration",
+ "publisher": "RDW (Netherlands)",
+ "page": "https://opendata.rdw.nl/Voertuigen/Open-Data-RDW-Gekentekende_voertuigen/m9d7-ebf2",
+ "licence": "public domain",
+ "licence_url": "https://opendata.rdw.nl/api/views/m9d7-ebf2.json",
+ "same_season": true,
+ "note": "Vehicles first registered from 1 March 2015, 2018, 2022, as in the register at the download. Random order inside a day.",
+ "area": "world",
+ "rows": [
+  44981,
+  48000,
+  48000
+ ],
+ "columns": 19,
+ "files": [
+  {
+   "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=datum_eerste_tenaamstelling_in_nederland_dt,voertuigsoort,merk,inrichting,aantal_zitplaatsen,eerste_kleur,aantal_cilinders,cilinderinhoud,massa_ledig_voertuig,toegestane_maximum_massa_voertuig,massa_rijklaar,maximum_massa_trekken_ongeremd,maximum_trekken_massa_geremd,catalogusprijs,aantal_deuren,aantal_wielen,europese_voertuigcategorie,vermogen_massarijklaar,wielbasis,bruto_bpm,zuinigheidsclassificatie&$where=datum_eerste_tenaamstelling_in_nederland_dt%20%3E%3D%20'2015-03-01T00:00:00'%20AND%20datum_eerste_tenaamstelling_in_nederland_dt%20%3C%20'2015-04-01T00:00:00'&$order=datum_eerste_tenaamstelling_in_nederland_dt,kenteken&$limit=60000",
+   "bytes": 6884078,
+   "sha256": "73350e1f62ed22ed5bc4f49028f23f9e7d388dfb882270284a271be9ee14e529",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=datum_eerste_tenaamstelling_in_nederland_dt,voertuigsoort,merk,inrichting,aantal_zitplaatsen,eerste_kleur,aantal_cilinders,cilinderinhoud,massa_ledig_voertuig,toegestane_maximum_massa_voertuig,massa_rijklaar,maximum_massa_trekken_ongeremd,maximum_trekken_massa_geremd,catalogusprijs,aantal_deuren,aantal_wielen,europese_voertuigcategorie,vermogen_massarijklaar,wielbasis,bruto_bpm,zuinigheidsclassificatie&$where=datum_eerste_tenaamstelling_in_nederland_dt%20%3E%3D%20'2018-03-01T00:00:00'%20AND%20datum_eerste_tenaamstelling_in_nederland_dt%20%3C%20'2018-04-01T00:00:00'&$order=datum_eerste_tenaamstelling_in_nederland_dt,kenteken&$limit=60000",
+   "bytes": 9221002,
+   "sha256": "4bc40c8c94ac3d503a8905fb0296dfbaccaf4c61e7827bb37b497f2f66557207",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv?$select=datum_eerste_tenaamstelling_in_nederland_dt,voertuigsoort,merk,inrichting,aantal_zitplaatsen,eerste_kleur,aantal_cilinders,cilinderinhoud,massa_ledig_voertuig,toegestane_maximum_massa_voertuig,massa_rijklaar,maximum_massa_trekken_ongeremd,maximum_trekken_massa_geremd,catalogusprijs,aantal_deuren,aantal_wielen,europese_voertuigcategorie,vermogen_massarijklaar,wielbasis,bruto_bpm,zuinigheidsclassificatie&$where=datum_eerste_tenaamstelling_in_nederland_dt%20%3E%3D%20'2022-03-01T00:00:00'%20AND%20datum_eerste_tenaamstelling_in_nederland_dt%20%3C%20'2022-04-01T00:00:00'&$order=datum_eerste_tenaamstelling_in_nederland_dt,kenteken&$limit=60000",
+   "bytes": 8601204,
+   "sha256": "f18068220867842708ca9e0fce887e22bc4712263c1b3b8969638a404a3d418b",
+   "date": "2026-12-23"
+  }
+ ]
+}

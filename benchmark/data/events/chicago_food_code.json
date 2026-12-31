@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Food Inspections",
+ "publisher": "City of Chicago, Department of Public Health",
+ "page": "https://data.cityofchicago.org/d/4ijn-s7e5",
+ "licence": "Terms of the city",
+ "licence_url": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+ "same_season": false,
+ "note": "Half years. Derived: number of violations.",
+ "area": "events",
+ "rows": [
+  10233,
+  9395,
+  7796
+ ],
+ "columns": 8,
+ "files": [
+  {
+   "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.csv?$select=inspection_date,facility_type,risk,zip,inspection_type,results,violations,latitude,longitude&$where=inspection_date%20%3E%3D%20'2017-07-01T00:00:00'%20AND%20inspection_date%20%3C%20'2018-01-01T00:00:00'&$order=inspection_date,inspection_id&$limit=48000",
+   "bytes": 9266799,
+   "sha256": "518d926ae8105831dcb70777f97c7c87863f8d2d56fc4d70c4c787b1e3be5d1c",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.csv?$select=inspection_date,facility_type,risk,zip,inspection_type,results,violations,latitude,longitude&$where=inspection_date%20%3E%3D%20'2018-01-01T00:00:00'%20AND%20inspection_date%20%3C%20'2018-07-01T00:00:00'&$order=inspection_date,inspection_id&$limit=48000",
+   "bytes": 9685955,
+   "sha256": "b6f734822e2e2de79b9df4eb1a8bda28105a51e739a28f1cce9c11cf09d21650",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/4ijn-s7e5.csv?$select=inspection_date,facility_type,risk,zip,inspection_type,results,violations,latitude,longitude&$where=inspection_date%20%3E%3D%20'2018-07-01T00:00:00'%20AND%20inspection_date%20%3C%20'2019-01-01T00:00:00'&$order=inspection_date,inspection_id&$limit=48000",
+   "bytes": 10302076,
+   "sha256": "a2c5cb9da6e485147ddf2df5a1532bda33ed38280caece9ee00a599c1eeec31b",
+   "date": "2026-12-25"
+  }
+ ]
+}

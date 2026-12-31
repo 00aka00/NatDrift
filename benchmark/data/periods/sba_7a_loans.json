@@ -1,0 +1,55 @@
+{
+ "domain": "business and finance",
+ "name": "7(a) loan approvals (FOIA files as of 2026-09-30)",
+ "publisher": "US Small Business Administration",
+ "page": "https://data.sba.gov/dataset/7a-504-foia",
+ "licence": "U.S. Government Works",
+ "licence_url": "https://data.sba.gov/dataset/7a-504-foia",
+ "same_season": true,
+ "note": "Approvals from 1 October to 30 June, beginning in 2009, 2014 and 2019. Industry codes are cut to the sector, which the NAICS revisions left unchanged. The age of the business is left out because its answers were replaced in 2018.",
+ "area": "federal",
+ "rows": [
+  37047,
+  44551,
+  30811
+ ],
+ "columns": 13,
+ "files": [
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+   "bytes": 28000000,
+   "sha256": "0355fb99e67b2636e6d785f60b0d8c29093b7c1f9f624bdba1d2cde7ca99913b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+   "bytes": 1500,
+   "sha256": "b3a815739a9081b0e8ae24d195aab414d932fdfc94ead95868855f864b692f60",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+   "bytes": 32000000,
+   "sha256": "faee1c858b26737120c340cbfc8b59d7537cd72a62d99d05ae34f566b89c9412",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2010_FY2019_asof_260930.csv",
+   "bytes": 1500,
+   "sha256": "b3a815739a9081b0e8ae24d195aab414d932fdfc94ead95868855f864b692f60",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2020_Present_asof_260930.csv",
+   "bytes": 28000000,
+   "sha256": "ec796421eb0ba48180909eb39ff5a514e244419d61277ace3a805b329633bed5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.sba.gov/sites/default/files/uploaded_resources/FOIA_7a_FY2020_Present_asof_260930.csv",
+   "bytes": 1500,
+   "sha256": "47519cc7d41a86a32e3bf5282124674bf593417a96c76e9d972e6289f7c90d8e",
+   "date": "2026-12-23"
+  }
+ ]
+}

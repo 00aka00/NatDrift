@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Traffic Crashes - Crashes",
+ "publisher": "City of Chicago",
+ "page": "https://data.cityofchicago.org/d/85ca-t3if",
+ "licence": "Terms of the city",
+ "licence_url": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  17893,
+  16467,
+  8744
+ ],
+ "columns": 20,
+ "files": [
+  {
+   "url": "https://data.cityofchicago.org/resource/85ca-t3if.csv?$select=crash_date,posted_speed_limit,traffic_control_device,device_condition,weather_condition,lighting_condition,first_crash_type,trafficway_type,alignment,roadway_surface_cond,road_defect,report_type,crash_type,damage,prim_contributory_cause,num_units,street_direction,injuries_total,latitude,longitude&$where=crash_date%20%3E%3D%20'2019-10-19T00:00:00'%20AND%20crash_date%20%3C%20'2019-12-14T00:00:00'&$order=crash_date,crash_record_id&$limit=48000",
+   "bytes": 5249784,
+   "sha256": "9b33626b25b7811d305b4485f353106cf79d3162c9d03f1bef408b82f9f51b28",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/85ca-t3if.csv?$select=crash_date,posted_speed_limit,traffic_control_device,device_condition,weather_condition,lighting_condition,first_crash_type,trafficway_type,alignment,roadway_surface_cond,road_defect,report_type,crash_type,damage,prim_contributory_cause,num_units,street_direction,injuries_total,latitude,longitude&$where=crash_date%20%3E%3D%20'2020-01-04T00:00:00'%20AND%20crash_date%20%3C%20'2020-02-29T00:00:00'&$order=crash_date,crash_record_id&$limit=48000",
+   "bytes": 4841771,
+   "sha256": "dce603974b378f0b6e235de047ca3956b1a3460e6c628e804ad92580e17855a4",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/85ca-t3if.csv?$select=crash_date,posted_speed_limit,traffic_control_device,device_condition,weather_condition,lighting_condition,first_crash_type,trafficway_type,alignment,roadway_surface_cond,road_defect,report_type,crash_type,damage,prim_contributory_cause,num_units,street_direction,injuries_total,latitude,longitude&$where=crash_date%20%3E%3D%20'2020-03-21T00:00:00'%20AND%20crash_date%20%3C%20'2020-05-16T00:00:00'&$order=crash_date,crash_record_id&$limit=48000",
+   "bytes": 2548074,
+   "sha256": "581486bb21c0871cfcb8563e085f221fc44f9645cd2c44f4f7f35676dda4c316",
+   "date": "2026-12-25"
+  }
+ ]
+}

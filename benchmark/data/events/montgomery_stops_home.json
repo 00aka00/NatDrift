@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Traffic Violations",
+ "publisher": "Montgomery County, Maryland, Police",
+ "page": "https://data.montgomerycountymd.gov/d/4mse-ku6q",
+ "licence": "Terms of the county",
+ "licence_url": "https://data.montgomerycountymd.gov/terms-of-use",
+ "same_season": false,
+ "note": "One row per violation.",
+ "area": "events",
+ "rows": [
+  24726,
+  27982,
+  4481
+ ],
+ "columns": 21,
+ "files": [
+  {
+   "url": "https://data.montgomerycountymd.gov/resource/4mse-ku6q.csv?$select=date_of_stop,time_of_stop,subagency,accident,belts,personal_injury,property_damage,commercial_license,commercial_vehicle,alcohol,state,vehicle_type,year,color,violation_type,contributed_to_accident,race,gender,driver_state,arrest_type,latitude,longitude&$where=date_of_stop%20%3E%3D%20'2019-10-28T00:00:00'%20AND%20date_of_stop%20%3C%20'2019-12-23T00:00:00'&$order=date_of_stop,time_of_stop,seq_id&$limit=48000",
+   "bytes": 5676526,
+   "sha256": "cd4a871a32e1743f4084f656cd42b30acc446832de52f0218103faa3fa00ac7a",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.montgomerycountymd.gov/resource/4mse-ku6q.csv?$select=date_of_stop,time_of_stop,subagency,accident,belts,personal_injury,property_damage,commercial_license,commercial_vehicle,alcohol,state,vehicle_type,year,color,violation_type,contributed_to_accident,race,gender,driver_state,arrest_type,latitude,longitude&$where=date_of_stop%20%3E%3D%20'2020-01-13T00:00:00'%20AND%20date_of_stop%20%3C%20'2020-03-09T00:00:00'&$order=date_of_stop,time_of_stop,seq_id&$limit=48000",
+   "bytes": 6425759,
+   "sha256": "8a66f603d0526c815d6c339dc07732bac426a03200ee0bca1b0bc302784f2484",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.montgomerycountymd.gov/resource/4mse-ku6q.csv?$select=date_of_stop,time_of_stop,subagency,accident,belts,personal_injury,property_damage,commercial_license,commercial_vehicle,alcohol,state,vehicle_type,year,color,violation_type,contributed_to_accident,race,gender,driver_state,arrest_type,latitude,longitude&$where=date_of_stop%20%3E%3D%20'2020-03-30T00:00:00'%20AND%20date_of_stop%20%3C%20'2020-05-25T00:00:00'&$order=date_of_stop,time_of_stop,seq_id&$limit=48000",
+   "bytes": 1028448,
+   "sha256": "1a2ee4170e58b075db6aab2029595d7279a41537476b937a977a52cbe18e31ff",
+   "date": "2026-12-25"
+  }
+ ]
+}

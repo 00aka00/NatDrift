@@ -1,0 +1,25 @@
+{
+ "domain": "energy",
+ "name": "Production and Consumption - Settlement, hourly, DK1 and DK2",
+ "publisher": "Energinet (Denmark)",
+ "page": "https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://www.energidataservice.dk/terms-and-conditions",
+ "same_season": true,
+ "note": "2021, 2022, 2024. Dropped: ExchangeGB_MWh (no cable in 2021).",
+ "area": "environment",
+ "rows": [
+  17520,
+  17520,
+  17568
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://api.energidataservice.dk/dataset/ProductionConsumptionSettlement/download?format=CSV&start=2021-01-01T00:00&end=2025-01-01T01:00&sort=HourUTC%20asc",
+   "bytes": 19859249,
+   "sha256": "db6d458243bbc59b1d81fedd0358d609f6801ba550e7d13b1ebbaeaaa62efab4",
+   "date": "2026-12-23"
+  }
+ ]
+}

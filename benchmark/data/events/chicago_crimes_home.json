@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Crimes - 2001 to Present",
+ "publisher": "Chicago Police Department",
+ "page": "https://data.cityofchicago.org/d/ijzp-q8t2",
+ "licence": "Terms of the city",
+ "licence_url": "https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  37847,
+  35328,
+  24935
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://data.cityofchicago.org/resource/ijzp-q8t2.csv?$select=date,primary_type,location_description,arrest,domestic,district,ward,community_area,latitude,longitude&$where=date%20%3E%3D%20'2019-10-19T00:00:00'%20AND%20date%20%3C%20'2019-12-14T00:00:00'&$order=date,id&$limit=48000",
+   "bytes": 4361850,
+   "sha256": "5cc553666a682f182198a5b2620a510a05d37a23cd344ce7d504d854ac9c0492",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/ijzp-q8t2.csv?$select=date,primary_type,location_description,arrest,domestic,district,ward,community_area,latitude,longitude&$where=date%20%3E%3D%20'2020-01-04T00:00:00'%20AND%20date%20%3C%20'2020-02-29T00:00:00'&$order=date,id&$limit=48000",
+   "bytes": 4079084,
+   "sha256": "9058229eeae4bf0fb614d7786016cc11779cfc5fa2daccc6e16efa1383671209",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofchicago.org/resource/ijzp-q8t2.csv?$select=date,primary_type,location_description,arrest,domestic,district,ward,community_area,latitude,longitude&$where=date%20%3E%3D%20'2020-03-21T00:00:00'%20AND%20date%20%3C%20'2020-05-16T00:00:00'&$order=date,id&$limit=48000",
+   "bytes": 2879005,
+   "sha256": "0476b009877d25346cc7b14be36f1a75e77d6f27cc5db58c5ab6da87bdd934d9",
+   "date": "2026-12-25"
+  }
+ ]
+}

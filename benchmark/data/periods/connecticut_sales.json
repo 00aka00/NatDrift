@@ -1,0 +1,37 @@
+{
+ "domain": "property and permits",
+ "name": "Real Estate Sales 2001-2024 GL",
+ "publisher": "State of Connecticut, Office of Policy and Management",
+ "page": "https://data.ct.gov/d/5mzw-sjtu",
+ "licence": "Public Domain",
+ "licence_url": "https://data.ct.gov/api/views/5mzw-sjtu.json",
+ "same_season": true,
+ "note": "Sales recorded in January-October 2010, 2016 and 2022. propertytype left out: it repeated residentialtype until the coding changed.",
+ "area": "city",
+ "rows": [
+  33273,
+  39438,
+  45146
+ ],
+ "columns": 5,
+ "files": [
+  {
+   "url": "https://data.ct.gov/resource/5mzw-sjtu.csv?$select=daterecorded,town,assessedvalue,saleamount,salesratio,residentialtype,nonusecode&$where=daterecorded%20%3E%3D%20'2010-01-01'%20AND%20daterecorded%20%3C%20'2010-11-01'&$order=daterecorded,town,serialnumber&$limit=48000",
+   "bytes": 2971129,
+   "sha256": "c3d009a4263b1844e11b51bf48ff12acee04d541b10281fca703841303ef9f87",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.ct.gov/resource/5mzw-sjtu.csv?$select=daterecorded,town,assessedvalue,saleamount,salesratio,residentialtype,nonusecode&$where=daterecorded%20%3E%3D%20'2016-01-01'%20AND%20daterecorded%20%3C%20'2016-11-01'&$order=daterecorded,town,serialnumber&$limit=48000",
+   "bytes": 3496327,
+   "sha256": "196bdfb8ffc5cee0e21fb5cbbfba2133dc77aa17a98b655ab25ac03fd07e2ab9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.ct.gov/resource/5mzw-sjtu.csv?$select=daterecorded,town,assessedvalue,saleamount,salesratio,residentialtype,nonusecode&$where=daterecorded%20%3E%3D%20'2022-01-01'%20AND%20daterecorded%20%3C%20'2022-11-01'&$order=daterecorded,town,serialnumber&$limit=48000",
+   "bytes": 3770101,
+   "sha256": "62a6a6bdb0896f1c8efaffe34ee00536bc6ec5c68508cdfd810154d7dda41a1d",
+   "date": "2026-12-23"
+  }
+ ]
+}

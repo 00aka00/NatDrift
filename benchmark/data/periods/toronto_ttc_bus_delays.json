@@ -1,0 +1,31 @@
+{
+ "domain": "transport",
+ "name": "Bus delays",
+ "publisher": "Toronto Transit Commission",
+ "page": "https://open.toronto.ca/dataset/ttc-bus-delay-data/",
+ "licence": "Open Government Licence - Toronto 1.0",
+ "licence_url": "https://open.toronto.ca/open-data-licence/",
+ "same_season": true,
+ "note": "Incidents of January to June 2024, 2025, 2026 by minute. The cause is left out: it is a text of 12 classes in 2024 and a code from another list since 2025. Line reduced to the route number, everything else in that field is OTHER.",
+ "area": "world",
+ "rows": [
+  29806,
+  30052,
+  30534
+ ],
+ "columns": 6,
+ "files": [
+  {
+   "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/e271cdae-8788-4980-96ce-6a5c95bc6618/resource/7823b829-9952-4e4c-ac8f-0fe2ef53901c/download/ttc-bus-delay-data-2024.xlsx",
+   "bytes": 3590303,
+   "sha256": "f7ce2abb67d326c2d2b0762484a33107641441661fdaa3b67e887ef55bc52c15",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://ckan0.cf.opendata.inter.prod-toronto.ca/dataset/e271cdae-8788-4980-96ce-6a5c95bc6618/resource/b5725365-9252-4bfe-b6f4-cda7ddf74341/download/ttc-bus-delay-data-since-2025.csv",
+   "bytes": 10936480,
+   "sha256": "f1c8bda34fa8bc7e1268176272ccb0e5245821915c95d74be060f9afd531e797",
+   "date": "2026-12-23"
+  }
+ ]
+}

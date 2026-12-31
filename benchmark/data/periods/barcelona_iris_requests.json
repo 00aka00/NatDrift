@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "IRIS incidents, complaints and queries",
+ "publisher": "Ajuntament de Barcelona (Spain)",
+ "page": "https://opendata-ajuntament.barcelona.cat/data/en/dataset/iris",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "Requests closed from 1 January 2019, 2021, 2024 by day of closing, random order inside a day (the files sort the requests of a day by age). Derived: days from request to closing.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://opendata-ajuntament.barcelona.cat/data/dataset/15b349cd-3d4d-4a62-9ad3-d67230029a23/resource/135b0237-53c4-4235-89a5-43f6ac6c5f2e/download/2019_peticions_ciutadanes.csv",
+   "bytes": 49298454,
+   "sha256": "41cb7f8723df80e03a396641681720d6df537c0abfc63622f2065f750a8b3422",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata-ajuntament.barcelona.cat/data/dataset/15b349cd-3d4d-4a62-9ad3-d67230029a23/resource/a280585e-30d4-45dc-8324-8fd1d2ac193b/download",
+   "bytes": 14000000,
+   "sha256": "20b0489495baf2f173ed63dc5b46e0d447d1ef4e6f37fad7854ef411330eb92f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata-ajuntament.barcelona.cat/data/dataset/15b349cd-3d4d-4a62-9ad3-d67230029a23/resource/3e988471-ee40-4431-9095-8081fdd651ff/download",
+   "bytes": 14000000,
+   "sha256": "84bfdae6c115375e898ffa80d1d8556d749a703842f32a088ba0524d0b90acc6",
+   "date": "2026-12-23"
+  }
+ ]
+}

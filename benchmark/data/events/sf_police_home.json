@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Police Department Incident Reports: 2018 to Present",
+ "publisher": "San Francisco Police Department",
+ "page": "https://data.sfgov.org/d/wg3w-h783",
+ "licence": "PDDL",
+ "licence_url": "https://data.sfgov.org/api/views/wg3w-h783.json",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  22578,
+  21582,
+  14248
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://data.sfgov.org/resource/wg3w-h783.csv?$select=incident_datetime,report_datetime,report_type_code,filed_online,incident_category,resolution,police_district,supervisor_district,latitude,longitude&$where=incident_datetime%20%3E%3D%20'2019-10-15T00:00:00'%20AND%20incident_datetime%20%3C%20'2019-12-10T00:00:00'&$order=incident_datetime,row_id&$limit=48000",
+   "bytes": 3348171,
+   "sha256": "05bac3e31316c193b94a66ae8f70ec80bed34784241687423e863b23bf178519",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/wg3w-h783.csv?$select=incident_datetime,report_datetime,report_type_code,filed_online,incident_category,resolution,police_district,supervisor_district,latitude,longitude&$where=incident_datetime%20%3E%3D%20'2019-12-31T00:00:00'%20AND%20incident_datetime%20%3C%20'2020-02-25T00:00:00'&$order=incident_datetime,row_id&$limit=48000",
+   "bytes": 3205624,
+   "sha256": "62683200cac17bb58de2bfa6adb262a77040ebbfd14030816938a7becb7b172e",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/wg3w-h783.csv?$select=incident_datetime,report_datetime,report_type_code,filed_online,incident_category,resolution,police_district,supervisor_district,latitude,longitude&$where=incident_datetime%20%3E%3D%20'2020-03-17T00:00:00'%20AND%20incident_datetime%20%3C%20'2020-05-12T00:00:00'&$order=incident_datetime,row_id&$limit=48000",
+   "bytes": 2126815,
+   "sha256": "8ad27ac0998c437728c847782589b46ff8a67196e6c841151a4ea565c145a1f0",
+   "date": "2026-12-25"
+  }
+ ]
+}

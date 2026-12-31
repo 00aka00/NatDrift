@@ -1,0 +1,25 @@
+{
+ "domain": "public safety",
+ "name": "Fire brigade incident records",
+ "publisher": "London Fire Brigade",
+ "page": "https://data.london.gov.uk/dataset/london-fire-brigade-incident-records-em8xy",
+ "licence": "Open Government Licence 2.0",
+ "licence_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/",
+ "same_season": true,
+ "note": "Incidents from 1 January to 30 June 2009, 2013, 2017 by time of call.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 16,
+ "files": [
+  {
+   "url": "https://data.london.gov.uk/download/em8xy/73728cf4-b70e-48e2-9b97-4e4341a2110d/LFB%20Incident%20data%20from%202009%20-%202017.csv",
+   "bytes": 328582222,
+   "sha256": "2b1f627b02826672c8ba65472d7b5078954a8f93ad6f6333fc06e4c7c27adfcf",
+   "date": "2026-12-23"
+  }
+ ]
+}

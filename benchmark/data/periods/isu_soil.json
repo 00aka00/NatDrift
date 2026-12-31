@@ -1,0 +1,37 @@
+{
+ "domain": "weather and ocean",
+ "name": "Soil Moisture Network, station AEEI4, hourly",
+ "publisher": "Iowa State University, Iowa Environmental Mesonet",
+ "page": "https://mesonet.agron.iastate.edu/agclimate/",
+ "licence": "public domain",
+ "licence_url": "https://mesonet.agron.iastate.edu/disclaimer.php",
+ "same_season": true,
+ "note": "Two years from October 2015, 2018 and 2020: solar radiation and evapotranspiration are recorded in other units before 24 May 2015, and sensors of the station fail one after the other from October 2022. October 2017 is as near to the midpoint but has a hole of 20 days.",
+ "area": "environment",
+ "rows": [
+  17544,
+  17497,
+  17520
+ ],
+ "columns": 13,
+ "files": [
+  {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/isusm.py?mode=hourly&station=AEEI4&year1=2015&month1=10&day1=1&hour1=0&minute1=0&year2=2017&month2=10&day2=1&hour2=0&minute2=0&format=comma&missing=-99&tz=UTC",
+   "bytes": 3306123,
+   "sha256": "4d285fcb7c6aa341fb1881cd3977161ed5520d115989ac40347902c551a7c76c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/isusm.py?mode=hourly&station=AEEI4&year1=2018&month1=10&day1=1&hour1=0&minute1=0&year2=2020&month2=10&day2=1&hour2=0&minute2=0&format=comma&missing=-99&tz=UTC",
+   "bytes": 3442420,
+   "sha256": "34c6d31750ee329e2727c7286d1f3ff14917fca32e5fe9a6dddd500f3c94d1fb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/isusm.py?mode=hourly&station=AEEI4&year1=2020&month1=10&day1=1&hour1=0&minute1=0&year2=2022&month2=10&day2=1&hour2=0&minute2=0&format=comma&missing=-99&tz=UTC",
+   "bytes": 3079673,
+   "sha256": "249c362e1919cd7dac6f07590d698545dfa3d553de1bbf20152f9225f9e6bea3",
+   "date": "2026-12-23"
+  }
+ ]
+}

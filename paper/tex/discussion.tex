@@ -1,0 +1,14 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Evaluating a modification.}
+On the crash reports in Table~\ref{tab:example}, the reweighted ensemble detects injected changes more accurately on random groups than on consecutive blocks. The original ensemble benefits even more from random grouping. As a result, adding the weights lowers AUROC on random groups while raising it on consecutive blocks. To decide whether to keep the weights for a stream of consecutive reports, compare the two versions on the same consecutive blocks.
+
+\paragraph{Choosing a cutoff.}
+We calibrated the same ensemble twice on 2,400 records. In the chronological split, random grouping flagged \chroRandAlarm{} of later reference blocks, compared with \chroBlockAlarm{} after consecutive grouping (Figure~\ref{fig:decisions}, right). The paired difference was \chroAlarmGap{} percentage points. In the whole-period split the corresponding rates were \wholeRandAlarm{} and \wholeBlockAlarm{}. The cutoff in each case is the largest of 24 calibration scores. The lower alarm rate coincided with few alarms after the documented events (Section~\ref{sec:harm}).
+
+\paragraph{Scope.}
+Period membership captures seasonality and changes in reporting as well as shifts that may matter to a user. The loss analysis covers one classifier and a binary target. Most publishers are public bodies in Europe or North America. We use one randomisation per table and cannot recover the order within tied timestamps. Our model assumes independent features and known design effects. In practice the estimates come from a limited number of blocks. A change concentrated in a volatile feature can be harder to detect after reweighting.
+
+\section{Conclusion}
+In NatDrift~2, mean detector rankings agreed more closely across window types than across sources of change. Even when the overall rankings were similar, agreement varied from table to table and random windows gave smaller estimates of the average benefit of reweighting on injected changes. Switching to consecutive windows often changed which detector won, with little average difference in later AUROC.

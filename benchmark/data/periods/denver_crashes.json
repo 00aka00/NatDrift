@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "City of Denver Traffic Accidents",
+ "publisher": "City and County of Denver",
+ "page": "https://data.colorado.gov/d/cpwf-cznk",
+ "licence": "Public Domain",
+ "licence_url": "https://data.colorado.gov/api/views/cpwf-cznk.json",
+ "same_season": true,
+ "note": "Crashes reported in 2014-2015, 2018-2019 and 2022-2023. A new crash form came into use in the third period: the columns on harmful events, road description and contour, vehicle type, movement, driver action and driver condition were split into other categories and are left out.",
+ "area": "city",
+ "rows": [
+  47905,
+  48000,
+  36451
+ ],
+ "columns": 11,
+ "files": [
+  {
+   "url": "https://data.colorado.gov/resource/cpwf-cznk.csv?$select=reported_d,top_traffi,district_i,neighborho,bicycle_in,pedestrian,road_locat,road_condi,light_cond,tu1_travel,tu2_travel,seriously_,fatalities&$where=reported_d%20%3E%3D%20'1388534400000'%20AND%20reported_d%20%3C%20'1451606400000'&$order=reported_d,objectid_1&$limit=48000",
+   "bytes": 6080641,
+   "sha256": "98dd349c8ec71b2ed0cfc34219b20b1d0f775bb579ab01134993ab862cba1d5c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.colorado.gov/resource/cpwf-cznk.csv?$select=reported_d,top_traffi,district_i,neighborho,bicycle_in,pedestrian,road_locat,road_condi,light_cond,tu1_travel,tu2_travel,seriously_,fatalities&$where=reported_d%20%3E%3D%20'1514764800000'%20AND%20reported_d%20%3C%20'1577836800000'&$order=reported_d,objectid_1&$limit=48000",
+   "bytes": 6093628,
+   "sha256": "0a8148bbbcbea20fa426fe8820ceba9d5efea707ae042a0b9b82de6b3ad0ad62",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.colorado.gov/resource/cpwf-cznk.csv?$select=reported_d,top_traffi,district_i,neighborho,bicycle_in,pedestrian,road_locat,road_condi,light_cond,tu1_travel,tu2_travel,seriously_,fatalities&$where=reported_d%20%3E%3D%20'1640995200000'%20AND%20reported_d%20%3C%20'1704067200000'&$order=reported_d,objectid_1&$limit=48000",
+   "bytes": 4652143,
+   "sha256": "2dbec56b7ef2b9fccca330ee82253a040e1f50c8b3a7bea3bc57ed2b958c3b50",
+   "date": "2026-12-23"
+  }
+ ]
+}

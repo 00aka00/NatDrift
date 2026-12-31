@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "2019 Green Taxi Trip Data",
+ "publisher": "New York City Taxi and Limousine Commission",
+ "page": "https://data.cityofnewyork.us/d/q5mz-t52e",
+ "licence": "Terms of the city",
+ "licence_url": "https://opendata.cityofnewyork.us/overview/",
+ "same_season": false,
+ "note": "From Saturday on. The column of the surcharge itself is left out.",
+ "area": "events",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://data.cityofnewyork.us/resource/q5mz-t52e.csv?$select=lpep_pickup_datetime,lpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=lpep_pickup_datetime%20%3E%3D%20'2019-01-19T00:00:00'%20AND%20lpep_pickup_datetime%20%3C%20'2019-01-26T00:00:00'&$order=lpep_pickup_datetime,lpep_dropoff_datetime&$limit=48000",
+   "bytes": 5366886,
+   "sha256": "7b5aec46c43a24366cd2a718f26e907903772ce7761acf8cbf7735c8df6f9f12",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/q5mz-t52e.csv?$select=lpep_pickup_datetime,lpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=lpep_pickup_datetime%20%3E%3D%20'2019-01-26T00:00:00'%20AND%20lpep_pickup_datetime%20%3C%20'2019-02-02T00:00:00'&$order=lpep_pickup_datetime,lpep_dropoff_datetime&$limit=48000",
+   "bytes": 5376928,
+   "sha256": "d80e1ebce8bab13aee8c4673410dc3d51749dd2a41d85631ecc6d3ab9f29bd13",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/q5mz-t52e.csv?$select=lpep_pickup_datetime,lpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=lpep_pickup_datetime%20%3E%3D%20'2019-02-02T00:00:00'%20AND%20lpep_pickup_datetime%20%3C%20'2019-02-09T00:00:00'&$order=lpep_pickup_datetime,lpep_dropoff_datetime&$limit=48000",
+   "bytes": 5379399,
+   "sha256": "c815062a9169f4d8c05a1c3f0e2a7760c3a5263e0a3e840216ef05669e4d7db6",
+   "date": "2026-12-25"
+  }
+ ]
+}

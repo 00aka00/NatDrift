@@ -1,0 +1,109 @@
+{
+ "domain": "property and permits",
+ "name": "HDB resale flat prices",
+ "publisher": "Housing & Development Board (Singapore)",
+ "page": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view",
+ "licence": "Singapore Open Data Licence 1.0",
+ "licence_url": "https://data.gov.sg/open-data-licence",
+ "same_season": true,
+ "note": "January of year one to September of year two, from 2017, 2020, 2023. Time is the month; random order inside a month.",
+ "area": "world",
+ "rows": [
+  36789,
+  44933,
+  47406
+ ],
+ "columns": 6,
+ "files": [
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=0",
+   "bytes": 2816163,
+   "sha256": "f036082bfe1feefdc5af12f461e0ab4b1fcc75d44fd1171a9a8d3281cea8d581",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=10000",
+   "bytes": 2827724,
+   "sha256": "de434169844df7797cb5065b27ac109f161db8dd5758f8d49d04035c76abfdee",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=20000",
+   "bytes": 2827618,
+   "sha256": "2af9fecba77d6f5a6331f7418df4e9519e1bb26a32d46c97d74f7e04d2f42919",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=30000",
+   "bytes": 2826644,
+   "sha256": "f260ea6873a613a6be22f8a85ecd378bb39387794847267ad458ae1d416da10c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=60000",
+   "bytes": 2822072,
+   "sha256": "624c6af4b82d6bcf5f00b5a3f55f7c8f488ac829388610e1012074cace7ec5d1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=70000",
+   "bytes": 2823033,
+   "sha256": "acfc55c33355b08aa39f08b5ee6a3a5a03d394ebbf089108d6d35cf95f1250ba",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=80000",
+   "bytes": 2823419,
+   "sha256": "1d3591b3248095bac3e8983d07296d8e6283d783d9f5f32e024e95e5df25f82b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=90000",
+   "bytes": 2823935,
+   "sha256": "69a625a2aee163a8eb70165b711fa46a5223311d184b5ff96a455377a4cf7102",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=100000",
+   "bytes": 2833999,
+   "sha256": "c1ae578e534ff1af9162da5dfc11157dce7929efe8d439b8cd74f27baf96f6ff",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=140000",
+   "bytes": 2861745,
+   "sha256": "4fe4146c8f948c8df419a3a83ec93d282c632e1d21d970be6c848257d61dfd4d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=150000",
+   "bytes": 2863470,
+   "sha256": "d1c8a0c2d965d678a8fa07ee85619babf597d62de917cfa0128267964a93cd07",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=160000",
+   "bytes": 2863587,
+   "sha256": "415f4980daf6f34d20464a40661103a1f64525be3f6c0965d3dcd860955d92e0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=170000",
+   "bytes": 2865546,
+   "sha256": "173a418d2b981c72ccca5e56df8cc8dd9cf15c7f8bc477dca1fe620e6456b41d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=180000",
+   "bytes": 2866148,
+   "sha256": "7575a84d0f184aec141cff836f2626054da01147bd1ad27e5d653b245424ca2c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_8b84c4ee58e3cfc0ece0d773c8ca6abc&limit=10000&sort=month%20asc,_id%20asc&offset=190000",
+   "bytes": 2865691,
+   "sha256": "eaf21e4bd08bcada7371f2da2f368ac4ad665aa403ec36c67f17ea0a7b6a2709",
+   "date": "2026-12-23"
+  }
+ ]
+}

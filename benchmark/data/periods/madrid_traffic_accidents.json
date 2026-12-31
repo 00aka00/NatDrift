@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "Traffic accidents in Madrid",
+ "publisher": "Ayuntamiento de Madrid (Spain)",
+ "page": "https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/legalcode.es",
+ "same_season": true,
+ "note": "Years 2011, 2014, 2018 by date and hour band. One row per person involved, without names (sex, age band, injury class).",
+ "area": "world",
+ "rows": [
+  27342,
+  27967,
+  30122
+ ],
+ "columns": 21,
+ "files": [
+  {
+   "url": "https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle/resource/300228-27-accidentes-trafico-detalle-csv/download/300228-27-accidentes-trafico-detalle-csv.csv",
+   "bytes": 10375302,
+   "sha256": "e90d287fd07efb989f3d255c78ec943652c5107c94f1e0e0a0187b892589408b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle/resource/300228-20-accidentes-trafico-detalle-csv/download/300228-20-accidentes-trafico-detalle-csv.csv",
+   "bytes": 10635026,
+   "sha256": "42cc95a1e119bf6c00ddf4d916bf2fe43cdf3f7de8f1e08cfc0fab51a578d62f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://datos.madrid.es/dataset/300228-0-accidentes-trafico-detalle/resource/300228-13-accidentes-trafico-detalle-csv/download/300228-13-accidentes-trafico-detalle-csv.csv",
+   "bytes": 11439160,
+   "sha256": "cd50f3e4473ed4852d522a39c6a26a0b410ae77ae04c4acf2cc7d6133db1346c",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "energy",
+ "name": "eCO2mix national, consolidated and definitive data, half-hourly",
+ "publisher": "RTE (France)",
+ "page": "https://odre.opendatasoft.com/explore/dataset/eco2mix-national-cons-def/",
+ "licence": "Licence Ouverte 2.0",
+ "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+ "same_season": true,
+ "note": "2013-2014, 2017-2018, 2021-2022. Left out: rows at quarter past and quarter to (forecasts only) and the two filler rows for the hour that the change to summer time skips. A forecast of 0 MW (9 to 11 April 2021) is missing.",
+ "area": "environment",
+ "rows": [
+  35036,
+  35036,
+  35036
+ ],
+ "columns": 23,
+ "files": [
+  {
+   "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-cons-def/exports/csv?select=date_heure,heure,consommation,prevision_j1,prevision_j,fioul,charbon,gaz,nucleaire,eolien,solaire,hydraulique,pompage,bioenergies,ech_physiques,taux_co2,ech_comm_angleterre,ech_comm_espagne,ech_comm_italie,ech_comm_suisse,ech_comm_allemagne_belgique,gaz_cogen,gaz_ccg,hydraulique_fil_eau_eclusee,hydraulique_lacs,hydraulique_step_turbinage&where=date_heure%3E%3Ddate'2013-01-01'%20and%20date_heure%3Cdate'2015-01-01'%20and%20consommation%20is%20not%20null&order_by=date_heure&timezone=UTC",
+   "bytes": 5296019,
+   "sha256": "c6baa1462492b79fa103f8558c1af8363c5d1f384d14e414d7781072944bd45f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-cons-def/exports/csv?select=date_heure,heure,consommation,prevision_j1,prevision_j,fioul,charbon,gaz,nucleaire,eolien,solaire,hydraulique,pompage,bioenergies,ech_physiques,taux_co2,ech_comm_angleterre,ech_comm_espagne,ech_comm_italie,ech_comm_suisse,ech_comm_allemagne_belgique,gaz_cogen,gaz_ccg,hydraulique_fil_eau_eclusee,hydraulique_lacs,hydraulique_step_turbinage&where=date_heure%3E%3Ddate'2017-01-01'%20and%20date_heure%3Cdate'2019-01-01'%20and%20consommation%20is%20not%20null&order_by=date_heure&timezone=UTC",
+   "bytes": 5342821,
+   "sha256": "d25bba1aabd6b95f85390505d849d303fb9b4048e054edcdb7a7a009551fee47",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-cons-def/exports/csv?select=date_heure,heure,consommation,prevision_j1,prevision_j,fioul,charbon,gaz,nucleaire,eolien,solaire,hydraulique,pompage,bioenergies,ech_physiques,taux_co2,ech_comm_angleterre,ech_comm_espagne,ech_comm_italie,ech_comm_suisse,ech_comm_allemagne_belgique,gaz_cogen,gaz_ccg,hydraulique_fil_eau_eclusee,hydraulique_lacs,hydraulique_step_turbinage&where=date_heure%3E%3Ddate'2021-01-01'%20and%20date_heure%3Cdate'2023-01-01'%20and%20consommation%20is%20not%20null&order_by=date_heure&timezone=UTC",
+   "bytes": 5252548,
+   "sha256": "8b9bc25439912f63f8aa5b093164f84a09a4d9e8cefb17241f64651ed123da09",
+   "date": "2026-12-23"
+  }
+ ]
+}

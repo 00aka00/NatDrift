@@ -1,0 +1,55 @@
+{
+ "domain": "weather and ocean",
+ "name": "Hourly climate observations, Vancouver Intl A",
+ "publisher": "Environment and Climate Change Canada",
+ "page": "https://api.weather.gc.ca/collections/climate-hourly",
+ "licence": "ECCC Data Servers End-use Licence 2.1",
+ "licence_url": "https://github.com/ECCC-MSC/open-data/blob/master/docs/licence/readme_en.md",
+ "same_season": true,
+ "note": "2015-2016, 2018-2019, 2022-2023. The text NA in the weather column means that no weather was reported and is a category.",
+ "area": "environment",
+ "rows": [
+  17529,
+  17516,
+  17499
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2015-01-01/2016-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=0",
+   "bytes": 2527993,
+   "sha256": "88e50012861c75bb4a01403aaf9d2cd4a1169033385ab4e6beefd90b175e7269",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2015-01-01/2016-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=10000",
+   "bytes": 1906035,
+   "sha256": "a835e6902c5b6f4e151fda928e64ca89a56ce39d63159cef9ed0ef86bae56250",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2018-01-01/2019-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=0",
+   "bytes": 2521950,
+   "sha256": "2bddd61b5b20e9b243074abf2d455911fa3ffdb03018d7fb4d47dbf2c7fec32d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2018-01-01/2019-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=10000",
+   "bytes": 1897840,
+   "sha256": "a345f5620cef1ce6b21e06ea0fba05e6c30d850cee7cd6b9f0e95cfff80f0b0e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2022-01-01/2023-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=0",
+   "bytes": 2529393,
+   "sha256": "b2220bc6f07906d7d7a314c19c1a671a349a20fc632d2362484f3a0370962177",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.weather.gc.ca/collections/climate-hourly/items?CLIMATE_IDENTIFIER=1108395&datetime=2022-01-01/2023-12-31&sortby=LOCAL_DATE&f=csv&limit=10000&offset=10000",
+   "bytes": 1901038,
+   "sha256": "8f8ada542e466838ab46865833326ba6fed9c12a73794016194992973473e515",
+   "date": "2026-12-23"
+  }
+ ]
+}

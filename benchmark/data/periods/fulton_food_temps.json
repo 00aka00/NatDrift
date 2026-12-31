@@ -1,0 +1,37 @@
+{
+ "domain": "health and science",
+ "name": "Food Service Inspection Temperature Observations",
+ "publisher": "Fulton County Board of Health, Georgia",
+ "page": "https://data.fultoncountyga.gov/d/wjbk-qutn",
+ "licence": "CC BY 4.0",
+ "licence_url": "http://creativecommons.org/licenses/by/4.0/legalcode",
+ "same_season": true,
+ "note": "One row per measured item, January-June 2017, 2018 and 2019.",
+ "area": "city",
+ "rows": [
+  18969,
+  32263,
+  48000
+ ],
+ "columns": 12,
+ "files": [
+  {
+   "url": "https://data.fultoncountyga.gov/resource/wjbk-qutn.csv?$select=date_time_in,temperature,city,zipcode,score,grade,purpose,risk_type,last_score,last_grade,prior_score,prior_grade,follow_up_needed&$where=date_time_in%20%3E%3D%20'2017-01-01'%20AND%20date_time_in%20%3C%20'2017-07-01'&$order=date_time_in,inspection_id,:id&$limit=48000",
+   "bytes": 2018891,
+   "sha256": "eece8b320c1970bf7fddba92f7f8af101b87315b19728920c04a2af8e0508c2a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.fultoncountyga.gov/resource/wjbk-qutn.csv?$select=date_time_in,temperature,city,zipcode,score,grade,purpose,risk_type,last_score,last_grade,prior_score,prior_grade,follow_up_needed&$where=date_time_in%20%3E%3D%20'2018-01-01'%20AND%20date_time_in%20%3C%20'2018-07-01'&$order=date_time_in,inspection_id,:id&$limit=48000",
+   "bytes": 3417509,
+   "sha256": "7e66d3673b94fa6c859925f52a746743253e4091c3d3e63996a928a9dd6c77c7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.fultoncountyga.gov/resource/wjbk-qutn.csv?$select=date_time_in,temperature,city,zipcode,score,grade,purpose,risk_type,last_score,last_grade,prior_score,prior_grade,follow_up_needed&$where=date_time_in%20%3E%3D%20'2019-01-01'%20AND%20date_time_in%20%3C%20'2019-07-01'&$order=date_time_in,inspection_id,:id&$limit=48000",
+   "bytes": 5088808,
+   "sha256": "23dcef84997304da188e42e054348a6c599cfc85e4bd458fc3c5c9db5b110ec0",
+   "date": "2026-12-23"
+  }
+ ]
+}

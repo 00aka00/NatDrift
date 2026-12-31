@@ -1,0 +1,169 @@
+{
+ "austin_animals": [
+  "hour"
+ ],
+ "bike": [
+  "season",
+  "mnth",
+  "hr",
+  "weekday",
+  "workingday",
+  "holiday"
+ ],
+ "boston_fire": [
+  "hour"
+ ],
+ "br_crime": [
+  "hour"
+ ],
+ "buffalo_parking": [
+  "hour"
+ ],
+ "cfpb_complaints": [
+  "hour"
+ ],
+ "chi_crash": [
+  "crash_month",
+  "crash_day_of_week",
+  "crash_hour"
+ ],
+ "chi_crime": [
+  "hour"
+ ],
+ "clickstream_clothing_shop": [
+  "order"
+ ],
+ "colombia_secop2_contracts": [
+  "hour"
+ ],
+ "cricsheet_ipl_balls": [
+  "innings",
+  "over",
+  "delivery"
+ ],
+ "cwfis_hotspots": [
+  "hour"
+ ],
+ "dc_parking": [
+  "hour"
+ ],
+ "electricity": [
+  "period"
+ ],
+ "fars": [
+  "MONTH",
+  "DAY_WEEK",
+  "HOUR"
+ ],
+ "fcc_complaints": [
+  "hour_created",
+  "hour_of_issue"
+ ],
+ "finland_road_sensor_1202": [
+  "hour"
+ ],
+ "firms_mexico": [
+  "hour",
+  "daynight"
+ ],
+ "fra_rail_accidents": [
+  "hour"
+ ],
+ "fta_transit_events": [
+  "hour"
+ ],
+ "fulton_food_temps": [
+  "hour"
+ ],
+ "gainesville_crashes": [
+  "accident_hour_of_day"
+ ],
+ "household": [
+  "hour"
+ ],
+ "inpe_queimadas": [
+  "hour"
+ ],
+ "japan_npa_traffic_accidents": [
+  "昼夜",
+  "hour"
+ ],
+ "kansas_city_311": [
+  "hour"
+ ],
+ "la_crime": [
+  "hour"
+ ],
+ "london_fire_incidents": [
+  "HourOfCall"
+ ],
+ "madrid_traffic_accidents": [
+  "DIA SEMANA",
+  "hour"
+ ],
+ "moco_stops": [
+  "hour"
+ ],
+ "msha_accidents": [
+  "SHIFT_BEGIN_TIME",
+  "hour"
+ ],
+ "nba": [
+  "seasongame",
+  "is_playoffs"
+ ],
+ "netherlands_train_stops_utrecht": [
+  "hour"
+ ],
+ "news": [
+  "weekday_is_monday",
+  "weekday_is_tuesday",
+  "weekday_is_wednesday",
+  "weekday_is_thursday",
+  "weekday_is_friday",
+  "weekday_is_saturday",
+  "weekday_is_sunday",
+  "is_weekend"
+ ],
+ "nyc_crash": [
+  "hour"
+ ],
+ "retrosheet_gamelogs": [
+  "day_night"
+ ],
+ "sf_fire": [
+  "hour"
+ ],
+ "somerville_311": [
+  "hour"
+ ],
+ "steel": [
+  "WeekStatus",
+  "Day_of_week",
+  "NSM"
+ ],
+ "storms": [
+  "MONTH_NAME",
+  "hour"
+ ],
+ "taxi": [
+  "hour"
+ ],
+ "toronto_ttc_bus_delays": [
+  "Day",
+  "hour"
+ ],
+ "traffic": [
+  "hour"
+ ],
+ "uscg_nrc_incidents": [
+  "hour"
+ ],
+ "vt_stops": [
+  "hour"
+ ],
+ "wildlife": [
+  "incident_month",
+  "time_of_day"
+ ]
+}

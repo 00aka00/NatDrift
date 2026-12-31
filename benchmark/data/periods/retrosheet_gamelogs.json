@@ -1,0 +1,37 @@
+{
+ "domain": "sport and other",
+ "name": "Major League Baseball game logs",
+ "publisher": "Retrosheet",
+ "page": "https://www.retrosheet.org/gamelogs/index.html",
+ "licence": "Free for any use with the Retrosheet notice",
+ "licence_url": "https://www.retrosheet.org/notice.txt",
+ "same_season": true,
+ "note": "Seasons 1990-1999, 2000-2009 and 2010-2019. The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.",
+ "area": "federal",
+ "rows": [
+  21594,
+  24291,
+  24297
+ ],
+ "columns": 25,
+ "files": [
+  {
+   "url": "https://www.retrosheet.org/gamelogs/gl1990_99.zip",
+   "bytes": 3653021,
+   "sha256": "b809d05542452c523242e0b54c749b5491952592e85f65b713c45c24aab6e349",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.retrosheet.org/gamelogs/gl2000_09.zip",
+   "bytes": 4251959,
+   "sha256": "cd43ff62146e525dd5ac4e4f84e8305a4c30560626587058a7af743237bbaac9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.retrosheet.org/gamelogs/gl2010_19.zip",
+   "bytes": 4485431,
+   "sha256": "c72eede8818c521e6dc94af2be9d0cb4d25f2c2774165e8b20429b0b12f852d9",
+   "date": "2026-12-23"
+  }
+ ]
+}

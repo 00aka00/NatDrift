@@ -1,0 +1,37 @@
+{
+ "domain": "property and permits",
+ "name": "Building permits",
+ "publisher": "City of Calgary",
+ "page": "https://data.calgary.ca/d/c2es-76ed",
+ "licence": "Open Government Licence - City of Calgary 2.1",
+ "licence_url": "https://data.calgary.ca/stories/s/Open-Calgary-Terms-of-Use/u45n-7awa",
+ "same_season": true,
+ "note": "Permits applied for in 2016-2017, 2019-2020, 2022-2023; inside a day by permit number.",
+ "area": "world",
+ "rows": [
+  32055,
+  36280,
+  42687
+ ],
+ "columns": 13,
+ "files": [
+  {
+   "url": "https://data.calgary.ca/resource/c2es-76ed.csv?$select=applieddate,permittype,permittypemapped,permitclass,permitclassgroup,permitclassmapped,workclass,workclassgroup,workclassmapped,housingunits,estprojectcost,totalsqft,communitycode,locationcount,locationtypes&$where=applieddate%20%3E%3D%20'2016-01-01'%20AND%20applieddate%20%3C%20'2018-01-01'&$order=applieddate,permitnum&$limit=60000",
+   "bytes": 6770547,
+   "sha256": "1cef0f4b49303f149e12be8ace320c6fcce9547f7592aa733fe7964e3bc1b408",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.calgary.ca/resource/c2es-76ed.csv?$select=applieddate,permittype,permittypemapped,permitclass,permitclassgroup,permitclassmapped,workclass,workclassgroup,workclassmapped,housingunits,estprojectcost,totalsqft,communitycode,locationcount,locationtypes&$where=applieddate%20%3E%3D%20'2019-01-01'%20AND%20applieddate%20%3C%20'2021-01-01'&$order=applieddate,permitnum&$limit=60000",
+   "bytes": 8011767,
+   "sha256": "11b1b892b66a4496339f400dde76382a80876e4ab39af664422c6c2a3dd63aa1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.calgary.ca/resource/c2es-76ed.csv?$select=applieddate,permittype,permittypemapped,permitclass,permitclassgroup,permitclassmapped,workclass,workclassgroup,workclassmapped,housingunits,estprojectcost,totalsqft,communitycode,locationcount,locationtypes&$where=applieddate%20%3E%3D%20'2022-01-01'%20AND%20applieddate%20%3C%20'2024-01-01'&$order=applieddate,permitnum&$limit=60000",
+   "bytes": 9516034,
+   "sha256": "ee079b9edc3ef896003018f7cb3e238361a82a1ccbdf1760cfb70b8ca9a87e36",
+   "date": "2026-12-23"
+  }
+ ]
+}

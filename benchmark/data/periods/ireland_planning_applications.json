@@ -1,0 +1,349 @@
+{
+ "domain": "property and permits",
+ "name": "National planning applications",
+ "publisher": "Department of Housing, Local Government and Heritage (Ireland)",
+ "page": "https://data.gov.ie/dataset/national-planning-applications",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "Applications received in 2017, 2020, 2023. Status and decision as of the download. Random order inside a day.",
+ "area": "world",
+ "rows": [
+  32419,
+  36334,
+  36196
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638341,
+   "sha256": "abeab89c781779676b727627f161c5d90093c9472b178cd92736123938367c0f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634186,
+   "sha256": "78b29e736ca5380fa713d23030897a21f112dbda760d9726338ee6a242bff58d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636130,
+   "sha256": "2d82ec5dc8791e59c39b04e9af217f4efe69ed150d77ac690c810c01598eb72b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635986,
+   "sha256": "3109f76d98513314e2514e4c01dfb0c580f2b54f340826081fa5ab8c4d7f9306",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634131,
+   "sha256": "c165bfae346d23934018d2b74199f3071c050941d8e43d065b1fe88ed07039dd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635378,
+   "sha256": "7ff8c2cc485c45439c8f83c45f22e6273b8295e856b5936ca312431e99f6223d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634642,
+   "sha256": "c8060a547033f5750eaca9e2b8bc7d10f131771af6ec2200c33b17b92d30c10d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634119,
+   "sha256": "04e37c97c8811ae374d546fda73f6c8d9c51fe11f71ae8da423cf3765d21a590",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636859,
+   "sha256": "7544603265947a5b3b882e73074b38b4be7b900cbfb58e93a6fb5523ac16b1c8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634808,
+   "sha256": "e0a4a4e170d1e10cd133fb7ce1ec7408f58cd83a9b6180fb875aebefcb06f89c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636080,
+   "sha256": "b2869c667aa2dbc89085132a41cede653513b86ef45ae4f0575f8557242ba088",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636251,
+   "sha256": "9251f06f7e7e1d912a2a754ea4f999b4bc343f95d55058dd94556585a3ba7e63",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634664,
+   "sha256": "d74679ccae4a0ecf268d51eb4d4294dd71d60915911ba4d7acb9ec52536f2904",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 637545,
+   "sha256": "8685cfbc2c0f35b744588a6673be90690686ead0d23ee64536434e046b7e7a99",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636086,
+   "sha256": "5a7bdab931832725dc9ef3e043f648ba080c4818bca568902f7d53a14fc65620",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633980,
+   "sha256": "9e60ee23e42338c708c236a8bf9b4c0063ec6ec9bc2069d77fa943a80a396b25",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272017-01-01%27%20AND%20ReceivedDate%3CDATE%20%272018-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 133777,
+   "sha256": "ff44b22b171daf6f23faec1e9348888cffafa3c1a1d68cead87c2af487541dc6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 637393,
+   "sha256": "9cd683cd7f1751fa0b202ce62fade9fa3763602919dff02cef0e835a2e793297",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635116,
+   "sha256": "a88b51d207fe69f918766c2de1f91b324403d540908e0439e668c478ecfbc294",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638310,
+   "sha256": "70f66f08c6a4f39e4e5d0c7052499d9ee2fe012630420740ed93cfd29f1a9dfb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636330,
+   "sha256": "cadd10c903725d5157618768048ae8a3da6d4aeaa2d11313948dfe2a0c4aba4b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635709,
+   "sha256": "6eae2ae1a83cfd4483fabfb0bbca779daf8781adcb3ca018409afe1a72692ba5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633159,
+   "sha256": "9e37f754cc268b325b18523190fc04cd3826ea06939445af1adb255cc0139149",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634283,
+   "sha256": "dc45b1f192f10192cf801689b74f9c0bdd7f9b476b5847ac2302d628574d994b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633343,
+   "sha256": "715f256d70ffcab3f373c571718384cc63a3660e8401aa1b0ca1adbdb757edc4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636691,
+   "sha256": "d3d1f292fb9efe29129e99146269a53007db59e0894c797a43912b261fd2f674",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633893,
+   "sha256": "3a4e6724a878ee17b07ce47000d8cc03fbe6db66762d054638370081d223b0c4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635731,
+   "sha256": "c1794c7d0cdf81c544b31f81050818ff175c44b7c2b97afc84dae0bc12db180a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634949,
+   "sha256": "9df13c4b30f07550577846d9ba0d4e7ef2e20eba372fe659948fb580b333dea6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636163,
+   "sha256": "dc201c0cd7f6dbb1396d3a7558b8c30b93de00948c3c864737fc4781c16127f8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635009,
+   "sha256": "d22ac204135518c8da83774623fa752e2c5231380a0ca070f6e2c8e81196e45b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 637575,
+   "sha256": "f28989a61da87f67c574c5e6de09c16ac07d15cf1266bd39910f2fc2866d1ba8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635716,
+   "sha256": "363f15c7c5ad2bf5b0c3448ddd032ef6fffa1beef1c7a5d2fe2bc8cdfa258934",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638155,
+   "sha256": "75e4d15d72ffecce4da19008c9b976fd649ac6a5d458842c5eaf1db7e02b5d7f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 637455,
+   "sha256": "a5feb58879fa78de744350e0f96ac6789d96f3b1b9061f369b16a84c17103868",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272020-01-01%27%20AND%20ReceivedDate%3CDATE%20%272021-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 108199,
+   "sha256": "e2f40dd5f205f2470a62364618ad12200fc7470a13154c68376304ca92d998e5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636493,
+   "sha256": "aea7673a6578c3e83d974d867a7a6c73d7aac0af840aa7a873adc70d2bca1dbb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635269,
+   "sha256": "55dcb871b6407aba8567df766b3196724cc890b0490ac065cadd26908bf49d15",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638423,
+   "sha256": "7ac39ebfc434070b909ad5265f3b1b7204d639889c123ee917059d9f52659219",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635673,
+   "sha256": "8311f6b023267f1bb1dbd9c30cbbee03cfad534c0275ead17bdc4cefff4a0651",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638207,
+   "sha256": "b631c4af522a09329e718bfe3f29e4882d0cb35cb77518321e87002c73cc3557",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 636421,
+   "sha256": "5e50c23d71223f326a4a5031f6bcaa11443a58780ef3e79949c5a86333eef7e4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635226,
+   "sha256": "cf042312cd4af50402e7f51ac32d2f03148e2bb21cf3555983175af7198146ec",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633403,
+   "sha256": "50c51c0c4f94a8c3df3a328e61f97ec080ea90202d3e3d78b923c2da4229a75f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633708,
+   "sha256": "3b6b298e6bb933d2a60ba7f3c939f84eef5e6fecb73bed095a4f315dc3fc0deb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635806,
+   "sha256": "dcbfa59bbf827d41bc1240a754aea41496472fddea9343a77d61b8725eeedea3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 633072,
+   "sha256": "8229134d3e5703524badbcf37d0d7fcf93d83c0b67e06f8f7c8a29d524efadbe",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635724,
+   "sha256": "9e61aa92e7f656c27f3a14b0ace939349f2408279b0db0abb70774d8ae188a5b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635080,
+   "sha256": "80ef2a4485e5d71e253377c6d3aac0db299e66e55ad6804ee186d732e8a786e1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634832,
+   "sha256": "913141688ea80fad73cfb70cbf4c5f22a14add890a048bcb2c0ecbe271693e93",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 635223,
+   "sha256": "f209ce4fdcdcacbd7129cc05ce245c8eb3eb57a12b69f124ad60f8c80a85f057",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 639176,
+   "sha256": "31718843fc23766cccfcdcde9072b1afcb45c147a4e87bfb79d50cedd8810376",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 638966,
+   "sha256": "03e1eab942b72f2c810b695eebc382feae8d41f77fc0c70f3ae4105da480eeb5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 634811,
+   "sha256": "fce8b366aa8c343f079561becc0ccea3b6bf6966ab6ee84c41f53a3c6534e9ef",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://services.arcgis.com/NzlPQPKn5QF9v2US/arcgis/rest/services/IrishPlanningApplications/FeatureServer/0/query?where=ReceivedDate%3E%3DDATE%20%272023-01-01%27%20AND%20ReceivedDate%3CDATE%20%272024-01-01%27&outFields=PlanningAuthority,ApplicationStatus,ApplicationType,Decision,LandUseCode,AreaofSite,NumResidentialUnits,OneOffHouse,FloorArea,ReceivedDate,DecisionDate&orderByFields=ReceivedDate,OBJECTID&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 64221,
+   "sha256": "31ac4fa0792cc8e1088e429c859a0873177428d8b4488e70cac91848c4307b23",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Fire Department and Emergency Medical Services Dispatched Calls for Service",
+ "publisher": "San Francisco Fire Department",
+ "page": "https://data.sfgov.org/d/nuek-vuh3",
+ "licence": "PDDL",
+ "licence_url": "https://data.sfgov.org/api/views/nuek-vuh3.json",
+ "same_season": false,
+ "note": "One row per vehicle sent.",
+ "area": "events",
+ "rows": [
+  48000,
+  48000,
+  41010
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://data.sfgov.org/resource/nuek-vuh3.csv?$select=received_dttm,on_scene_dttm,call_type,call_final_disposition,battalion,station_area,original_priority,final_priority,als_unit,call_type_group,number_of_alarms,unit_type,unit_sequence_in_call_dispatch,supervisor_district&$where=received_dttm%20%3E%3D%20'2019-10-15T00:00:00'%20AND%20received_dttm%20%3C%20'2019-12-10T00:00:00'&$order=received_dttm,rowid&$limit=48000",
+   "bytes": 7315530,
+   "sha256": "59fd874281139a53d28510d994e51170cca79e298240257fa96a4bcb6ef94213",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/nuek-vuh3.csv?$select=received_dttm,on_scene_dttm,call_type,call_final_disposition,battalion,station_area,original_priority,final_priority,als_unit,call_type_group,number_of_alarms,unit_type,unit_sequence_in_call_dispatch,supervisor_district&$where=received_dttm%20%3E%3D%20'2019-12-31T00:00:00'%20AND%20received_dttm%20%3C%20'2020-02-25T00:00:00'&$order=received_dttm,rowid&$limit=48000",
+   "bytes": 7353707,
+   "sha256": "6b05dee32340c4eca7ce46dcb09df449437f72d1933d62bf4bc56c4f012d13e0",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/nuek-vuh3.csv?$select=received_dttm,on_scene_dttm,call_type,call_final_disposition,battalion,station_area,original_priority,final_priority,als_unit,call_type_group,number_of_alarms,unit_type,unit_sequence_in_call_dispatch,supervisor_district&$where=received_dttm%20%3E%3D%20'2020-03-17T00:00:00'%20AND%20received_dttm%20%3C%20'2020-05-12T00:00:00'&$order=received_dttm,rowid&$limit=48000",
+   "bytes": 6264710,
+   "sha256": "bd4071108a9464fbadf0721bc0240d3557f6c9f1d7b3dcd474a73a989843d1a6",
+   "date": "2026-12-25"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Legacy Baton Rouge Police Crime Incidents",
+ "publisher": "Baton Rouge Police Department",
+ "page": "https://data.brla.gov/d/fabb-cnnu",
+ "licence": "Public Domain",
+ "licence_url": "https://data.brla.gov/api/views/fabb-cnnu.json",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  7944,
+  8224,
+  6751
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://data.brla.gov/resource/fabb-cnnu.csv?$select=offense_date,offense_time,crime,a_c,st_type,new_zip,district,zone,subzone,council&$where=offense_date%20%3E%3D%20'2019-09-23T00:00:00'%20AND%20offense_date%20%3C%20'2019-12-02T00:00:00'&$order=offense_date,offense_time,file_number&$limit=48000",
+   "bytes": 686137,
+   "sha256": "b6c024fab97bc9ba3a00928f2039d67831284461e5935b9900e8f793f31b34bc",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.brla.gov/resource/fabb-cnnu.csv?$select=offense_date,offense_time,crime,a_c,st_type,new_zip,district,zone,subzone,council&$where=offense_date%20%3E%3D%20'2019-12-23T00:00:00'%20AND%20offense_date%20%3C%20'2020-03-02T00:00:00'&$order=offense_date,offense_time,file_number&$limit=48000",
+   "bytes": 709669,
+   "sha256": "5b7d8ce825cdd3016ffe52e780fe614be06a0ecd1339fa31b878eb5809568ad7",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.brla.gov/resource/fabb-cnnu.csv?$select=offense_date,offense_time,crime,a_c,st_type,new_zip,district,zone,subzone,council&$where=offense_date%20%3E%3D%20'2020-03-23T00:00:00'%20AND%20offense_date%20%3C%20'2020-06-01T00:00:00'&$order=offense_date,offense_time,file_number&$limit=48000",
+   "bytes": 587030,
+   "sha256": "d2e0b62af81ce740d621b687c813c8c370f34f0f83c8af00cfad4becd96422a4",
+   "date": "2026-12-25"
+  }
+ ]
+}

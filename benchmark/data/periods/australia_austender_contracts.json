@@ -1,0 +1,37 @@
+{
+ "domain": "business and finance",
+ "name": "AusTender contract notices",
+ "publisher": "Department of Finance (Australia)",
+ "page": "https://data.gov.au/data/dataset/historical-australian-government-contract-data",
+ "licence": "CC BY 3.0 AU",
+ "licence_url": "https://creativecommons.org/licenses/by/3.0/au/",
+ "same_season": true,
+ "note": "Notices published from 1 July 2014, 2015, 2017 in order of publication and contract number. Amendments of earlier contracts left out. A new piece starts after the Christmas closure.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 12,
+ "files": [
+  {
+   "url": "https://data.gov.au/data/dataset/5c7fa69b-b0e9-4553-b8df-2a022dd2e982/resource/561a549b-5a65-450e-86cf-81d392d8fef3/download/20142015fy.csv",
+   "bytes": 24791627,
+   "sha256": "449e262a64bf2524756151e76f16fafd3852d24f6ea7abc399ee74d1c5259ae5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.au/data/dataset/5c7fa69b-b0e9-4553-b8df-2a022dd2e982/resource/293b97f5-25f6-4667-aa3e-fd7ddbdec363/download/20152016-fy-austender-cns.zip",
+   "bytes": 5441169,
+   "sha256": "6384d983e831b37ddc9c81457798b58f91e2c0c7339289bae84ed0f89277a76d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.gov.au/data/dataset/5c7fa69b-b0e9-4553-b8df-2a022dd2e982/resource/bc2097b7-8116-4e9d-9953-98813635892a/download/17-18-fy-dataset.csv",
+   "bytes": 30999835,
+   "sha256": "3efa2d2314fadc54ca177f3397596bbd3ae08205c83079563a423cab10652729",
+   "date": "2026-12-23"
+  }
+ ]
+}

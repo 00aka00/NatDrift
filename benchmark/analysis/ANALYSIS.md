@@ -1,0 +1,9 @@
+# Analysis files
+
+* `analysis/estimates.csv` contains estimates and pointwise 95% intervals. With each of 10,000 draws, the script samples 67 tables with replacement and keeps their conditions together. It recomputes mean rankings before calculating and subtracting correlations. These comparisons use the existing tables and one set of random draws per table. The comparisons are exploratory and unadjusted for multiplicity.
+* `analysis/strict_by_table.csv` and `analysis/frozen_by_table.csv` record the chronological and whole-period contrasts. C and R are consecutive and random windows. I and D refer to injections and different periods. Gain is modified AUROC minus original AUROC. Gap is the gain on consecutive windows minus the gain on random windows.
+* `analysis/injection_within.csv` records Spearman correlations between two 12-detector rankings on each table. Table 4 reports their arithmetic mean and a paired percentile interval alongside the correlation of the aggregate rankings.
+* `analysis/by_detector.csv` reports the individual mean gains used in Table 5. The comparison includes the same 12 unmodified detectors for the two injection rankings in Table 4. It uses their corresponding modified versions only to calculate the change in AUROC.
+* `raw` averages 12 individual AUROC differences. `matched` uses each arrangement's calibration for a 12-detector ensemble. `cal_c` and `cal_r` apply consecutive or random calibration to both arrangements.
+* The mean difference in Table 2 averages the two same-source correlations, then subtracts the mean of the two same-grouping correlations. Sharing a source of change can also mean sharing the positive records. This descriptive contrast cannot isolate a causal effect.
+* The model summaries in Table 6 use the root mean square of the fitted design effects divided by their arithmetic mean, and the product of the root mean squares of the effects and their reciprocals.

@@ -1,0 +1,91 @@
+{
+ "domain": "property and permits",
+ "name": "Actual price registration, New Taipei City",
+ "publisher": "Ministry of the Interior (Taiwan)",
+ "page": "https://plvr.land.moi.gov.tw/DownloadOpenData",
+ "licence": "Open Government Data License 1.0 (Taiwan)",
+ "licence_url": "https://data.gov.tw/en/license",
+ "same_season": true,
+ "note": "Sales of January to September 2017, 2020, 2023 (registered in the same year). Random order inside a day.",
+ "area": "world",
+ "rows": [
+  31271,
+  39250,
+  33304
+ ],
+ "columns": 18,
+ "files": [
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=106S1&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 9311950,
+   "sha256": "62fab60a34bf96f5fb7cda68e093cafd2f8bab6f36f437a94759f12f1591a8a1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=106S2&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 8333532,
+   "sha256": "d4bce8a25087430bce1720dfd4b10285f61a99a73caecd36994b210c136c9cf8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=106S3&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 10066972,
+   "sha256": "0cb7d7b7bcd55791844b73494d1372d6899db15068316f9ceaddef4607eb3ac4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=106S4&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 10412119,
+   "sha256": "acd53d3f3cb15c09b46dbe5f94ad345b98bdc0074641e88b4842ddc2852fb590",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=109S1&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 11069296,
+   "sha256": "88dd8fc77d1e56e128b91dd798a025da259aeecf8a75a6075cfe4f7ce71f4b92",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=109S2&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 10511279,
+   "sha256": "ddc628274d6e8edbacb3a237682b9d26207acf04b45caf1f4e0d0798b5016283",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=109S3&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 16689629,
+   "sha256": "d985c426b5deb98f0b3307d47080161dfa1ef15d276170492818a834e4b8d3f7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=109S4&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 14072198,
+   "sha256": "e2986aaf442bd72776428427b3ac469e17191deaeee23459066754f8319c6e23",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=112S1&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 11525400,
+   "sha256": "bfce4e0256476e41bdc7245a8b574a0a9aca4f95c6d6d6e0f667a52a678c555e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=112S2&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 14035621,
+   "sha256": "fb02c7ab6969dfbf37c3307037f2b9eb7cb4799d5eab123bfa4d7f335eb38672",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=112S3&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 14876099,
+   "sha256": "4d9fa7be16bc9aba99e79c0f86ca27b32f46755de04e98e1dd2c8d8297b466c1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://plvr.land.moi.gov.tw/DownloadSeason?season=112S4&type=zip&fileName=lvr_landcsv.zip",
+   "bytes": 16714295,
+   "sha256": "39fe69d8dc89ec905a4427ed3b5abad03e2b0b048fe37257018be67b1bfd6491",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "agreement_past": {
+  "value": 0.9535573122529646,
+  "interval": [
+   0.8646245059288538,
+   0.9738140765980939
+  ],
+  "other_tables": 0.922732188443847
+ },
+ "agreement_usual": {
+  "value": -0.04743083003952569,
+  "interval": [
+   -0.16109189723320158,
+   0.11565042699030012
+  ],
+  "other_tables": -0.039411737742018546
+ },
+ "agreement_forward_past": {
+  "value": 0.9587348946009576,
+  "interval": [
+   0.8409090909090908,
+   0.9641774167214529
+  ],
+  "other_tables": 0.9019843626183333
+ },
+ "agreement_forward_usual": {
+  "value": -0.06572770153707597,
+  "interval": [
+   -0.16996047430830039,
+   0.19027557576788046
+  ],
+  "other_tables": -0.019111299135132234
+ },
+ "matched_usual_21": 0.16103896103896104,
+ "as_is_usual_21": 0.09090909090909091,
+ "lead_kind": [
+  0.06219752923289499,
+  0.04279461560352552,
+  0.08201107206422446,
+  67,
+  6.025236284175775e-08
+ ],
+ "lead_chart_forest": [
+  0.04163159152353959,
+  0.007550149163780083,
+  0.0756650599655666,
+  67,
+  0.021297876931682627
+ ],
+ "lead_kind_forest": [
+  0.023243176335833213,
+  -0.006079267923889224,
+  0.05221356013481438,
+  67,
+  0.1239108037686721
+ ],
+ "lead_kind_usual": [
+  -0.05196812146004984,
+  -0.06364038327363955,
+  -0.04077211018149717,
+  67,
+  8.007901869362718e-13
+ ],
+ "season_places": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  7,
+  8
+ ],
+ "season_mean": {
+  "KS_min": 0.6577,
+  "KS_Fisher": 0.6772,
+  "PSI": 0.6835,
+  "JS_max": 0.6523,
+  "Wasserstein": 0.6488,
+  "MeanShift": 0.6602,
+  "CorrShift": 0.5765,
+  "MMD": 0.6449,
+  "Energy": 0.6371,
+  "kNN": 0.6826,
+  "PCA_rec": 0.6246,
+  "IForest": 0.6081,
+  "BBSD": 0.5798,
+  "C2ST_LR": 0.6543,
+  "C2ST_RF": 0.6899,
+  "C2ST_GBDT": 0.6721,
+  "T2_blocks": 0.7209,
+  "T2_summary": 0.7252,
+  "Z_blocks": 0.7008,
+  "kNN_blocks": 0.7149,
+  "KS_blocks": 0.7128,
+  "MMD_blocks": 0.705,
+  "W1_blocks": 0.6943,
+  "none": 0.6915,
+  "none16": 0.6978,
+  "divide": 0.7079,
+  "rule": 0.7185
+ },
+ "season_agreement_past": {
+  "value": 0.9466403162055337,
+  "interval": [
+   0.8211389634164686,
+   0.9594861660079053
+  ],
+  "other_tables": 0.8909823289139627
+ },
+ "season_agreement_usual": {
+  "value": 0.0,
+  "interval": [
+   -0.13791611895413358,
+   0.24606130578616833
+  ],
+  "other_tables": 0.02487138801673724
+ },
+ "season_agreement_forward": {
+  "value": 0.9883864892793376,
+  "interval": [
+   0.9473502466300274,
+   0.9940711462450593
+  ],
+  "other_tables": 0.8932114237057764
+ },
+ "season_divide": [
+  0.016384726972250113,
+  0.0037859351043402364,
+  0.028861392592828387,
+  67,
+  0.01411725334190765
+ ],
+ "season_rule": [
+  0.020683034258548116,
+  0.009706802874871993,
+  0.03246981624511176,
+  67,
+  0.0009318054683976028
+ ],
+ "season_lead_kind": [
+  0.06382744499174808,
+  0.04439882947338924,
+  0.08377052378497069,
+  67,
+  3.417723812930041e-08
+ ],
+ "season_lead_chart_forest": [
+  0.035269165308599845,
+  0.0011639688519829586,
+  0.0696303896847476,
+  67,
+  0.05066174387179401
+ ],
+ "season_chart_average": [
+  0.027376128905635153,
+  -0.0031088771322916858,
+  0.057898510142997524,
+  67,
+  0.08568699597419632
+ ],
+ "below_half_forward": 11,
+ "below_six_forward": 31,
+ "above_95_forward": 3,
+ "below_half_season": 8,
+ "below_six_season": 29,
+ "above_95_season": 3,
+ "season_places_easy": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8,
+  11
+ ],
+ "forward_places_easy": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  11
+ ],
+ "season_places_event": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "season_places_scheduled": [
+  2,
+  3,
+  4,
+  5,
+  9,
+  12,
+  17
+ ],
+ "alarms": {
+  "BBSD": {
+   "false": 0.0539,
+   "detected": 0.1491,
+   "detected_late": 0.143
+  },
+  "C2ST_GBDT": {
+   "false": 0.0834,
+   "detected": 0.2696,
+   "detected_late": 0.2854
+  },
+  "C2ST_LR": {
+   "false": 0.0787,
+   "detected": 0.2457,
+   "detected_late": 0.2564
+  },
+  "C2ST_RF": {
+   "false": 0.0839,
+   "detected": 0.2843,
+   "detected_late": 0.3004
+  },
+  "CorrShift": {
+   "false": 0.0655,
+   "detected": 0.1064,
+   "detected_late": 0.111
+  },
+  "Energy": {
+   "false": 0.1021,
+   "detected": 0.2485,
+   "detected_late": 0.2618
+  },
+  "IForest": {
+   "false": 0.0717,
+   "detected": 0.1936,
+   "detected_late": 0.2093
+  },
+  "JS_max": {
+   "false": 0.0886,
+   "detected": 0.2363,
+   "detected_late": 0.2446
+  },
+  "KS_Fisher": {
+   "false": 0.0979,
+   "detected": 0.2941,
+   "detected_late": 0.3118
+  },
+  "KS_blocks": {
+   "false": 0.1175,
+   "detected": 0.3392,
+   "detected_late": 0.3554
+  },
+  "KS_min": {
+   "false": 0.0876,
+   "detected": 0.2535,
+   "detected_late": 0.2703
+  },
+  "MMD": {
+   "false": 0.0958,
+   "detected": 0.2469,
+   "detected_late": 0.2585
+  },
+  "MMD_blocks": {
+   "false": 0.1302,
+   "detected": 0.3262,
+   "detected_late": 0.3445
+  },
+  "MeanShift": {
+   "false": 0.0897,
+   "detected": 0.2618,
+   "detected_late": 0.2733
+  },
+  "PCA_rec": {
+   "false": 0.095,
+   "detected": 0.237,
+   "detected_late": 0.2499
+  },
+  "PSI": {
+   "false": 0.096,
+   "detected": 0.2826,
+   "detected_late": 0.2946
+  },
+  "T2_blocks": {
+   "false": 0.1277,
+   "detected": 0.3825,
+   "detected_late": 0.4027
+  },
+  "T2_summary": {
+   "false": 0.1235,
+   "detected": 0.3891,
+   "detected_late": 0.402
+  },
+  "W1_blocks": {
+   "false": 0.1095,
+   "detected": 0.2945,
+   "detected_late": 0.3125
+  },
+  "Wasserstein": {
+   "false": 0.0965,
+   "detected": 0.2333,
+   "detected_late": 0.2386
+  },
+  "Z_blocks": {
+   "false": 0.1075,
+   "detected": 0.3254,
+   "detected_late": 0.3375
+  },
+  "kNN": {
+   "false": 0.1054,
+   "detected": 0.2955,
+   "detected_late": 0.3117
+  },
+  "kNN_blocks": {
+   "false": 0.1192,
+   "detected": 0.3609,
+   "detected_late": 0.3776
+  }
+ },
+ "dev_forward_tables": 31,
+ "dev_forward_places": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  8
+ ],
+ "dev_forward_with_new_consecutive": 0.8173956266340123,
+ "dev_forward_with_new_past": 0.7585866305218917,
+ "dev_forward_with_new_usual": -0.4220410309222772,
+ "dev_consecutive_tables": 30,
+ "dev_consecutive_places": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9
+ ],
+ "dev_consecutive_with_new_consecutive": 0.9041501976284586,
+ "dev_consecutive_with_new_past": 0.8794466403162056,
+ "dev_consecutive_with_new_usual": -0.20553359683794467,
+ "dev_usual_tables": 25,
+ "dev_usual_places": [
+  10,
+  12,
+  13,
+  16,
+  17,
+  18,
+  20
+ ],
+ "dev_usual_with_new_consecutive": 0.1116600790513834,
+ "dev_usual_with_new_past": 0.0899209486166008,
+ "dev_usual_with_new_usual": 0.9446640316205533,
+ "dev_forward_with_dev_usual": -0.2362243709377617,
+ "solved_tables": 12,
+ "without_recording": {
+  "tables": 63,
+  "places": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8
+  ],
+  "places_forward": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "past": 0.9575098814229249,
+  "usual": -0.048418972332015815,
+  "divide": [
+   0.01756302507515574,
+   0.0045769704883873545,
+   0.0303618431133016,
+   63,
+   0.010307023646405521
+  ],
+  "lead_kind": [
+   0.06505129082445908,
+   0.04477758335421957,
+   0.08572509621198382,
+   63,
+   8.219339593554723e-08
+  ]
+ },
+ "without_solved": {
+  "tables": 55,
+  "places": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "places_forward": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "past": 0.9476284584980237,
+  "usual": -0.0899209486166008,
+  "divide": [
+   0.019480285899261242,
+   0.0048727016476708416,
+   0.034106132554085865,
+   55,
+   0.010914257786673683
+  ],
+  "lead_kind": [
+   0.06400564085296703,
+   0.04380645637392861,
+   0.08463067457186432,
+   55,
+   1.109108509132992e-07
+  ]
+ }
+}

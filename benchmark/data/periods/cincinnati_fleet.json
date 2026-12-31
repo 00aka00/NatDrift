@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Fleet Preventative Maintenance and Repair Work Orders",
+ "publisher": "City of Cincinnati, Fleet Services",
+ "page": "https://data.cincinnati-oh.gov/d/2a8x-bxjm",
+ "licence": "Public Domain",
+ "licence_url": "https://data.cincinnati-oh.gov/api/views/2a8x-bxjm.json",
+ "same_season": true,
+ "note": "Work orders opened in 2009-2010, 2015-2016 and 2021-2022. The two odometer columns are left out.",
+ "area": "city",
+ "rows": [
+  47349,
+  42419,
+  37780
+ ],
+ "columns": 15,
+ "files": [
+  {
+   "url": "https://data.cincinnati-oh.gov/resource/2a8x-bxjm.csv?$select=datetime_open,loc_work_order_loc_name,job_type,work_order_status,qty_est_hours,downtime_hrs_user,downtime_hrs_shop,warranty,reas_for_repair_desc,pri_priority_code,dept_equip_dept_name,delay_hours,labor_hours,labor_cost,parts_cost,comml_cost,total_cost&$where=datetime_open%20%3E%3D%20'2009-01-01'%20AND%20datetime_open%20%3C%20'2011-01-01'&$order=datetime_open,unique_work_order_no&$limit=48000",
+   "bytes": 7611896,
+   "sha256": "821a751df8ed39209157927142b49ab00b87a12181b3e6f5b27973d599e965d1",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.cincinnati-oh.gov/resource/2a8x-bxjm.csv?$select=datetime_open,loc_work_order_loc_name,job_type,work_order_status,qty_est_hours,downtime_hrs_user,downtime_hrs_shop,warranty,reas_for_repair_desc,pri_priority_code,dept_equip_dept_name,delay_hours,labor_hours,labor_cost,parts_cost,comml_cost,total_cost&$where=datetime_open%20%3E%3D%20'2015-01-01'%20AND%20datetime_open%20%3C%20'2017-01-01'&$order=datetime_open,unique_work_order_no&$limit=48000",
+   "bytes": 7022648,
+   "sha256": "c6607b4dff03e403032ded519cfba3e1a5479e541dbf4bbccb265e81fbf0827b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.cincinnati-oh.gov/resource/2a8x-bxjm.csv?$select=datetime_open,loc_work_order_loc_name,job_type,work_order_status,qty_est_hours,downtime_hrs_user,downtime_hrs_shop,warranty,reas_for_repair_desc,pri_priority_code,dept_equip_dept_name,delay_hours,labor_hours,labor_cost,parts_cost,comml_cost,total_cost&$where=datetime_open%20%3E%3D%20'2021-01-01'%20AND%20datetime_open%20%3C%20'2023-01-01'&$order=datetime_open,unique_work_order_no&$limit=48000",
+   "bytes": 6353581,
+   "sha256": "bcfff48f5e59c3d501a8512119b4dd81108148069b5bfa4092484339057b2b86",
+   "date": "2026-12-23"
+  }
+ ]
+}

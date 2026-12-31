@@ -1,0 +1,10 @@
+# Preserve the exact bytes of the archived research files on every platform.
+* -text
+*.npz binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.parquet binary
+*.pq binary
+*.xlsx binary
+*.tsr binary

@@ -1,0 +1,523 @@
+{
+ "domain": "transport",
+ "name": "Parking Violations Issued in April 2023, 2024 and 2025",
+ "publisher": "District of Columbia, District Department of Transportation",
+ "page": "https://catalog.data.gov/dataset/parking-violations-issued-in-april-2023",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0",
+ "same_season": true,
+ "note": "The first 48,000 tickets of April 2023, 2024 and 2025. These layers were all saved on 16 May of their year, so that payments, penalties and dispositions had the same time to be entered; the layer of April 2018 was saved after 13 months, and the layers of 2020 to 2022 have no time of issue.",
+ "area": "city",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 6,
+ "files": [
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396219,
+   "sha256": "197228cdfadcfe86a8fd6b341f8a319d7f709f29cb02c5a82981bda76bea0b53",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396314,
+   "sha256": "c069e9f091ff37b2688499e36a0bec185030eddd0000a5980dcd5d921567f8e7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395057,
+   "sha256": "0f77dc4d1b3d9ef6b6a3b9a6432f262d0ad5a0e575393250ef77575f5607e3be",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395657,
+   "sha256": "6658109960629a699aa221a1dccb0b612db28d798386f74af2896b61f66a3c02",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395796,
+   "sha256": "2aa83a9b100a8e20885b3ed0e8540a375f2e3e1b0d26efab72c893916e59f9c5",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395425,
+   "sha256": "5767354c23ff02a4ab17e3cf308c7ce09e63215a29e7c68208b56c261d9cb3fc",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395393,
+   "sha256": "57d7cb9b332a16b0f1c8b1023d43b94954eeff9aab5c4672b6b4828e4c9642a8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396574,
+   "sha256": "25424ebd852cd034e5d804243a198663129cd136bb48c7adf41a5b83fb9fe166",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395450,
+   "sha256": "5d78e9c1202dd929cf1678a91ee83598f57c1d108e0490c03498bf04bc45335e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396320,
+   "sha256": "5042f46d9832179b36cfb41929d9c149e90e9f5b38b6b8421563670fcc1118b6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395450,
+   "sha256": "f1674e4fbbf5b68eac07ad08a3d3ea0a4187884893ea8d5b93ecab6c0518fe52",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395203,
+   "sha256": "c2562c43ded589e3ceb31177c0be825fe3e2898a4fc4c5264ece35e4df4669cf",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396448,
+   "sha256": "9994765e7f78a270ce56251cb7e73b4f0cd3c204136f58f05de3163a22d9017d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395454,
+   "sha256": "fe61c618d904e60825e8662cf95068ee0d3fc46b9830d64988a309502906a9e7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396050,
+   "sha256": "a632c0dbff4e780017ad8bc77a3f36c8f06603f1bf617c2e2d0a9129353f68dd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395609,
+   "sha256": "8e61514e42ee1a3aeb48fa4cc45fe6ca7d5570519ece79a10a7d2a1d1fe1f8c3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395906,
+   "sha256": "60dc58ad9468ed9f29c7dd51db2a9d31c293cc7397733b8398d99de2140d42b4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395040,
+   "sha256": "3a39a23de00f50f812aa3d51d03a3a47cc230c6b2aee10ee8fe2cbbdd900216d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395704,
+   "sha256": "b7d4b35e4baa94248ddcfcb6bbeca5a1b6a5f9bda5b3ec8e7ccb0fe25ade38e8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=38000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395454,
+   "sha256": "255e0cb60735186b85e8769a755f4079354cb2b288b725a8b17de9d93599e710",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=40000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395134,
+   "sha256": "cc76697c7d3d4141b26bde36e8c50c60897bfc4423dd206c44e7492901916639",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=42000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396113,
+   "sha256": "5e5223b94fc89c857cc776576381b8c3ebf56ae7953ea91169e6910a161c6326",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=44000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395290,
+   "sha256": "0725a04761b1edcf493d669553704809fe21e95bbd0c4d9ff8ef780816fb6e5d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=46000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395108,
+   "sha256": "41c46ec6619912e7a70a54c170f9f55eb2484357c296afc79ad6b39f9ca57bab",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=48000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396227,
+   "sha256": "783605f1d72ed804e0bdbab15ceaf896a23edf08560567ff125b27d18ef9d233",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=50000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395615,
+   "sha256": "fce81f5893c81e44c3a89a7ee92708e1c867dbab2d671434420ad892f8131c09",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=52000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395110,
+   "sha256": "499bf2754a03ea1ea2b5da1c2cd67d1e66451276b09e465325023305758bfccc",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2023/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=54000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396188,
+   "sha256": "c9c848002c69e3468b818fcb077c9bde293fb76f6e8bfb50cfe3f7894d1b2e38",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395778,
+   "sha256": "4a6a2fb545acc3361dbf7398983817cf2a2fffdba263d055cce60344750a4623",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395914,
+   "sha256": "410e9237a002553bc5862556cb2f639740dd79f99757fcd5e92269a39b766c21",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395592,
+   "sha256": "7fbbd404e3a1627dba9c3f89c2681f75a14f50bd5125ec78cf94bbc399de9d18",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395474,
+   "sha256": "1acb4df767d438088ac9fb7e398a7aa67b744be16ac28074fbca66ed6d29cbe8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395838,
+   "sha256": "70b6821daee01266552c2e1640990801491ab51d8dda0792df3720a053c99f5e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395343,
+   "sha256": "488cfe866c75bf229269d9e9161b58144a73fe2b2d4974341366cbc48748b179",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395750,
+   "sha256": "889ef16cb62947a906a4fc4fa1c946df518e1565d3d3a63f6d4c8a2fb74b3f20",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395313,
+   "sha256": "18c4e01e6d7ac1acb23476ed4f341f2893d6ec124a803c26110b93e948c25fb9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395322,
+   "sha256": "2077c2564a279d77a1b93705f1c2d6b5a43e42f4c969da24dcb349b1b0f93ffa",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395614,
+   "sha256": "425b6e16405954d4d5997fcb720c88c6351749df834f24730343f5b11ae3e14e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395399,
+   "sha256": "617ab646121f2201e6d76dccf8f0af84e6e535be6f85c2ed279bf0f20d156588",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395636,
+   "sha256": "e63dcf9f380b1373eeb871a10e497241841684a71fd8fbc9f10da066437f43a7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396008,
+   "sha256": "2a6a1d0813f647ab56cbbfeb6ffb25377fa90e1ac275cc09874e1eb92d388dcf",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395339,
+   "sha256": "96a5baf11fb8f32e2e2240b41ff16abd249fcfcb65da34817a91ab3e66809d52",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395515,
+   "sha256": "0b9a57a68e48f1afdc4e6524d47806379ac608803090a429c7bbd4b5e4d5f1f9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395351,
+   "sha256": "ba0e759817014b433f8c71b60ee766747c94585913eefd03267c99a281ded6fa",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395397,
+   "sha256": "998b26ffefb830817ecc55ef57901e36c67d41554fbc9d36d9f2983e4748267c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395414,
+   "sha256": "4b22c5f3a6eb1371d920ec2fc38b32f9b1ce9133cc2bc351bc1e8eaee7c5b3ee",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395312,
+   "sha256": "fbc37beedd1ed3e60507de8639b3b88213cac5b430239bb09edf2b3be3abb423",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=38000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395441,
+   "sha256": "bfad32ff14d3fc99e6a7b9b0135ad1d106e0c0ad98bf9601bd8a5a771ee7a408",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=40000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395776,
+   "sha256": "624cd2b534e2bda08c8f7f45f54c3cda71f6c32f149952438a88e943bfede2fd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=42000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395222,
+   "sha256": "603d4f624d612b858327d689481f5cd3ac5dc0ac4dfe560683b7339ac471363d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=44000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395584,
+   "sha256": "79c12d79f1a4a928713acd952cd2335ed8fb7a3779f8110afc9b102a62e72077",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=46000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395619,
+   "sha256": "95ae34fc6864c50bef51d7e2b2f2980e1cc81626a0fef998dd394142a892b1c4",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=48000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395290,
+   "sha256": "2d9709a01b72499637a8575ff25eb83e136d5b46d0e6a5880cd9984ddb021320",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=50000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395664,
+   "sha256": "e92cd903a5e9ebb59a6a860fd765b90775112001b932a637562ba092d6c0fe5b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=52000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395283,
+   "sha256": "35c2640fb67f6909bc4cd1a0d0df59c2dd5a051dc142b84e5affa5591e26d2aa",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2024/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=54000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 394139,
+   "sha256": "c3c7ea534603012ce9349f1be4499dd7435701af7f6b673981dd7f2485b0c037",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396132,
+   "sha256": "2c48307d1ead3726770e14d99ace2e6729f9c81e91c2fae5af8f574bf4c5ba50",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=2000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395578,
+   "sha256": "9fc09f70e755f268c82c1ca8a5a3f73db69d4cd3ac6a1c43e9c6cb15a5ea7c41",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=4000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396017,
+   "sha256": "6fb4c58a59a64cb85fd3b4d78060eb024110178744bf767d4292bba5d03d5b1b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=6000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395491,
+   "sha256": "9176ff7955b5dbbec60a25ef849f7858cc2ff9edbb2bd70d3e58a975c7513b75",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=8000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395665,
+   "sha256": "4a0a6bc04555c28f04079a95822613b6cff05a1964c61eb20e52e5bc4682936e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=10000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395930,
+   "sha256": "b1114a6aa9d70af0986e825b6359a034750f1504aedff2904119471613681895",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=12000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395478,
+   "sha256": "f2d082ec3c1f2bf5608e81757c849b052a539b048c912d06e3bd4005987fd528",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=14000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395992,
+   "sha256": "dbd87a555f97e438ac3c02d45ba79090836a639f2b710b106d778bde1da52cdf",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=16000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395761,
+   "sha256": "6c4945dc1996accf89ebf0b6d521953ea04dffacbd7fb83b7c3641843f72ff02",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=18000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396181,
+   "sha256": "121fb040f308c57a11345c61f6b1d4bc3d8dd0c017ba894eb9e218f3a593b5e7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=20000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396343,
+   "sha256": "8a00eb016a21e42d34167485aab6ddefc302f1f4fb5a011d3f4ccdb928f663ba",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=22000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395442,
+   "sha256": "a3e86282ec5c616377f30901edc1dcbb51cfcea96d772f9d232831a77b80ce5d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=24000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396130,
+   "sha256": "e379c846c735366fe12b77581a00a60301bb313b52bb59dc72259f8ff29b6d54",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=26000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395468,
+   "sha256": "16d30b559fc8d9594be36b9009eed18174f742274bc97c2b4ff63afc6390259a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=28000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395721,
+   "sha256": "c858e7b39b6451e6b0c9b0eac7c9d112fd677c79171f7bfd822348ffcb34d0aa",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=30000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395698,
+   "sha256": "71c4056417240649c659cef8b86a6e27957c83942f80ad026129b5e985b0d52b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=32000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395511,
+   "sha256": "d026e82721248802e5615872a10be516913fdf6ed8ff5cca2df2a5948e03f5ff",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=34000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396093,
+   "sha256": "2d189086dad12ee4153a57fa95600abfe61370c40068267312a28f5a7ab5fbbb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=36000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395200,
+   "sha256": "886d031fb97f649da7b451e6257dbc856d61f3dac8c260aca813023719598683",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=38000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395473,
+   "sha256": "e3833cbf1998c6239fe98c0d5239a832de220af475dee919d0e2673518d2c611",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=40000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395569,
+   "sha256": "99df79ad49bfaf4da5c9fce2774bccf0ab030e19cd285bf66b5e33b9a6652349",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=42000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395904,
+   "sha256": "d8e6d70f50166cecc197c1faaeed0534e3cfacfc7f6f87861fd3ff704b05c08a",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=44000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396565,
+   "sha256": "24d010755b59645b63e6b02e3dcd95f054d73f61c03282a9bfbd53d88736b088",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=46000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 396160,
+   "sha256": "6abf2b466e68f3e69588933378887185da44e3ea23bbf0deead40704eb11278e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=48000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395582,
+   "sha256": "0cc5843e716c16a29b21f2ef65f6ed4d7432989c073628a78975c1b79784b790",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=50000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 394715,
+   "sha256": "c743b71f936ef84c36c66399e7cb2536321b5c21e007d8ac753387bf024b1985",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=52000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 394064,
+   "sha256": "4441c0c0d5942ed59047149117280f45af34c41c5cd07de8460ad6842ba0966c",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Violations_Parking_2025/MapServer/3/query?where=1%3D1&outFields=ISSUE_DATE,ISSUE_TIME,ISSUING_AGENCY_SHORT,VIOLATION_CODE,DISPOSITION_TYPE,FINE_AMOUNT,TOTAL_PAID,PENALTY_1&orderByFields=ISSUE_DATE,OBJECTID&resultOffset=54000&resultRecordCount=2000&returnGeometry=false&f=json",
+   "bytes": 395226,
+   "sha256": "cc07e9a05603334d89525d00fc01ee04e22d8a4394a1c8dbd9715b99550e6080",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "weather and ocean",
+ "name": "Irish Weather Buoy Network, hourly",
+ "publisher": "Marine Institute, Ireland",
+ "page": "https://erddap.marine.ie/erddap/info/IWBNetwork/index.html",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "2011, 2016, 2022, all buoys, ordered by time and buoy. Dropped: DewPoint (empty later), QC_Flag (one value per period).",
+ "area": "environment",
+ "rows": [
+  42941,
+  29999,
+  40004
+ ],
+ "columns": 10,
+ "files": [
+  {
+   "url": "https://erddap.marine.ie/erddap/tabledap/IWBNetwork.csv?station_id,time,AtmosphericPressure,WindDirection,WindSpeed,Gust,WaveHeight,WavePeriod,MeanWaveDirection,Hmax,AirTemperature,SeaTemperature,RelativeHumidity&time%3E=2011-01-01T00:00:00Z&time%3C2012-01-01T00:00:00Z&orderBy(%22time%22)",
+   "bytes": 3569291,
+   "sha256": "0b566d0ecefd542a8656fd5ad0c036708366f096c37056cc6c43b94f34aa18a0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://erddap.marine.ie/erddap/tabledap/IWBNetwork.csv?station_id,time,AtmosphericPressure,WindDirection,WindSpeed,Gust,WaveHeight,WavePeriod,MeanWaveDirection,Hmax,AirTemperature,SeaTemperature,RelativeHumidity&time%3E=2016-01-01T00:00:00Z&time%3C2017-01-01T00:00:00Z&orderBy(%22time%22)",
+   "bytes": 2631391,
+   "sha256": "3315ab275484bca26e0ed6c62eb29f6630b518795dca271727d3a6a904adc5de",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://erddap.marine.ie/erddap/tabledap/IWBNetwork.csv?station_id,time,AtmosphericPressure,WindDirection,WindSpeed,Gust,WaveHeight,WavePeriod,MeanWaveDirection,Hmax,AirTemperature,SeaTemperature,RelativeHumidity&time%3E=2022-01-01T00:00:00Z&time%3C2023-01-01T00:00:00Z&orderBy(%22time%22)",
+   "bytes": 3836444,
+   "sha256": "05e43f5a124eab20cbbc2f6f08a69a40c9955b607bd3766294d9cb8cbc92d846",
+   "date": "2026-12-23"
+  }
+ ]
+}

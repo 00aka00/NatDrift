@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "Traffic accidents, main table",
+ "publisher": "National Police Agency (Japan)",
+ "page": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/index_opendata.html",
+ "licence": "Public Data License 1.0",
+ "licence_url": "https://www.npa.go.jp/rules/index.html",
+ "same_season": true,
+ "note": "Injury accidents from 1 January 2019, 2021, 2024 by minute. All columns except the number of injured are class codes. Codes that the code book of 2024 splits (bicycles in the use of the vehicle, speed limits above 100 km/h) are put together as in 2019.",
+ "area": "world",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 25,
+ "files": [
+  {
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2019/honhyo_2019.csv",
+   "bytes": 69767380,
+   "sha256": "b1a493c268a576faccbdced90ac1762776441f83a3307415bd5b297d45ea32c9",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2021/honhyo_2021.csv",
+   "bytes": 55851877,
+   "sha256": "c545a277190b323e7de17f14b6258708f7d5beb06ded98960efd81dacd518f17",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.npa.go.jp/publications/statistics/koutsuu/opendata/2024/honhyo_2024.csv",
+   "bytes": 62252803,
+   "sha256": "b1d91bb65daaa3554026fcdc6426f7440356018fc0e6e18042c40ff9f54ac2f5",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "domain": "business and finance",
+ "name": "Clickstream of an online clothing shop, 2008",
+ "publisher": "Lapczynski and Bialowas (UCI 553)",
+ "page": "https://archive.ics.uci.edu/dataset/553/clickstream+data+for+online+shopping",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": false,
+ "note": "30 days from 1 April, 23 May and 15 July 2008. Only the day is given; rows inside a day keep the order of the file. Session number left out.",
+ "area": "archives",
+ "rows": [
+  48000,
+  32788,
+  33989
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://archive.ics.uci.edu/static/public/553/clickstream+data+for+online+shopping.zip",
+   "bytes": 795262,
+   "sha256": "de43f67460aeb49fd879cb7db3d7d654a5f83e8d6ec466820573ef8a6255a7c6",
+   "date": "2026-12-23"
+  }
+ ]
+}

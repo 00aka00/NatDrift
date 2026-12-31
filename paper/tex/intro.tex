@@ -1,0 +1,22 @@
+\section{Introduction}
+\label{sec:intro}
+
+A hundred consecutive traffic reports may come mostly from the same hour. A hundred reports drawn at random from a year's records usually span many hours. A detector that compares the average hour of day with its historical mean could mistake an ordinary morning rush for a change in traffic patterns. One remedy is to give less weight to features that fluctuate widely between consecutive blocks.
+
+\begin{table}[t]
+\centering\small
+\caption{Japanese police crash reports. Both arrangements use the same 1,800 test records as a reference. We compare them with edited copies or with reports from a later period. Entries are AUROCs for a 12-detector ensemble.}
+\label{tab:example}
+\setlength{\tabcolsep}{4pt}
+\input{example_case}
+\end{table}
+
+On Japanese police crash reports, the variance of the mean hour across 15 blocks of 100 reports was about 52 times the value expected under independent sampling. We used these blocks to set feature weights, then evaluated the detector on later reports. Reweighting helped on consecutive blocks and hurt on random groups, both for artificial edits and for a comparison between periods (Table~\ref{tab:example}).
+
+Drift benchmarks often inject changes into random samples~\cite{rabanser2019failing,maggio2021ensembling}. A monitor receives consecutive records and encounters changes over time. A direct comparison of the two settings changes both how the records are grouped and where the change comes from. Either choice can affect the evaluation.
+
+Temporal dependence affects statistical tests and alarms~\cite{zliobaite2015evaluation,chwialkowski2014wild}. \citet{kulinski2020feature} compared detection and localisation on ordered and shuffled streams. The example in Table~\ref{tab:example} raises a further question. If two evaluations rank existing detectors similarly, will they also agree on the value of modifying one of them?
+
+NatDrift~2 pairs both grouping rules with both sources of change on each table. We compare rankings across the four settings, then measure the gain from reweighting on the same windows used to evaluate the original detectors. A model of variation between blocks gives conditions under which reweighting improves the signal-to-noise ratio of a quadratic score. Finally, we test how often a change in grouping leads to a different choice of detector and how the two choices perform on later data.
+
+The benchmark supplies ordered records, window indices and detector scores. Researchers can evaluate a new method on exactly the windows used for the baselines and trace differences in rank back to individual windows.

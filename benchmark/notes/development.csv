@@ -1,0 +1,33 @@
+table,name,publisher,page,terms,licence_url,included,ordering
+air_italy,Air Quality,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/360,"CC BY 4.0; page also says research purposes only, commercial use excluded",https://creativecommons.org/licenses/by/4.0/legalcode,no,source order
+appliances,Appliances Energy Prediction,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/374,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+austin_animals,Austin Animal Center Outcomes,City of Austin,https://data.austintexas.gov/d/9t4d-g238,Public Domain,https://data.austintexas.gov/api/views/9t4d-g238.json,yes,datetime
+avocado,avocado-sales,OpenML,https://www.openml.org/d/41210,Open Database License (ODbL),https://www.openml.org/api/v1/json/data/41210,yes,Date
+bank,Bank Marketing,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/222,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+bike,Bike Sharing,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/275,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+br_crime,Legacy Baton Rouge Police Crime Incidents,Baton Rouge Police Department,https://data.brla.gov/d/fabb-cnnu,Public Domain,https://data.brla.gov/api/views/fabb-cnnu.json,yes,"offense_date, offense_time"
+chi_crash,Traffic Crashes - Crashes,City of Chicago,https://data.cityofchicago.org/d/85ca-t3if,See Terms of Use (City of Chicago Data Terms of Use),https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html,no,crash_date
+chi_crime,Crimes - 2001 to Present,City of Chicago (Police Department),https://data.cityofchicago.org/d/ijzp-q8t2,See Terms of Use (City of Chicago Data Terms of Use),https://www.chicago.gov/city/en/narr/foia/data_disclaimer.html,no,date
+electricity,electricity (Elec2),OpenML,https://www.openml.org/d/151,Public,https://www.openml.org/api/v1/json/data/151,no,source order
+fars,Fatality Analysis Reporting System,NHTSA,https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars,not verified,https://www.nhtsa.gov/about-nhtsa/terms-use,no,"MONTH, DAY, HOUR"
+household,Individual Household Electric Power Consumption,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/235,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+kc_houses,house_sales (King County),OpenML,https://www.openml.org/d/42731,CC0 Public Domain,https://www.openml.org/api/v1/json/data/42731,no,"date_year, date_month, date_day"
+kick,kick (Carvana),OpenML,https://www.openml.org/d/41162,CC0,https://www.openml.org/api/v1/json/data/41162,no,PurchDate
+la_crime,Crime Data 2010-2019 and 2020-2024,Los Angeles Police Department,https://data.lacity.org/d/63jg-8b9z,CC0 1.0,https://data.lacity.org/api/views/63jg-8b9z.json,yes,"date_occ, time_occ"
+moco_stops,Traffic Violations,"Montgomery County, Maryland",https://data.montgomerycountymd.gov/d/4mse-ku6q,not stated,https://data.montgomerycountymd.gov/api/views/4mse-ku6q.json,no,"date_of_stop, time_of_stop"
+nba,nbaallelo (NBA Elo),FiveThirtyEight (source: Basketball-Reference),https://github.com/fivethirtyeight/data/tree/master/nba-elo,CC BY 4.0,https://github.com/fivethirtyeight/data/blob/master/LICENSE,no,source order
+news,Online News Popularity,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/332,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+nyc_crash,Motor Vehicle Collisions - Crashes,NYC Open Data,https://data.cityofnewyork.us/d/h9gi-nx95,not stated,https://data.cityofnewyork.us/api/views/h9gi-nx95.json,no,"crash_date, crash_time"
+occupancy,Occupancy Detection,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/357,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+powerlifting,International Powerlifting (IPF lifts),TidyTuesday / OpenPowerlifting,https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-10-08,Public domain dedication (Data Licensing section),https://openpowerlifting.gitlab.io/opl-csv/,yes,date
+seattle_permits,Building Permits,City of Seattle,https://data.seattle.gov/d/76t5-zqzr,Public Domain,https://data.seattle.gov/api/views/76t5-zqzr.json,yes,issueddate
+seoul_bike,Seoul Bike Sharing Demand,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/560,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+sf_fire,Fire Incidents,City and County of San Francisco,https://data.sfgov.org/d/wr8u-xric,not stated,https://data.sf.gov/Public-Safety/Fire-Incidents/wr8u-xric,no,alarm_dttm
+steel,Steel Industry Energy Consumption,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/851,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+storms,Storm Events Database,NOAA NCEI,https://www.ncei.noaa.gov/stormevents/,Use constraint: cite dataset when used as a source,https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00510,no,"BEGIN_YEARMONTH, BEGIN_DAY, BEGIN_TIME"
+taxi,TLC Green Taxi Trip Records,NYC Taxi and Limousine Commission,https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page,not stated,https://www.nyc.gov/main/terms-of-use,no,lpep_pickup_datetime
+tetouan,Power Consumption of Tetouan City,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/849,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+traffic,Metro Interstate Traffic Volume,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/492,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+turbine,Gas Turbine CO and NOx Emission,UCI Machine Learning Repository,https://archive.ics.uci.edu/dataset/551,CC BY 4.0,https://creativecommons.org/licenses/by/4.0/legalcode,yes,source order
+vt_stops,Vermont statewide traffic stops,Stanford Open Policing Project,https://openpolicing.stanford.edu/data/,ODC Attribution License (ODC-By 1.0),https://opendatacommons.org/licenses/by/1-0/,yes,"date, time"
+wildlife,FAA Wildlife Strike Database extract,TidyTuesday (source: FAA),https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-07-23,CC0 1.0 (repository licence),https://github.com/rfordatascience/tidytuesday/blob/main/LICENSE,yes,incident_date

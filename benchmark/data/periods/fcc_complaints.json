@@ -1,0 +1,37 @@
+{
+ "domain": "business and finance",
+ "name": "CGB - Consumer Complaints Data",
+ "publisher": "US Federal Communications Commission",
+ "page": "https://opendata.fcc.gov/d/3xyp-aqkj",
+ "licence": "Public Domain U.S. Government",
+ "licence_url": "https://opendata.fcc.gov/api/views/metadata/v1/3xyp-aqkj",
+ "same_season": true,
+ "note": "January and February of 2015, 2016 and 2018. Issue dates after the complaint or more than ten years before it count as missing. The type of call is left out because its answers changed in October 2016.",
+ "area": "federal",
+ "rows": [
+  45681,
+  48000,
+  48000
+ ],
+ "columns": 6,
+ "files": [
+  {
+   "url": "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id,ticket_created,date_created,issue_date,issue_time,issue_type,method,issue,state&$where=date_created%20%3E%3D%20'2015-01-01'%20AND%20date_created%20%3C%20'2015-03-01'&$order=ticket_created,id&$limit=60000",
+   "bytes": 6907078,
+   "sha256": "c4cc571116b834079f5f31c714e88a007295264dcfe28f4f8a9d2714e329fa06",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id,ticket_created,date_created,issue_date,issue_time,issue_type,method,issue,state&$where=date_created%20%3E%3D%20'2016-01-01'%20AND%20date_created%20%3C%20'2016-03-01'&$order=ticket_created,id&$limit=60000",
+   "bytes": 7904379,
+   "sha256": "b6d897e7677b385a026f37c24ab993b0f3a630b915f3de1bebdd499df22f6a20",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.fcc.gov/resource/3xyp-aqkj.csv?$select=id,ticket_created,date_created,issue_date,issue_time,issue_type,method,issue,state&$where=date_created%20%3E%3D%20'2018-01-01'%20AND%20date_created%20%3C%20'2018-03-01'&$order=ticket_created,id&$limit=60000",
+   "bytes": 8088032,
+   "sha256": "d72703b34c4f6d584f6990b4033215ae22a3c85c00f78c597e4780f2c3275c2a",
+   "date": "2026-12-23"
+  }
+ ]
+}

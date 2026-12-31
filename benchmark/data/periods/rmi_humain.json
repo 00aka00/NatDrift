@@ -1,0 +1,37 @@
+{
+ "domain": "weather and ocean",
+ "name": "Automatic weather stations, hourly, station 6472 Humain",
+ "publisher": "Royal Meteorological Institute of Belgium",
+ "page": "https://opendata.meteo.be/geonetwork/srv/api/records/RMI_DATASET_AWS_1HOUR",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "2018-2019, 2020-2021, 2023-2024.",
+ "area": "environment",
+ "rows": [
+  17520,
+  17544,
+  17544
+ ],
+ "columns": 15,
+ "files": [
+  {
+   "url": "https://opendata.meteo.be/service/ows?service=wfs&version=2.0.0&request=GetFeature&typenames=aws:aws_1hour&outputformat=csv&sortby=timestamp&propertyName=code,timestamp,precip_quantity,temp_dry_shelter_avg,temp_grass_pt100_avg,temp_soil_avg,temp_soil_avg_5cm,temp_soil_avg_10cm,temp_soil_avg_20cm,temp_soil_avg_50cm,wind_speed_10m,wind_speed_avg_30m,wind_gusts_speed,humidity_rel_shelter_avg,pressure,sun_duration,short_wave_from_sky_avg,sun_int_avg&CQL_FILTER=code=6472%20AND%20timestamp%20BETWEEN%20'2018-01-01T00:00:00'%20AND%20'2019-12-31T23:00:00'",
+   "bytes": 2567680,
+   "sha256": "384117eca5c2f147a9f3dced92eb05e1538280d227d8b3f5fb57680692442d03",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.meteo.be/service/ows?service=wfs&version=2.0.0&request=GetFeature&typenames=aws:aws_1hour&outputformat=csv&sortby=timestamp&propertyName=code,timestamp,precip_quantity,temp_dry_shelter_avg,temp_grass_pt100_avg,temp_soil_avg,temp_soil_avg_5cm,temp_soil_avg_10cm,temp_soil_avg_20cm,temp_soil_avg_50cm,wind_speed_10m,wind_speed_avg_30m,wind_gusts_speed,humidity_rel_shelter_avg,pressure,sun_duration,short_wave_from_sky_avg,sun_int_avg&CQL_FILTER=code=6472%20AND%20timestamp%20BETWEEN%20'2020-01-01T00:00:00'%20AND%20'2021-12-31T23:00:00'",
+   "bytes": 2551555,
+   "sha256": "b11841e42b92cb8fb2b452f9ec560e828119557a5f3a98aa7f7aa92ef075539d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.meteo.be/service/ows?service=wfs&version=2.0.0&request=GetFeature&typenames=aws:aws_1hour&outputformat=csv&sortby=timestamp&propertyName=code,timestamp,precip_quantity,temp_dry_shelter_avg,temp_grass_pt100_avg,temp_soil_avg,temp_soil_avg_5cm,temp_soil_avg_10cm,temp_soil_avg_20cm,temp_soil_avg_50cm,wind_speed_10m,wind_speed_avg_30m,wind_gusts_speed,humidity_rel_shelter_avg,pressure,sun_duration,short_wave_from_sky_avg,sun_int_avg&CQL_FILTER=code=6472%20AND%20timestamp%20BETWEEN%20'2023-01-01T00:00:00'%20AND%20'2024-12-31T23:00:00'",
+   "bytes": 2554227,
+   "sha256": "a0a8f33f586b4dff20bce2b05fc083d722a244106e2f5f0fcfa26633c9d32263",
+   "date": "2026-12-23"
+  }
+ ]
+}

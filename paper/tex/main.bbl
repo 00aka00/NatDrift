@@ -1,0 +1,822 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{55}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Bifet et~al\mbox{.}(2013)]%
+        {bifet2013pitfalls}
+\bibfield{author}{\bibinfo{person}{Albert Bifet}, \bibinfo{person}{Jesse Read},
+  \bibinfo{person}{Indr{\.e} {\v{Z}}liobait{\.e}}, \bibinfo{person}{Bernhard
+  Pfahringer}, {and} \bibinfo{person}{Geoff Holmes}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Pitfalls in Benchmarking Data Stream Classification
+  and How to Avoid Them}. In \bibinfo{booktitle}{\emph{Machine Learning and
+  Knowledge Discovery in Databases (ECML PKDD)}} \emph{(\bibinfo{series}{LNCS},
+  Vol.~\bibinfo{volume}{8188})}. \bibinfo{publisher}{Springer Berlin
+  Heidelberg}, \bibinfo{address}{Berlin, Heidelberg},
+  \bibinfo{pages}{465--479}.
+\newblock
+\href{https://doi.org/10.1007/978-3-642-40988-2_30}{doi:\nolinkurl{10.1007/978-3-642-40988-2_30}}
+
+
+\bibitem[Blythe et~al\mbox{.}(2012)]%
+        {blythe2012feature}
+\bibfield{author}{\bibinfo{person}{Duncan A.~J. Blythe}, \bibinfo{person}{Paul
+  von B{\"u}nau}, \bibinfo{person}{Frank~C. Meinecke}, {and}
+  \bibinfo{person}{Klaus-Robert M{\"u}ller}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Feature Extraction for Change-Point Detection Using
+  Stationary Subspace Analysis}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Neural Networks and
+  Learning Systems}} \bibinfo{volume}{23}, \bibinfo{number}{4}
+  (\bibinfo{year}{2012}), \bibinfo{pages}{631--643}.
+\newblock
+\href{https://doi.org/10.1109/TNNLS.2012.2185811}{doi:\nolinkurl{10.1109/TNNLS.2012.2185811}}
+
+
+\bibitem[Breck et~al\mbox{.}(2019)]%
+        {breck2019data}
+\bibfield{author}{\bibinfo{person}{Eric Breck}, \bibinfo{person}{Neoklis
+  Polyzotis}, \bibinfo{person}{Sudip Roy}, \bibinfo{person}{Steven~Euijong
+  Whang}, {and} \bibinfo{person}{Martin Zinkevich}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Data Validation for Machine Learning}. In
+  \bibinfo{booktitle}{\emph{Proceedings of Machine Learning and Systems}},
+  Vol.~\bibinfo{volume}{1}. \bibinfo{publisher}{MLSys}, \bibinfo{address}{Palo
+  Alto, CA, USA}, \bibinfo{pages}{334--347}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.mlsys.org/paper_files/paper/2019/hash/928f1160e52192e3e0017fb63ab65391-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Brugman et~al\mbox{.}(2022)]%
+        {brugman2022popmon}
+\bibfield{author}{\bibinfo{person}{Simon Brugman}, \bibinfo{person}{Tomas
+  Sostak}, \bibinfo{person}{Pradyot Patil}, {and} \bibinfo{person}{Max Baak}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{popmon: Analysis Package for Dataset Shift
+  Detection}. In \bibinfo{booktitle}{\emph{Proceedings of the 21st Python in
+  Science Conference ({SciPy})}}. \bibinfo{publisher}{SciPy},
+  \bibinfo{address}{Austin, TX, USA}, \bibinfo{pages}{194--201}.
+\newblock
+\href{https://doi.org/10.25080/majora-212e5952-01d}{doi:\nolinkurl{10.25080/majora-212e5952-01d}}
+
+
+\bibitem[Cerqueira et~al\mbox{.}(2026)]%
+        {cerqueira2026framework}
+\bibfield{author}{\bibinfo{person}{Vitor Cerqueira},
+  \bibinfo{person}{Heitor~Murilo Gomes}, \bibinfo{person}{Marco Heyden},
+  \bibinfo{person}{Bernhard Pfahringer}, {and} \bibinfo{person}{Albert Bifet}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{A Framework for Evaluating and Benchmarking Concept
+  Drift Detection Methods}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2}}
+  \emph{(\bibinfo{series}{KDD '26})}. \bibinfo{publisher}{ACM},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{8671--8682}.
+\newblock
+\href{https://doi.org/10.1145/3770855.3819070}{doi:\nolinkurl{10.1145/3770855.3819070}}
+
+
+\bibitem[Chaudhary(2025)]%
+        {chaudhary2025driftdep}
+\bibfield{author}{\bibinfo{person}{Vivek Chaudhary}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Two-Sample Drift Tests Break Under Serial Dependence:
+  A Benchmark and Deployable Correction}.
+\newblock
+\shownote{Preprint listed in the documentation for the Python package driftdep
+  0.1.0}.
+\newblock
+\urldef\tempurl%
+\url{https://pypi.org/project/driftdep/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Chwialkowski et~al\mbox{.}(2014)]%
+        {chwialkowski2014wild}
+\bibfield{author}{\bibinfo{person}{Kacper Chwialkowski}, \bibinfo{person}{Dino
+  Sejdinovic}, {and} \bibinfo{person}{Arthur Gretton}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{A Wild Bootstrap for Degenerate Kernel Tests}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{27}. \bibinfo{publisher}{Curran Associates,
+  Inc.}, \bibinfo{address}{Red Hook, NY, USA}, \bibinfo{pages}{3608--3616}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper_files/paper/2014/hash/4e382cb49370f64415df2672b19fb1f2-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Cobb and Van~Looveren(2022)]%
+        {cobb2022context}
+\bibfield{author}{\bibinfo{person}{Oliver Cobb} {and} \bibinfo{person}{Arnaud
+  Van~Looveren}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Context-Aware Drift Detection}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 39th International Conference on
+  Machine Learning}} \emph{(\bibinfo{series}{Proceedings of Machine Learning
+  Research}, Vol.~\bibinfo{volume}{162})}. \bibinfo{publisher}{PMLR},
+  \bibinfo{address}{Baltimore, MD, USA}, \bibinfo{pages}{4087--4111}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.mlr.press/v162/cobb22a.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Diao et~al\mbox{.}(2024)]%
+        {diao2024oebench}
+\bibfield{author}{\bibinfo{person}{Yiqun Diao}, \bibinfo{person}{Yutong Yang},
+  \bibinfo{person}{Qinbin Li}, \bibinfo{person}{Bingsheng He}, {and}
+  \bibinfo{person}{Mian Lu}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{OEBench}: Investigating Open Environment
+  Challenges in Real-World Relational Data Streams}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the VLDB Endowment}}
+  \bibinfo{volume}{17}, \bibinfo{number}{6} (\bibinfo{year}{2024}),
+  \bibinfo{pages}{1283--1296}.
+\newblock
+\href{https://doi.org/10.14778/3648160.3648170}{doi:\nolinkurl{10.14778/3648160.3648170}}
+
+
+\bibitem[Faithfull et~al\mbox{.}(2019)]%
+        {faithfull2019combining}
+\bibfield{author}{\bibinfo{person}{William~J. Faithfull},
+  \bibinfo{person}{Juan~J. Rodr{\'\i}guez}, {and} \bibinfo{person}{Ludmila~I.
+  Kuncheva}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Combining Univariate Approaches for Ensemble Change
+  Detection in Multivariate Data}.
+\newblock \bibinfo{journal}{\emph{Information Fusion}}  \bibinfo{volume}{45}
+  (\bibinfo{year}{2019}), \bibinfo{pages}{202--214}.
+\newblock
+\href{https://doi.org/10.1016/j.inffus.2018.02.003}{doi:\nolinkurl{10.1016/j.inffus.2018.02.003}}
+
+
+\bibitem[Gardner et~al\mbox{.}(2023)]%
+        {gardner2023tableshift}
+\bibfield{author}{\bibinfo{person}{Josh Gardner}, \bibinfo{person}{Zoran
+  Popovic}, {and} \bibinfo{person}{Ludwig Schmidt}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Benchmarking Distribution Shift in Tabular Data
+  with {TableShift}}. In \bibinfo{booktitle}{\emph{Advances in Neural
+  Information Processing Systems}}, Vol.~\bibinfo{volume}{36}.
+  \bibinfo{publisher}{Curran Associates, Inc.}, \bibinfo{address}{Red Hook, NY,
+  USA}, \bibinfo{pages}{53385--53432}.
+\newblock
+\href{https://doi.org/10.52202/075280-2324}{doi:\nolinkurl{10.52202/075280-2324}}
+
+
+\bibitem[Gong et~al\mbox{.}(2022)]%
+        {gong2022note}
+\bibfield{author}{\bibinfo{person}{Taesik Gong}, \bibinfo{person}{Jongheon
+  Jeong}, \bibinfo{person}{Taewon Kim}, \bibinfo{person}{Yewon Kim},
+  \bibinfo{person}{Jinwoo Shin}, {and} \bibinfo{person}{Sung-Ju Lee}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{{NOTE}: Robust Continual Test-Time Adaptation
+  Against Temporal Correlation}. In \bibinfo{booktitle}{\emph{Advances in
+  Neural Information Processing Systems}}, Vol.~\bibinfo{volume}{35}.
+  \bibinfo{publisher}{Curran Associates, Inc.}, \bibinfo{address}{Red Hook, NY,
+  USA}, \bibinfo{pages}{27253--27266}.
+\newblock
+\href{https://doi.org/10.52202/068431-1976}{doi:\nolinkurl{10.52202/068431-1976}}
+
+
+\bibitem[Gower-Winter et~al\mbox{.}(2026)]%
+        {gowerwinter2026window}
+\bibfield{author}{\bibinfo{person}{Brandon Gower-Winter},
+  \bibinfo{person}{Misja Groen}, {and} \bibinfo{person}{Georg Krempl}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{The Window Dilemma: Why Concept Drift Detection is
+  Ill-Posed}. In \bibinfo{booktitle}{\emph{Advances in Intelligent Data
+  Analysis {XXIV}}} \emph{(\bibinfo{series}{Lecture Notes in Computer
+  Science})}. \bibinfo{publisher}{Springer Nature Switzerland},
+  \bibinfo{address}{Cham}, \bibinfo{pages}{371--384}.
+\newblock
+\href{https://doi.org/10.1007/978-3-032-23833-7_27}{doi:\nolinkurl{10.1007/978-3-032-23833-7_27}}
+
+
+\bibitem[Gretton et~al\mbox{.}(2012)]%
+        {gretton2012kernel}
+\bibfield{author}{\bibinfo{person}{Arthur Gretton}, \bibinfo{person}{Karsten~M.
+  Borgwardt}, \bibinfo{person}{Malte~J. Rasch}, \bibinfo{person}{Bernhard
+  Sch{\"o}lkopf}, {and} \bibinfo{person}{Alexander Smola}.}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{A Kernel Two-Sample Test}.
+\newblock \bibinfo{journal}{\emph{Journal of Machine Learning Research}}
+  \bibinfo{volume}{13}, \bibinfo{number}{25} (\bibinfo{year}{2012}),
+  \bibinfo{pages}{723--773}.
+\newblock
+\urldef\tempurl%
+\url{https://jmlr.org/papers/v13/gretton12a.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Hediger et~al\mbox{.}(2022)]%
+        {hediger2022use}
+\bibfield{author}{\bibinfo{person}{Simon Hediger}, \bibinfo{person}{Loris
+  Michel}, {and} \bibinfo{person}{Jeffrey N{\"a}f}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{On the Use of Random Forest for Two-Sample
+  Testing}.
+\newblock \bibinfo{journal}{\emph{Computational Statistics \& Data Analysis}}
+  \bibinfo{volume}{170} (\bibinfo{year}{2022}), \bibinfo{pages}{107435}.
+\newblock
+\href{https://doi.org/10.1016/j.csda.2022.107435}{doi:\nolinkurl{10.1016/j.csda.2022.107435}}
+
+
+\bibitem[Hinder et~al\mbox{.}(2024)]%
+        {hinder2024remark}
+\bibfield{author}{\bibinfo{person}{Fabian Hinder}, \bibinfo{person}{Valerie
+  Vaquet}, {and} \bibinfo{person}{Barbara Hammer}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{A Remark on Concept Drift for Dependent Data}. In
+  \bibinfo{booktitle}{\emph{Advances in Intelligent Data Analysis XXII (IDA)}}
+  \emph{(\bibinfo{series}{Lecture Notes in Computer Science},
+  Vol.~\bibinfo{volume}{14641})}. \bibinfo{publisher}{Springer Nature
+  Switzerland}, \bibinfo{address}{Cham, Switzerland}, \bibinfo{pages}{77--89}.
+\newblock
+\href{https://doi.org/10.1007/978-3-031-58547-0_7}{doi:\nolinkurl{10.1007/978-3-031-58547-0_7}}
+
+
+\bibitem[Hotelling(1947)]%
+        {hotelling1947multivariate}
+\bibfield{author}{\bibinfo{person}{Harold Hotelling}.}
+  \bibinfo{year}{1947}\natexlab{}.
+\newblock \showarticletitle{Multivariate Quality Control, Illustrated by the
+  Air Testing of Sample Bombsights}.
+\newblock In \bibinfo{booktitle}{\emph{Selected Techniques of Statistical
+  Analysis for Scientific and Industrial Research and Production and Management
+  Engineering}}, \bibfield{editor}{\bibinfo{person}{Churchill Eisenhart},
+  \bibinfo{person}{Millard~W. Hastay}, {and} \bibinfo{person}{W.~Allen Wallis}}
+  (Eds.). \bibinfo{publisher}{McGraw-Hill}, \bibinfo{address}{New York},
+  Chapter~3, \bibinfo{pages}{111--184}.
+\newblock
+
+
+\bibitem[Hu and Bai(2016)]%
+        {hu2016review}
+\bibfield{author}{\bibinfo{person}{Jiang Hu} {and} \bibinfo{person}{ZhiDong
+  Bai}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{A Review of 20 Years of Naive Tests of Significance
+  for High-Dimensional Mean Vectors and Covariance Matrices}.
+\newblock \bibinfo{journal}{\emph{Science China Mathematics}}
+  \bibinfo{volume}{59}, \bibinfo{number}{12} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{2281--2300}.
+\newblock
+\href{https://doi.org/10.1007/s11425-016-0131-0}{doi:\nolinkurl{10.1007/s11425-016-0131-0}}
+
+
+\bibitem[Iovine et~al\mbox{.}(2026)]%
+        {iovine2026yet}
+\bibfield{author}{\bibinfo{person}{Lorenzo Iovine}, \bibinfo{person}{Giacomo
+  Ziffer}, {and} \bibinfo{person}{Emanuele Della~Valle}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Yet Another Concept Drift Benchmark? {A} Principled
+  Framework for Evaluating Drift Detectors}.
+\newblock
+\shownote{Accepted at 2026 IEEE International Conference on Big Data}.
+\newblock
+\showeprint[arxiv]{2611.33424}~[cs.LG]
+
+
+\bibitem[Kish(1965)]%
+        {kish1965survey}
+\bibfield{author}{\bibinfo{person}{Leslie Kish}.}
+  \bibinfo{year}{1965}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Survey Sampling}}.
+\newblock \bibinfo{publisher}{John Wiley \& Sons}, \bibinfo{address}{New York}.
+\newblock
+
+
+\bibitem[Kulinski et~al\mbox{.}(2020)]%
+        {kulinski2020feature}
+\bibfield{author}{\bibinfo{person}{Sean Kulinski}, \bibinfo{person}{Saurabh
+  Bagchi}, {and} \bibinfo{person}{David~I. Inouye}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Feature Shift Detection: Localizing Which Features
+  Have Shifted via Conditional Distribution Tests}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{33}. \bibinfo{publisher}{Curran Associates,
+  Inc.}, \bibinfo{address}{Red Hook, NY, USA}, \bibinfo{pages}{19523--19533}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper_files/paper/2020/hash/e2d52448d36918c575fa79d88647ba66-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Kuncheva and Faithfull(2014)]%
+        {kuncheva2014pca}
+\bibfield{author}{\bibinfo{person}{Ludmila~I. Kuncheva} {and}
+  \bibinfo{person}{William~J. Faithfull}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{{PCA} Feature Extraction for Change Detection in
+  Multidimensional Unlabeled Data}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Neural Networks and
+  Learning Systems}} \bibinfo{volume}{25}, \bibinfo{number}{1}
+  (\bibinfo{year}{2014}), \bibinfo{pages}{69--80}.
+\newblock
+\href{https://doi.org/10.1109/TNNLS.2013.2248094}{doi:\nolinkurl{10.1109/TNNLS.2013.2248094}}
+
+
+\bibitem[Lanzante(2021)]%
+        {lanzante2021testing}
+\bibfield{author}{\bibinfo{person}{John~R. Lanzante}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Testing for Differences between Two Distributions
+  in the Presence of Serial Correlation Using the {Kolmogorov--Smirnov} and
+  {Kuiper's} Tests}.
+\newblock \bibinfo{journal}{\emph{International Journal of Climatology}}
+  \bibinfo{volume}{41}, \bibinfo{number}{14} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{6314--6323}.
+\newblock
+\href{https://doi.org/10.1002/joc.7196}{doi:\nolinkurl{10.1002/joc.7196}}
+
+
+\bibitem[Ledoit and Wolf(2004)]%
+        {ledoit2004well}
+\bibfield{author}{\bibinfo{person}{Olivier Ledoit} {and}
+  \bibinfo{person}{Michael Wolf}.} \bibinfo{year}{2004}\natexlab{}.
+\newblock \showarticletitle{A Well-Conditioned Estimator for Large-Dimensional
+  Covariance Matrices}.
+\newblock \bibinfo{journal}{\emph{Journal of Multivariate Analysis}}
+  \bibinfo{volume}{88}, \bibinfo{number}{2} (\bibinfo{year}{2004}),
+  \bibinfo{pages}{365--411}.
+\newblock
+\href{https://doi.org/10.1016/S0047-259X(03)00096-4}{doi:\nolinkurl{10.1016/S0047-259X(03)00096-4}}
+
+
+\bibitem[Li et~al\mbox{.}(2024)]%
+        {li2024l2}
+\bibfield{author}{\bibinfo{person}{Jiaqi Li}, \bibinfo{person}{Likai Chen},
+  \bibinfo{person}{Weining Wang}, {and} \bibinfo{person}{Wei~Biao Wu}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{$\ell^2$ Inference for Change Points in
+  High-Dimensional Time Series via a Two-Way {MOSUM}}.
+\newblock \bibinfo{journal}{\emph{The Annals of Statistics}}
+  \bibinfo{volume}{52}, \bibinfo{number}{2} (\bibinfo{year}{2024}),
+  \bibinfo{pages}{602--627}.
+\newblock
+\href{https://doi.org/10.1214/24-AOS2360}{doi:\nolinkurl{10.1214/24-AOS2360}}
+
+
+\bibitem[Lipton et~al\mbox{.}(2018)]%
+        {lipton2018detecting}
+\bibfield{author}{\bibinfo{person}{Zachary Lipton}, \bibinfo{person}{Yu-Xiang
+  Wang}, {and} \bibinfo{person}{Alexander Smola}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Detecting and Correcting for Label Shift with Black
+  Box Predictors}. In \bibinfo{booktitle}{\emph{Proceedings of the 35th
+  International Conference on Machine Learning}}
+  \emph{(\bibinfo{series}{Proceedings of Machine Learning Research},
+  Vol.~\bibinfo{volume}{80})}. \bibinfo{publisher}{PMLR},
+  \bibinfo{address}{Stockholm, Sweden}, \bibinfo{pages}{3122--3130}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.mlr.press/v80/lipton18a.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Liu et~al\mbox{.}(2008)]%
+        {liu2008isolation}
+\bibfield{author}{\bibinfo{person}{Fei~Tony Liu}, \bibinfo{person}{Kai~Ming
+  Ting}, {and} \bibinfo{person}{Zhi-Hua Zhou}.}
+  \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Isolation Forest}. In
+  \bibinfo{booktitle}{\emph{2008 Eighth IEEE International Conference on Data
+  Mining}}. \bibinfo{publisher}{IEEE}, \bibinfo{address}{Piscataway, NJ, USA},
+  \bibinfo{pages}{413--422}.
+\newblock
+\href{https://doi.org/10.1109/ICDM.2008.17}{doi:\nolinkurl{10.1109/ICDM.2008.17}}
+
+
+\bibitem[Liu et~al\mbox{.}(2023)]%
+        {liu2023whyshift}
+\bibfield{author}{\bibinfo{person}{Jiashuo Liu}, \bibinfo{person}{Tianyu Wang},
+  \bibinfo{person}{Peng Cui}, {and} \bibinfo{person}{Hongseok Namkoong}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{On the Need for a Language Describing Distribution
+  Shifts: Illustrations on Tabular Datasets}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{36}. \bibinfo{publisher}{Curran Associates,
+  Inc.}, \bibinfo{address}{Red Hook, NY, USA}, \bibinfo{pages}{51371--51408}.
+\newblock
+\href{https://doi.org/10.52202/075280-2237}{doi:\nolinkurl{10.52202/075280-2237}}
+
+
+\bibitem[Lopez-Paz and Oquab(2017)]%
+        {lopezpaz2017revisiting}
+\bibfield{author}{\bibinfo{person}{David Lopez-Paz} {and}
+  \bibinfo{person}{Maxime Oquab}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Revisiting Classifier Two-Sample Tests}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations}}. \bibinfo{publisher}{OpenReview.net},
+  \bibinfo{address}{Toulon, France}, \bibinfo{numpages}{15}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://openreview.net/forum?id=SJkXfE5xx}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Lukats et~al\mbox{.}(2025)]%
+        {lukats2024benchmark}
+\bibfield{author}{\bibinfo{person}{Daniel Lukats}, \bibinfo{person}{Oliver
+  Zielinski}, \bibinfo{person}{Axel Hahn}, {and} \bibinfo{person}{Frederic
+  Stahl}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{A Benchmark and Survey of Fully Unsupervised
+  Concept Drift Detectors on Real-World Data Streams}.
+\newblock \bibinfo{journal}{\emph{International Journal of Data Science and
+  Analytics}} \bibinfo{volume}{19}, \bibinfo{number}{1} (\bibinfo{year}{2025}),
+  \bibinfo{pages}{1--31}.
+\newblock
+\href{https://doi.org/10.1007/s41060-024-00620-y}{doi:\nolinkurl{10.1007/s41060-024-00620-y}}
+
+
+\bibitem[Maggio and Dreyfus-Schmidt(2021)]%
+        {maggio2021ensembling}
+\bibfield{author}{\bibinfo{person}{Simona Maggio} {and}
+  \bibinfo{person}{L{\'e}o Dreyfus-Schmidt}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Ensembling Shift Detectors: An Extensive Empirical
+  Evaluation}. In \bibinfo{booktitle}{\emph{Machine Learning and Knowledge
+  Discovery in Databases. Research Track}} \emph{(\bibinfo{series}{Lecture
+  Notes in Computer Science})}. \bibinfo{publisher}{Springer International
+  Publishing}, \bibinfo{address}{Cham}, \bibinfo{pages}{362--377}.
+\newblock
+\href{https://doi.org/10.1007/978-3-030-86523-8_22}{doi:\nolinkurl{10.1007/978-3-030-86523-8_22}}
+
+
+\bibitem[Mason et~al\mbox{.}(2001)]%
+        {mason2001applying}
+\bibfield{author}{\bibinfo{person}{Robert~L. Mason}, \bibinfo{person}{Youn-Min
+  Chou}, {and} \bibinfo{person}{John~C. Young}.}
+  \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Applying {Hotelling's} {$T^2$} Statistic to Batch
+  Processes}.
+\newblock \bibinfo{journal}{\emph{Journal of Quality Technology}}
+  \bibinfo{volume}{33}, \bibinfo{number}{4} (\bibinfo{year}{2001}),
+  \bibinfo{pages}{466--479}.
+\newblock
+\href{https://doi.org/10.1080/00224065.2001.11980105}{doi:\nolinkurl{10.1080/00224065.2001.11980105}}
+
+
+\bibitem[Massey(1951)]%
+        {massey1951kolmogorov}
+\bibfield{author}{\bibinfo{person}{Frank~J. Massey}.}
+  \bibinfo{year}{1951}\natexlab{}.
+\newblock \showarticletitle{The {Kolmogorov-Smirnov} Test for Goodness of Fit}.
+\newblock \bibinfo{journal}{\emph{J. Amer. Statist. Assoc.}}
+  \bibinfo{volume}{46}, \bibinfo{number}{253} (\bibinfo{year}{1951}),
+  \bibinfo{pages}{68--78}.
+\newblock
+\href{https://doi.org/10.1080/01621459.1951.10500769}{doi:\nolinkurl{10.1080/01621459.1951.10500769}}
+
+
+\bibitem[Merkow et~al\mbox{.}(2026)]%
+        {merkow2024scalable}
+\bibfield{author}{\bibinfo{person}{Jameson Merkow}, \bibinfo{person}{Felix~J.
+  Dorfner}, \bibinfo{person}{Xiyu Yang}, \bibinfo{person}{Alexander Ersoy},
+  \bibinfo{person}{Giridhar Dasegowda}, \bibinfo{person}{Mannudeep Kalra},
+  \bibinfo{person}{Matthew~P. Lungren}, \bibinfo{person}{Christopher~P.
+  Bridge}, {and} \bibinfo{person}{Ivan Tarapov}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Scalable Drift Monitoring in Medical Imaging {AI}}.
+\newblock \bibinfo{journal}{\emph{npj Digital Medicine}}
+  (\bibinfo{year}{2026}).
+\newblock
+\shownote{Article 1205}.
+\newblock
+\href{https://doi.org/10.1038/s41746-026-03301-1}{doi:\nolinkurl{10.1038/s41746-026-03301-1}}
+
+
+\bibitem[Mohammed and Laney(2006)]%
+        {mohammed2006overdispersion}
+\bibfield{author}{\bibinfo{person}{M.~A. Mohammed} {and} \bibinfo{person}{D.
+  Laney}.} \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Overdispersion in Health Care Performance Data:
+  {Laney's} Approach}.
+\newblock \bibinfo{journal}{\emph{Quality and Safety in Health Care}}
+  \bibinfo{volume}{15}, \bibinfo{number}{5} (\bibinfo{year}{2006}),
+  \bibinfo{pages}{383--384}.
+\newblock
+\href{https://doi.org/10.1136/qshc.2006.017830}{doi:\nolinkurl{10.1136/qshc.2006.017830}}
+
+
+\bibitem[Pinto et~al\mbox{.}(2019)]%
+        {pinto2019automatic}
+\bibfield{author}{\bibinfo{person}{F{\'a}bio Pinto}, \bibinfo{person}{Marco
+  O.~P. Sampaio}, {and} \bibinfo{person}{Pedro Bizarro}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \bibinfo{title}{Automatic Model Monitoring for Data Streams}.
+\newblock
+\shownote{KDD Workshop on Anomaly Detection in Finance}.
+\newblock
+\showeprint[arxiv]{1908.04240}
+\urldef\tempurl%
+\url{https://arxiv.org/abs/1908.04240}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Poenaru-Olaru et~al\mbox{.}(2022)]%
+        {poenaru2022detectors}
+\bibfield{author}{\bibinfo{person}{Lorena Poenaru-Olaru}, \bibinfo{person}{Luis
+  Cruz}, \bibinfo{person}{Arie van Deursen}, {and} \bibinfo{person}{Jan~S.
+  Rellermeyer}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Are Concept Drift Detectors Reliable Alarming
+  Systems? -- {A} Comparative Study}. In \bibinfo{booktitle}{\emph{2022 IEEE
+  International Conference on Big Data (Big Data)}}. \bibinfo{publisher}{IEEE},
+  \bibinfo{address}{Piscataway, NJ, USA}, \bibinfo{pages}{3364--3373}.
+\newblock
+\href{https://doi.org/10.1109/BigData55660.2022.10020292}{doi:\nolinkurl{10.1109/BigData55660.2022.10020292}}
+
+
+\bibitem[Prati and de~Faria(2026)]%
+        {prati2026temporal}
+\bibfield{author}{\bibinfo{person}{Ronaldo~C. Prati} {and}
+  \bibinfo{person}{Elaine~Ribeiro de Faria}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{A Temporal Algebraic Framework for Data Stream
+  Evaluation Under Delayed Labels and Distribution Shifts}.
+\newblock
+\showeprint[arxiv]{2611.21914}~[cs.LG]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2611.21914}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Rabanser et~al\mbox{.}(2019)]%
+        {rabanser2019failing}
+\bibfield{author}{\bibinfo{person}{Stephan Rabanser}, \bibinfo{person}{Stephan
+  G{\"u}nnemann}, {and} \bibinfo{person}{Zachary Lipton}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Failing Loudly: An Empirical Study of Methods for
+  Detecting Dataset Shift}. In \bibinfo{booktitle}{\emph{Advances in Neural
+  Information Processing Systems}}, Vol.~\bibinfo{volume}{32}.
+  \bibinfo{publisher}{Curran Associates, Inc.}, \bibinfo{address}{Red Hook, NY,
+  USA}, \bibinfo{numpages}{13}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper_files/paper/2019/hash/846c260d715e5b854ffad5f70a516c88-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Rao and Scott(1984)]%
+        {raoscott1984chi}
+\bibfield{author}{\bibinfo{person}{J.~N.~K. Rao} {and} \bibinfo{person}{A.~J.
+  Scott}.} \bibinfo{year}{1984}\natexlab{}.
+\newblock \showarticletitle{On Chi-Squared Tests for Multiway Contingency
+  Tables with Cell Proportions Estimated from Survey Data}.
+\newblock \bibinfo{journal}{\emph{The Annals of Statistics}}
+  \bibinfo{volume}{12}, \bibinfo{number}{1} (\bibinfo{year}{1984}),
+  \bibinfo{pages}{46--60}.
+\newblock
+\href{https://doi.org/10.1214/aos/1176346391}{doi:\nolinkurl{10.1214/aos/1176346391}}
+
+
+\bibitem[Redyuk et~al\mbox{.}(2021)]%
+        {redyuk2021automating}
+\bibfield{author}{\bibinfo{person}{Sergey Redyuk}, \bibinfo{person}{Zoi
+  Kaoudi}, \bibinfo{person}{Volker Markl}, {and} \bibinfo{person}{Sebastian
+  Schelter}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Automating Data Quality Validation for Dynamic Data
+  Ingestion}. In \bibinfo{booktitle}{\emph{Proceedings of the 24th
+  International Conference on Extending Database Technology ({EDBT})}}.
+  \bibinfo{publisher}{OpenProceedings.org}, \bibinfo{address}{Konstanz,
+  Germany}, \bibinfo{pages}{61--72}.
+\newblock
+\href{https://doi.org/10.5441/002/edbt.2021.07}{doi:\nolinkurl{10.5441/002/edbt.2021.07}}
+
+
+\bibitem[Rubachev et~al\mbox{.}(2025)]%
+        {rubachev2024tabred}
+\bibfield{author}{\bibinfo{person}{Ivan Rubachev}, \bibinfo{person}{Nikolay
+  Kartashev}, \bibinfo{person}{Yury Gorishniy}, {and} \bibinfo{person}{Artem
+  Babenko}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{{TabReD}: Analyzing Pitfalls and Filling the Gaps
+  in Tabular Deep Learning Benchmarks}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations}}, Vol.~\bibinfo{volume}{2025}. \bibinfo{publisher}{ICLR},
+  \bibinfo{address}{Singapore}, \bibinfo{pages}{35166--35202}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/571799482291411607c54984153190b0-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Runger and Willemain(1996)]%
+        {runger1996batch}
+\bibfield{author}{\bibinfo{person}{George~C. Runger} {and}
+  \bibinfo{person}{Thomas~R. Willemain}.} \bibinfo{year}{1996}\natexlab{}.
+\newblock \showarticletitle{Batch-Means Control Charts for Autocorrelated
+  Data}.
+\newblock \bibinfo{journal}{\emph{IIE Transactions}} \bibinfo{volume}{28},
+  \bibinfo{number}{6} (\bibinfo{year}{1996}), \bibinfo{pages}{483--487}.
+\newblock
+\href{https://doi.org/10.1080/07408179608966295}{doi:\nolinkurl{10.1080/07408179608966295}}
+
+
+\bibitem[S{\'a}ez et~al\mbox{.}(2015)]%
+        {saez2015probabilistic}
+\bibfield{author}{\bibinfo{person}{Carlos S{\'a}ez},
+  \bibinfo{person}{Pedro~Pereira Rodrigues}, \bibinfo{person}{Jo{\~a}o Gama},
+  \bibinfo{person}{Montserrat Robles}, {and} \bibinfo{person}{Juan~M.
+  Garc{\'\i}a-G{\'o}mez}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Probabilistic Change Detection and Visualization
+  Methods for the Assessment of Temporal Stability in Biomedical Data Quality}.
+\newblock \bibinfo{journal}{\emph{Data Mining and Knowledge Discovery}}
+  \bibinfo{volume}{29}, \bibinfo{number}{4} (\bibinfo{year}{2015}),
+  \bibinfo{pages}{950--975}.
+\newblock
+\href{https://doi.org/10.1007/s10618-014-0378-6}{doi:\nolinkurl{10.1007/s10618-014-0378-6}}
+
+
+\bibitem[Schilling(1986)]%
+        {schilling1986multivariate}
+\bibfield{author}{\bibinfo{person}{Mark~F. Schilling}.}
+  \bibinfo{year}{1986}\natexlab{}.
+\newblock \showarticletitle{Multivariate Two-Sample Tests Based on Nearest
+  Neighbors}.
+\newblock \bibinfo{journal}{\emph{J. Amer. Statist. Assoc.}}
+  \bibinfo{volume}{81}, \bibinfo{number}{395} (\bibinfo{year}{1986}),
+  \bibinfo{pages}{799--806}.
+\newblock
+\href{https://doi.org/10.1080/01621459.1986.10478337}{doi:\nolinkurl{10.1080/01621459.1986.10478337}}
+
+
+\bibitem[Shankar et~al\mbox{.}(2023)]%
+        {shankar2023automatic}
+\bibfield{author}{\bibinfo{person}{Shreya Shankar}, \bibinfo{person}{Labib
+  Fawaz}, \bibinfo{person}{Karl Gyllstrom}, {and} \bibinfo{person}{Aditya
+  Parameswaran}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Automatic and Precise Data Validation for Machine
+  Learning}. In \bibinfo{booktitle}{\emph{Proceedings of the 32nd {ACM}
+  International Conference on Information and Knowledge Management ({CIKM})}}.
+  \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{2198--2207}.
+\newblock
+\href{https://doi.org/10.1145/3583780.3614786}{doi:\nolinkurl{10.1145/3583780.3614786}}
+
+
+\bibitem[Soin et~al\mbox{.}(2022)]%
+        {soin2022chexstray}
+\bibfield{author}{\bibinfo{person}{Arjun Soin}, \bibinfo{person}{Jameson
+  Merkow}, \bibinfo{person}{Jin Long}, \bibinfo{person}{Joseph~Paul Cohen},
+  \bibinfo{person}{Smitha Saligrama}, \bibinfo{person}{Stephen Kaiser},
+  \bibinfo{person}{Steven Borg}, \bibinfo{person}{Ivan Tarapov}, {and}
+  \bibinfo{person}{Matthew~P. Lungren}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{title}{{CheXstray}: Real-Time Multi-Modal Data Concordance
+  for Drift Detection in Medical Imaging {AI}}.
+\newblock
+\showeprint[arxiv]{2202.02833}~[eess.IV]
+\href{https://doi.org/10.48550/arXiv.2202.02833}{doi:\nolinkurl{10.48550/arXiv.2202.02833}}
+
+
+\bibitem[Souza et~al\mbox{.}(2020)]%
+        {souza2020challenges}
+\bibfield{author}{\bibinfo{person}{Vinicius M.~A. Souza},
+  \bibinfo{person}{Denis~M. dos Reis}, \bibinfo{person}{Andr{\'e}~G. Maletzke},
+  {and} \bibinfo{person}{Gustavo E. A. P.~A. Batista}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Challenges in benchmarking stream learning
+  algorithms with real-world data}.
+\newblock \bibinfo{journal}{\emph{Data Mining and Knowledge Discovery}}
+  \bibinfo{volume}{34}, \bibinfo{number}{6} (\bibinfo{year}{2020}),
+  \bibinfo{pages}{1805--1858}.
+\newblock
+\href{https://doi.org/10.1007/s10618-020-00698-5}{doi:\nolinkurl{10.1007/s10618-020-00698-5}}
+
+
+\bibitem[Sz{\'e}kely and Rizzo(2013)]%
+        {szekely2013energy}
+\bibfield{author}{\bibinfo{person}{G{\'a}bor~J. Sz{\'e}kely} {and}
+  \bibinfo{person}{Maria~L. Rizzo}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Energy statistics: A class of statistics based on
+  distances}.
+\newblock \bibinfo{journal}{\emph{Journal of Statistical Planning and
+  Inference}} \bibinfo{volume}{143}, \bibinfo{number}{8}
+  (\bibinfo{year}{2013}), \bibinfo{pages}{1249--1272}.
+\newblock
+\href{https://doi.org/10.1016/j.jspi.2013.03.018}{doi:\nolinkurl{10.1016/j.jspi.2013.03.018}}
+
+
+\bibitem[Tu et~al\mbox{.}(2023)]%
+        {tu2023autovalidate}
+\bibfield{author}{\bibinfo{person}{Dezhan Tu}, \bibinfo{person}{Yeye He},
+  \bibinfo{person}{Weiwei Cui}, \bibinfo{person}{Song Ge},
+  \bibinfo{person}{Haidong Zhang}, \bibinfo{person}{Shi Han},
+  \bibinfo{person}{Dongmei Zhang}, {and} \bibinfo{person}{Surajit Chaudhuri}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Auto-Validate by-History: Auto-Program Data Quality
+  Constraints to Validate Recurring Data Pipelines}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 29th {ACM} {SIGKDD} Conference
+  on Knowledge Discovery and Data Mining ({KDD})}}. \bibinfo{publisher}{ACM},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{4991--5003}.
+\newblock
+\href{https://doi.org/10.1145/3580305.3599776}{doi:\nolinkurl{10.1145/3580305.3599776}}
+
+
+\bibitem[Wong et~al\mbox{.}(2003)]%
+        {wong2003wsare}
+\bibfield{author}{\bibinfo{person}{Weng-Keen Wong}, \bibinfo{person}{Andrew
+  Moore}, \bibinfo{person}{Gregory Cooper}, {and} \bibinfo{person}{Michael
+  Wagner}.} \bibinfo{year}{2003}\natexlab{}.
+\newblock \showarticletitle{{WSARE}: What's Strange About Recent Events?}
+\newblock \bibinfo{journal}{\emph{Journal of Urban Health}}
+  \bibinfo{volume}{80}, \bibinfo{number}{Suppl. 1} (\bibinfo{year}{2003}),
+  \bibinfo{pages}{i66--i75}.
+\newblock
+\href{https://doi.org/10.1007/PL00022317}{doi:\nolinkurl{10.1007/PL00022317}}
+
+
+\bibitem[Xu and Tian(2026)]%
+        {xu2026decaybench}
+\bibfield{author}{\bibinfo{person}{Jia Xu} {and} \bibinfo{person}{Yingli
+  Tian}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{{DecayBench}: A Reference-Free Benchmark for
+  Trustworthy Drift Detection}.
+\newblock \bibinfo{journal}{\emph{Mathematics}} \bibinfo{volume}{14},
+  \bibinfo{number}{17} (\bibinfo{year}{2026}), \bibinfo{pages}{3045}.
+\newblock
+\href{https://doi.org/10.3390/math14173045}{doi:\nolinkurl{10.3390/math14173045}}
+
+
+\bibitem[Youssef(2026)]%
+        {youssef2026stream}
+\bibfield{author}{\bibinfo{person}{Michel~A. Youssef}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Stream Assembly Is an Uncontrolled Treatment in
+  Streaming Intrusion-Detection Benchmarks}.
+\newblock
+\showeprint[arxiv]{2605.24696}~[cs.CR]
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2605.24696}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Ziffer et~al\mbox{.}(2024)]%
+        {ziffer2024tenet}
+\bibfield{author}{\bibinfo{person}{Giacomo Ziffer}, \bibinfo{person}{Federico
+  Giannini}, {and} \bibinfo{person}{Emanuele Della~Valle}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Tenet: Benchmarking Data Stream Classifiers in
+  Presence of Temporal Dependence}. In \bibinfo{booktitle}{\emph{2024 IEEE
+  International Conference on Big Data (BigData)}}. \bibinfo{publisher}{IEEE},
+  \bibinfo{address}{Piscataway, NJ, USA}, \bibinfo{pages}{1187--1196}.
+\newblock
+\href{https://doi.org/10.1109/BigData62323.2024.10825670}{doi:\nolinkurl{10.1109/BigData62323.2024.10825670}}
+
+
+\bibitem[{\v{Z}}liobait{\.e} et~al\mbox{.}(2015)]%
+        {zliobaite2015evaluation}
+\bibfield{author}{\bibinfo{person}{Indr{\.e} {\v{Z}}liobait{\.e}},
+  \bibinfo{person}{Albert Bifet}, \bibinfo{person}{Jesse Read},
+  \bibinfo{person}{Bernhard Pfahringer}, {and} \bibinfo{person}{Geoff Holmes}.}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Evaluation Methods and Decision Theory for
+  Classification of Streaming Data with Temporal Dependence}.
+\newblock \bibinfo{journal}{\emph{Machine Learning}} \bibinfo{volume}{98},
+  \bibinfo{number}{3} (\bibinfo{year}{2015}), \bibinfo{pages}{455--482}.
+\newblock
+\href{https://doi.org/10.1007/s10994-014-5441-4}{doi:\nolinkurl{10.1007/s10994-014-5441-4}}
+
+
+\end{thebibliography}

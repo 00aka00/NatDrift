@@ -1,0 +1,38 @@
+% Numeric entries from code/tables_periods.py. Display labels updated for the manuscript.
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{Consecutive (forward)} & \multicolumn{2}{c}{Random, injected} \\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+ & none & divide & drop & none & divide \\
+\midrule
+C2ST, forest & .672 & -- & .697 & .918 & -- \\
+PSI & .667 & .684 & .682 & .803 & .778 \\
+Nearest neighbours & .665 & .674 & .682 & .844 & .837 \\
+KS, Fisher & .660 & .680 & .679 & .818 & .794 \\
+C2ST, boosting & .656 & -- & .683 & .920 & -- \\
+Mean shift & .646 & .665 & .658 & .680 & .658 \\
+C2ST, logistic & .641 & .652 & .657 & .703 & .700 \\
+KS, smallest $p$ & .640 & .674 & .674 & .824 & .785 \\
+Jensen--Shannon & .637 & .663 & .676 & .807 & .757 \\
+Wasserstein & .634 & .643 & .639 & .750 & .739 \\
+MMD & .630 & .647 & .643 & .823 & .813 \\
+Energy & .624 & .645 & .640 & .803 & .794 \\
+PCA error & .616 & .603 & .615 & .783 & .778 \\
+Isolation forest & .593 & -- & .617 & .764 & -- \\
+BBSD & .579 & -- & .587 & .759 & -- \\
+Correlation shift & .571 & .571 & .572 & .598 & .578 \\
+\midrule
+Ensemble of 12 & .673 & .690 & .690 & .885 & .865 \\
+Ensemble of 16 & .679 & -- & .697 & .909 & -- \\
+\midrule
+History detectors & as is & \multicolumn{2}{l}{past shuffled} & as is & \\
+\midrule
+$T^2$ chart & .714 & .671 & & .715 & \\
+$T^2$ chart, means only & .705 & -- & & .740 & \\
+Nearest past blocks & .701 & .646 & & .694 & \\
+KS on past blocks & .696 & .681 & & .798 & \\
+Mean squared $z$ & .688 & -- & & .692 & \\
+MMD on past blocks & .687 & .651 & & .769 & \\
+Wasserstein on past blocks & .677 & .669 & & .740 & \\
+\bottomrule
+\end{tabular}

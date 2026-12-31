@@ -1,0 +1,25 @@
+{
+ "domain": "health and science",
+ "name": "Kp, ap, Ap and F10.7 daily file since 1932",
+ "publisher": "GFZ Helmholtz Centre for Geosciences",
+ "page": "https://kp.gfz.de/en/data",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
+ "same_season": true,
+ "note": "One row per day, 26 whole years each: 1948-1973, 1974-1999 and 2000-2025 (the solar flux starts in 1947). The sunspot number (CC BY-NC) is left out.",
+ "area": "federal",
+ "rows": [
+  9497,
+  9496,
+  9497
+ ],
+ "columns": 11,
+ "files": [
+  {
+   "url": "https://kp.gfz.de/app/files/Kp_ap_Ap_SN_F107_since_1932.txt",
+   "bytes": 5519302,
+   "sha256": "5e34d5650944fcd4692c1bbff29b2b77b181bccfe16c588caa0bed6c7db4ce67",
+   "date": "2026-12-23"
+  }
+ ]
+}

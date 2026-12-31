@@ -1,0 +1,73 @@
+{
+ "domain": "business and finance",
+ "name": "Consumer Complaint Database",
+ "publisher": "US Consumer Financial Protection Bureau",
+ "page": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+ "licence": "CC0",
+ "licence_url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?size=0&no_aggs=true",
+ "same_season": true,
+ "note": "January to March of 2016, 2017 and 2019. Products are merged to the groups that exist before and after the renaming of April 2017, as is the answer 'Closed', which was given up at that time.",
+ "area": "federal",
+ "rows": [
+  44557,
+  48000,
+  48000
+ ],
+ "columns": 8,
+ "files": [
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2016-01-01&date_received_max=2016-02-01",
+   "bytes": 3561823,
+   "sha256": "86e3ecd25216761a338dd7f840bcb1ba3913ceff452da7a38a493148fdd02650",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2016-02-01&date_received_max=2016-03-01",
+   "bytes": 3806339,
+   "sha256": "1c991fa57676556aa06fdf58732483a2cf023a3bc0ef0f0b5b0ccb982eabc00b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2016-03-01&date_received_max=2016-04-01",
+   "bytes": 4581712,
+   "sha256": "5c7c2bf3e8ba0197828762a782ff2af3aa827140aa0946380ec02068e74c4169",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2017-01-01&date_received_max=2017-02-01",
+   "bytes": 5721644,
+   "sha256": "cd5ff8877c4ffa719b9331fc255c75e2c3d9f596f179a70af41ed42b3c895b1b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2017-02-01&date_received_max=2017-03-01",
+   "bytes": 5029328,
+   "sha256": "d604dad7ddaed9ee61a819d4e49d464857279822f3959f7fff985a4e9d0907e0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2017-03-01&date_received_max=2017-04-01",
+   "bytes": 5347249,
+   "sha256": "6716d145b57bea36fad1bf3dfd2cfb1a2a1ec11d5c6e9ccc4230203d727ba7f0",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2019-01-01&date_received_max=2019-02-01",
+   "bytes": 6402653,
+   "sha256": "37dc804f5c201a3bc69c1c0934eea5cd3bf8031b46b00b3430c2055c4f0032d7",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2019-02-01&date_received_max=2019-03-01",
+   "bytes": 6887865,
+   "sha256": "19156691022524d010510ab9ae2be9b6dac951835977befa7600b511203c5d19",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&sort=created_date_asc&date_received_min=2019-03-01&date_received_max=2019-04-01",
+   "bytes": 7991795,
+   "sha256": "9d8676f3b5d966db0dcde532af6baf98ec805b616471701bc7b6df634a896598",
+   "date": "2026-12-23"
+  }
+ ]
+}

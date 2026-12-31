@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "2022 Yellow Taxi Trip Data",
+ "publisher": "New York City Taxi and Limousine Commission",
+ "page": "https://data.cityofnewyork.us/d/qp3b-zxtp",
+ "licence": "Terms of the city",
+ "licence_url": "https://opendata.cityofnewyork.us/overview/",
+ "same_season": false,
+ "note": "From Monday on.",
+ "area": "events",
+ "rows": [
+  48000,
+  48000,
+  48000
+ ],
+ "columns": 14,
+ "files": [
+  {
+   "url": "https://data.cityofnewyork.us/resource/qp3b-zxtp.csv?$select=tpep_pickup_datetime,tpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=tpep_pickup_datetime%20%3E%3D%20'2022-12-05T00:00:00'%20AND%20tpep_pickup_datetime%20%3C%20'2022-12-12T00:00:00'&$order=tpep_pickup_datetime,tpep_dropoff_datetime&$limit=48000",
+   "bytes": 5896560,
+   "sha256": "06f1cb76124b1bd7c60a4436b61931fd0534eed89d8d1bfddf355938041e28a2",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/qp3b-zxtp.csv?$select=tpep_pickup_datetime,tpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=tpep_pickup_datetime%20%3E%3D%20'2022-12-12T00:00:00'%20AND%20tpep_pickup_datetime%20%3C%20'2022-12-19T00:00:00'&$order=tpep_pickup_datetime,tpep_dropoff_datetime&$limit=48000",
+   "bytes": 5897005,
+   "sha256": "ed302133d6401fdca60b55eb7b1250ab0f0af6b5cae847bc54521477738a52be",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.cityofnewyork.us/resource/qp3b-zxtp.csv?$select=tpep_pickup_datetime,tpep_dropoff_datetime,vendorid,ratecodeid,pulocationid,dolocationid,passenger_count,trip_distance,fare_amount,extra,tip_amount,tolls_amount,total_amount,payment_type&$where=tpep_pickup_datetime%20%3E%3D%20'2022-12-19T00:00:00'%20AND%20tpep_pickup_datetime%20%3C%20'2022-12-26T00:00:00'&$order=tpep_pickup_datetime,tpep_dropoff_datetime&$limit=48000",
+   "bytes": 5892258,
+   "sha256": "27b9add23250135af3f65effbfe509693737a4f55d60e4d04ee009a9e787b30e",
+   "date": "2026-12-25"
+  }
+ ]
+}

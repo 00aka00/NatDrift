@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Major Safety and Security Events (National Transit Database)",
+ "publisher": "US Federal Transit Administration",
+ "page": "https://data.transportation.gov/d/9ivb-8ae9",
+ "licence": "Public Domain U.S. Government",
+ "licence_url": "https://data.transportation.gov/api/views/metadata/v1/9ivb-8ae9",
+ "same_season": true,
+ "note": "Three whole years each: 2014-2016, 2018-2020 and 2022-2024. Since 2023 more assaults on transit workers must be reported. Weather, lighting, location type and vehicle type left out: answers rearranged in 2019, 2020 and 2022, towed because it starts in 2015.",
+ "area": "federal",
+ "rows": [
+  24839,
+  26482,
+  31126
+ ],
+ "columns": 18,
+ "files": [
+  {
+   "url": "https://data.transportation.gov/resource/9ivb-8ae9.csv?$select=incident_date,incident_time,incident_number,rail_bus_ferry,mode_name,type_of_service,event_type,event_category,safety_security,collision_with,evacuation,road_configuration,path_condition,vehicle_action,fuel_type,property_damage,total_injuries,total_fatalities,number_of_transit_vehicles,number_of_vehicles_involved,vehicle_speed&$where=incident_date%20%3E%3D%20'2014-01-01'%20AND%20incident_date%20%3C%20'2017-01-01'&$order=incident_date,incident_number&$limit=60000",
+   "bytes": 4933844,
+   "sha256": "6675835f9dbed201cdf37acc4e2177303d4068c7846e7eed2cf081718fcab599",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.transportation.gov/resource/9ivb-8ae9.csv?$select=incident_date,incident_time,incident_number,rail_bus_ferry,mode_name,type_of_service,event_type,event_category,safety_security,collision_with,evacuation,road_configuration,path_condition,vehicle_action,fuel_type,property_damage,total_injuries,total_fatalities,number_of_transit_vehicles,number_of_vehicles_involved,vehicle_speed&$where=incident_date%20%3E%3D%20'2018-01-01'%20AND%20incident_date%20%3C%20'2021-01-01'&$order=incident_date,incident_number&$limit=60000",
+   "bytes": 5309740,
+   "sha256": "457abfa89127dc59197bfb6e1ec750b57d80d3072f7835a631f28f5fde6911d3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.transportation.gov/resource/9ivb-8ae9.csv?$select=incident_date,incident_time,incident_number,rail_bus_ferry,mode_name,type_of_service,event_type,event_category,safety_security,collision_with,evacuation,road_configuration,path_condition,vehicle_action,fuel_type,property_damage,total_injuries,total_fatalities,number_of_transit_vehicles,number_of_vehicles_involved,vehicle_speed&$where=incident_date%20%3E%3D%20'2022-01-01'%20AND%20incident_date%20%3C%20'2025-01-01'&$order=incident_date,incident_number&$limit=60000",
+   "bytes": 6089649,
+   "sha256": "26c412cbb00ff540026862d39d47e099b9a960192e44f7acea24d81f3bdae011",
+   "date": "2026-12-23"
+  }
+ ]
+}

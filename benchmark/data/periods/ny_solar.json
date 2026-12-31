@@ -1,0 +1,37 @@
+{
+ "domain": "energy",
+ "name": "Solar Electric Programs Reported by NYSERDA",
+ "publisher": "New York State Energy Research and Development Authority",
+ "page": "https://data.ny.gov/d/3x8r-34rs",
+ "licence": "OPEN-NY Terms of Use",
+ "licence_url": "https://data.ny.gov/download/77gx-ii52/application/pdf",
+ "same_season": true,
+ "note": "Applications received in 2014-2015, 2018-2019 and 2022-2023. Manufacturer = first word of the name, because names are spelled in many ways.",
+ "area": "city",
+ "rows": [
+  35485,
+  21080,
+  33385
+ ],
+ "columns": 19,
+ "files": [
+  {
+   "url": "https://data.ny.gov/resource/3x8r-34rs.csv?$select=date_application_received,county,municipality_type,nys_disadvantaged_community_status,climate_and_economic_justice_screening_tool_status,sector,program_type,electric_utility,purchase_type,minority_or_women_owned_business_enterprise_mwbe,inverter_manufacturer,inverter_quantity,pv_module_manufacturer,pv_module_quantity,project_cost,total_nyserda_incentive,affordable_solar_residential_adder,totalnameplatekwdc,expected_kwh_annual_production,community_distributed_generation,green_jobs_green_new_york_participant&$where=date_application_received%20%3E%3D%20'2014-01-01'%20AND%20date_application_received%20%3C%20'2016-01-01'&$order=date_application_received,project_number&$limit=48000",
+   "bytes": 9430506,
+   "sha256": "6d16d04c4dc673cf16b3d1ef767b85ed40a659ec9ef707f9e41d95626434f900",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.ny.gov/resource/3x8r-34rs.csv?$select=date_application_received,county,municipality_type,nys_disadvantaged_community_status,climate_and_economic_justice_screening_tool_status,sector,program_type,electric_utility,purchase_type,minority_or_women_owned_business_enterprise_mwbe,inverter_manufacturer,inverter_quantity,pv_module_manufacturer,pv_module_quantity,project_cost,total_nyserda_incentive,affordable_solar_residential_adder,totalnameplatekwdc,expected_kwh_annual_production,community_distributed_generation,green_jobs_green_new_york_participant&$where=date_application_received%20%3E%3D%20'2018-01-01'%20AND%20date_application_received%20%3C%20'2020-01-01'&$order=date_application_received,project_number&$limit=48000",
+   "bytes": 5664252,
+   "sha256": "25362f0a93b17e3c39c98665c0ddf36652f20292a149d46107910e1f1211f12d",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.ny.gov/resource/3x8r-34rs.csv?$select=date_application_received,county,municipality_type,nys_disadvantaged_community_status,climate_and_economic_justice_screening_tool_status,sector,program_type,electric_utility,purchase_type,minority_or_women_owned_business_enterprise_mwbe,inverter_manufacturer,inverter_quantity,pv_module_manufacturer,pv_module_quantity,project_cost,total_nyserda_incentive,affordable_solar_residential_adder,totalnameplatekwdc,expected_kwh_annual_production,community_distributed_generation,green_jobs_green_new_york_participant&$where=date_application_received%20%3E%3D%20'2022-01-01'%20AND%20date_application_received%20%3C%20'2024-01-01'&$order=date_application_received,project_number&$limit=48000",
+   "bytes": 8969476,
+   "sha256": "595d8c7694b6d754dc61b09e9025811c77a64c4235c5d71bb896dd6e8ccc37d5",
+   "date": "2026-12-23"
+  }
+ ]
+}

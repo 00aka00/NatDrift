@@ -1,0 +1,73 @@
+{
+ "domain": "weather and ocean",
+ "name": "SYNOP essential observations, about 60 stations, 3-hourly",
+ "publisher": "Meteo-France",
+ "page": "https://donneespubliques.meteofrance.fr/?fond=produit&id_produit=90&id_rubrique=32",
+ "licence": "Licence Ouverte 2.0",
+ "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf",
+ "same_season": true,
+ "note": "January to March of 2016, 2019 and 2023. Dropped: columns that are mostly empty.",
+ "area": "environment",
+ "rows": [
+  39751,
+  43095,
+  42810
+ ],
+ "columns": 24,
+ "files": [
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201601.csv.gz",
+   "bytes": 647397,
+   "sha256": "927ce20d9dc4445fbd350486c6e48cd820241b5a8a23ad229730398266984043",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201602.csv.gz",
+   "bytes": 615380,
+   "sha256": "525ae115120ad3ad2689c65bb3e4acef847c66f3e513a7f7b00e63ee1a8d2550",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201603.csv.gz",
+   "bytes": 643952,
+   "sha256": "cd1987983efaf2d59ae0ad8f64777bb6b97f0e1f8fcb7aba6375d0d530aa80fa",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201901.csv.gz",
+   "bytes": 668601,
+   "sha256": "c2fa4cd942916f4723c311506d4be8044b17881cd89fd272f47aa807a7b1ac1b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201902.csv.gz",
+   "bytes": 573872,
+   "sha256": "083d7db9c4c57b0fb3d31515f666080c20fd58706c64723f8f0e86d64fb094c2",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.201903.csv.gz",
+   "bytes": 647822,
+   "sha256": "b1fa9c982faad2288b8de93154012b527138c3f759c1e1ce5e4205207f40bf2e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.202301.csv.gz",
+   "bytes": 681083,
+   "sha256": "55ba34af7ea30dbf60bce8d4b1c848e9340e3d68ff8a2e6ca92f8eb677f83c77",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.202302.csv.gz",
+   "bytes": 552364,
+   "sha256": "598eb8065f449e039a072833660d43d6aed9e4fe20f1bb44092da28847eeaabb",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://donneespubliques.meteofrance.fr/donnees_libres/Txt/Synop/Archive/synop.202303.csv.gz",
+   "bytes": 662567,
+   "sha256": "195bccd46f5e56f67b316738d9b430b28bb84bcd2213204d18eb3b05c47ead37",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Train archive, stops at Utrecht Centraal",
+ "publisher": "Rijden de Treinen (Netherlands)",
+ "page": "https://www.rijdendetreinen.nl/en/open-data/train-archive",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+ "same_season": true,
+ "note": "All stops at Utrecht Centraal in January 2023, 2024, 2025 by planned departure (arrival if the train ends there).",
+ "area": "world",
+ "rows": [
+  34760,
+  40573,
+  39942
+ ],
+ "columns": 12,
+ "files": [
+  {
+   "url": "https://opendata.rijdendetreinen.nl/public/services/services-2023-01.csv.gz",
+   "bytes": 31204145,
+   "sha256": "d1495506f0d5b5add173341a9cc92e0c90c4c637bd30eb630b0188a78ac1f3ba",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.rijdendetreinen.nl/public/services/services-2024-01.csv.gz",
+   "bytes": 32406108,
+   "sha256": "2a3c3ce96cc955eb19fd1a1716e7eef70d736f33ca59057b926c9992e52bec5f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://opendata.rijdendetreinen.nl/public/services/services-2025-01.csv.gz",
+   "bytes": 33653156,
+   "sha256": "665276d6b5169b65eea9f12751d0a99e878cb0c72ed1158a766421883d0a5fbf",
+   "date": "2026-12-23"
+  }
+ ]
+}

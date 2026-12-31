@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "311 Cases",
+ "publisher": "City and County of San Francisco, 311",
+ "page": "https://data.sfgov.org/d/vw6y-z8j6",
+ "licence": "PDDL",
+ "licence_url": "https://data.sfgov.org/api/views/vw6y-z8j6.json",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  48000,
+  48000,
+  36697
+ ],
+ "columns": 9,
+ "files": [
+  {
+   "url": "https://data.sfgov.org/resource/vw6y-z8j6.csv?$select=requested_datetime,closed_date,agency_responsible,service_name,supervisor_district,police_district,lat,long,source&$where=requested_datetime%20%3E%3D%20'2019-12-10T00:00:00'%20AND%20requested_datetime%20%3C%20'2020-01-07T00:00:00'&$order=requested_datetime,service_request_id&$limit=48000",
+   "bytes": 7966706,
+   "sha256": "0bd89f45274dd71d5e01b7c8545443b6f56a775361336100bd78a0ba854c18a1",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/vw6y-z8j6.csv?$select=requested_datetime,closed_date,agency_responsible,service_name,supervisor_district,police_district,lat,long,source&$where=requested_datetime%20%3E%3D%20'2020-01-28T00:00:00'%20AND%20requested_datetime%20%3C%20'2020-02-25T00:00:00'&$order=requested_datetime,service_request_id&$limit=48000",
+   "bytes": 7939760,
+   "sha256": "1fc381098f7f0154bbc20caf5c302f4e4903830a2f29e73f4a05110978acc54e",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://data.sfgov.org/resource/vw6y-z8j6.csv?$select=requested_datetime,closed_date,agency_responsible,service_name,supervisor_district,police_district,lat,long,source&$where=requested_datetime%20%3E%3D%20'2020-03-17T00:00:00'%20AND%20requested_datetime%20%3C%20'2020-04-14T00:00:00'&$order=requested_datetime,service_request_id&$limit=48000",
+   "bytes": 6097073,
+   "sha256": "7bb9b8a86782f3daa0c65a9125914773a03c32d69beb93538de5385877237ec0",
+   "date": "2026-12-25"
+  }
+ ]
+}

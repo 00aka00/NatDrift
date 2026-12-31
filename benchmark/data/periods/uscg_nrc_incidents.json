@@ -1,0 +1,37 @@
+{
+ "domain": "public safety",
+ "name": "National Response Center incident reports",
+ "publisher": "US Coast Guard, National Response Center",
+ "page": "https://nrc.uscg.mil/",
+ "licence": "US federal government work",
+ "licence_url": "https://nrc.uscg.mil/",
+ "same_season": true,
+ "note": "Calendar years 2010, 2014 and 2019. Initial, unverified reports of oil and chemical spills. Wind speed in mph.",
+ "area": "federal",
+ "rows": [
+  29817,
+  30139,
+  25759
+ ],
+ "columns": 26,
+ "files": [
+  {
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY10.xlsx",
+   "bytes": 17797346,
+   "sha256": "d8fe9e4f8769e4d883f31e228a3856768cf44475789287872e067918de4d508e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY14.xlsx",
+   "bytes": 16765178,
+   "sha256": "5255c2dcf68f923b01ba62c4cebf27065101c12a623525071a851cc8628fd9c8",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://nrc.uscg.mil/FOIAFiles/CY19.xlsx",
+   "bytes": 13545702,
+   "sha256": "dc84a0f1b234629b61276b10191beb2f14aea5a56ed28a4757d491f0a8b34f58",
+   "date": "2026-12-23"
+  }
+ ]
+}

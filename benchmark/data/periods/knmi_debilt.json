@@ -1,0 +1,31 @@
+{
+ "domain": "weather and ocean",
+ "name": "Hourly observations, station De Bilt",
+ "publisher": "KNMI",
+ "page": "https://www.knmi.nl/nederland-nu/klimatologie/uurgegevens",
+ "licence": "CC0 (attribution requested)",
+ "licence_url": "https://www.knmi.nl/copyright",
+ "same_season": true,
+ "note": "2011-2015, 2016-2020, 2021-2025. Dropped: WW and IX (empty from 2021), T10N (every sixth hour only). Wind direction 990 (variable) is missing.",
+ "area": "environment",
+ "rows": [
+  43824,
+  43848,
+  43824
+ ],
+ "columns": 18,
+ "files": [
+  {
+   "url": "https://cdn.knmi.nl/knmi/map/page/klimatologie/gegevens/uurgegevens/uurgeg_260_2011-2020.zip",
+   "bytes": 1758375,
+   "sha256": "3e343fbe8d8964ab2273981747701e2d21beec5cfa2e2e5535c881710c6ac94b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://cdn.knmi.nl/knmi/map/page/klimatologie/gegevens/uurgegevens/uurgeg_260_2021-2030.zip",
+   "bytes": 1029076,
+   "sha256": "ab029477af5451de57cce83607c37bc67c0dac410e827f946563ce37e3fd4cd7",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "domain": "transport",
+ "name": "Parking Summonses",
+ "publisher": "City of Buffalo, New York",
+ "page": "https://data.buffalony.gov/d/yvvn-sykd",
+ "licence": "Public Domain U.S. Government",
+ "licence_url": "https://www.usa.gov/government-works",
+ "same_season": true,
+ "note": "January-March 2010, 2014 and 2018.",
+ "area": "city",
+ "rows": [
+  46911,
+  41876,
+  48000
+ ],
+ "columns": 7,
+ "files": [
+  {
+   "url": "https://data.buffalony.gov/resource/yvvn-sykd.csv?$select=summdt,viotime,viodesc,origfine,zip_code,council_district,police_district,neighborhood,census_tract_2010&$where=summdt%20%3E%3D%20'2010-01-01'%20AND%20summdt%20%3C%20'2010-04-01'&$order=summdt,summno&$limit=60000",
+   "bytes": 5369908,
+   "sha256": "889188dbedfe0f7688d410dc738bdb1aab8cd0bc1f911aab67955290f6b0b354",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.buffalony.gov/resource/yvvn-sykd.csv?$select=summdt,viotime,viodesc,origfine,zip_code,council_district,police_district,neighborhood,census_tract_2010&$where=summdt%20%3E%3D%20'2014-01-01'%20AND%20summdt%20%3C%20'2014-04-01'&$order=summdt,summno&$limit=60000",
+   "bytes": 4846707,
+   "sha256": "4e22d03d57c9b91982b39690141ca13604f93a727c2612c30bc444cb73356462",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.buffalony.gov/resource/yvvn-sykd.csv?$select=summdt,viotime,viodesc,origfine,zip_code,council_district,police_district,neighborhood,census_tract_2010&$where=summdt%20%3E%3D%20'2018-01-01'%20AND%20summdt%20%3C%20'2018-04-01'&$order=summdt,summno&$limit=60000",
+   "bytes": 6016509,
+   "sha256": "8ea063d501f222b1deaa5fe0e2e02e6dec65169ff3357624734c4452b43376e2",
+   "date": "2026-12-23"
+  }
+ ]
+}

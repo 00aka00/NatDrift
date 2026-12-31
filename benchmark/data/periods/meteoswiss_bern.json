@@ -1,0 +1,31 @@
+{
+ "domain": "weather and ocean",
+ "name": "SwissMetNet station Bern/Zollikofen, hourly",
+ "publisher": "MeteoSwiss",
+ "page": "https://opendatadocs.meteoswiss.ch/a-data-groundbased/a1-automatic-weather-stations",
+ "licence": "CC BY 4.0",
+ "licence_url": "https://opendatadocs.meteoswiss.ch/general/terms-of-use",
+ "same_season": true,
+ "note": "2012-2014, 2017-2019, 2022-2024. Dropped: columns empty at this station; gusts in km/h and pressure QNH, which repeat other columns.",
+ "area": "environment",
+ "rows": [
+  26304,
+  26280,
+  26304
+ ],
+ "columns": 22,
+ "files": [
+  {
+   "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ber/ogd-smn_ber_h_historical_2010-2019.csv",
+   "bytes": 12539019,
+   "sha256": "b89a9b456d231acbedec21594815590098e87f8ca237c059bcc6978df83d8968",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ber/ogd-smn_ber_h_historical_2020-2029.csv",
+   "bytes": 7574960,
+   "sha256": "efb0decf622589e2fdfbc0121c7026ceb18c9e15c7c1d5bb3217ecba15c79c24",
+   "date": "2026-12-23"
+  }
+ ]
+}

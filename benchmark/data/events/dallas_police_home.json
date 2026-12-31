@@ -1,0 +1,37 @@
+{
+ "domain": "city services",
+ "name": "Police Incidents",
+ "publisher": "Dallas Police Department",
+ "page": "https://www.dallasopendata.com/d/qv6i-rri7",
+ "licence": "ODC-BY",
+ "licence_url": "https://www.dallasopendata.com/api/views/qv6i-rri7.json",
+ "same_season": false,
+ "note": "",
+ "area": "events",
+ "rows": [
+  20361,
+  20441,
+  18701
+ ],
+ "columns": 16,
+ "files": [
+  {
+   "url": "https://www.dallasopendata.com/resource/qv6i-rri7.csv?$select=date1,time1,watch,premise,division,district,involvement,victimtype,comprace,compsex,status,family,gang,drug,nibrs_crime_category,nibrs_crimeagainst,zip_code&$where=date1%20%3E%3D%20'2019-10-22T00:00:00'%20AND%20date1%20%3C%20'2019-12-17T00:00:00'&$order=date1,time1,incidentnum&$limit=48000",
+   "bytes": 3926907,
+   "sha256": "56037aac820a78051e06309e3b983f0fc28abea911a7660736e90a44a2bb4d84",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://www.dallasopendata.com/resource/qv6i-rri7.csv?$select=date1,time1,watch,premise,division,district,involvement,victimtype,comprace,compsex,status,family,gang,drug,nibrs_crime_category,nibrs_crimeagainst,zip_code&$where=date1%20%3E%3D%20'2020-01-07T00:00:00'%20AND%20date1%20%3C%20'2020-03-03T00:00:00'&$order=date1,time1,incidentnum&$limit=48000",
+   "bytes": 3935693,
+   "sha256": "b13df79dc5c25b65404483b8f39e01295be700c004a08aade5a4d8b4226add0e",
+   "date": "2026-12-25"
+  },
+  {
+   "url": "https://www.dallasopendata.com/resource/qv6i-rri7.csv?$select=date1,time1,watch,premise,division,district,involvement,victimtype,comprace,compsex,status,family,gang,drug,nibrs_crime_category,nibrs_crimeagainst,zip_code&$where=date1%20%3E%3D%20'2020-03-24T00:00:00'%20AND%20date1%20%3C%20'2020-05-19T00:00:00'&$order=date1,time1,incidentnum&$limit=48000",
+   "bytes": 3612942,
+   "sha256": "bb0951edad17b17b55c74e67c1b5112ff592bccfe6f9e5c23b74c949deddb64d",
+   "date": "2026-12-25"
+  }
+ ]
+}

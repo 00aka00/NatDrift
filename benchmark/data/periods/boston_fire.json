@@ -1,0 +1,55 @@
+{
+ "domain": "public safety",
+ "name": "Fire Incident Reporting",
+ "publisher": "City of Boston, Boston Fire Department",
+ "page": "https://data.boston.gov/dataset/fire-incident-reporting",
+ "licence": "PDDL",
+ "licence_url": "http://www.opendefinition.org/licenses/odc-pddl",
+ "same_season": true,
+ "note": "January-October 2015, 2018 and 2022. incident_description, city_section and property_description left out: they spell out incident_type, neighborhood and property_use.",
+ "area": "city",
+ "rows": [
+  39466,
+  42357,
+  45755
+ ],
+ "columns": 8,
+ "files": [
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272015-01-01%27%20AND%20alarm_date%20%3C%20%272015-07-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 5921088,
+   "sha256": "feba8eba35767e1dc82131b3e493c83afd2c12fa7fe0071590fcb4811d2e87be",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272015-07-01%27%20AND%20alarm_date%20%3C%20%272015-11-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 4074757,
+   "sha256": "aadbf3b4aa7b0e2d25b6d5712026a0769b82e2d706f745a8a9964412e19426b6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272018-01-01%27%20AND%20alarm_date%20%3C%20%272018-07-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 6148584,
+   "sha256": "b21509705f8f995edb81ccad24bd94fd7305a4794e6769eab75e6f2c415b625f",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272018-07-01%27%20AND%20alarm_date%20%3C%20%272018-11-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 4575051,
+   "sha256": "bf10ce5343b0877f21df5b70f102e99b6501256553afe4a9ed9ade5b0148bde6",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272022-01-01%27%20AND%20alarm_date%20%3C%20%272022-07-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 6438045,
+   "sha256": "4808e012456db9202576e9fa306aeb894f0be69b29781b6f3b3febdf74e09994",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://data.boston.gov/api/3/action/datastore_search_sql?sql=SELECT%20alarm_date%2Calarm_time%2Cexposure_number%2Cincident_type%2Cestimated_property_loss%2Cestimated_content_loss%2Cdistrict%2Cneighborhood%2Czip%2Cproperty_use%20FROM%20%2291a38b1f-8439-46df-ba47-a30c48845e06%22%20WHERE%20alarm_date%20%3E%3D%20%272022-07-01%27%20AND%20alarm_date%20%3C%20%272022-11-01%27%20ORDER%20BY%20alarm_date%2Calarm_time%2Cincident_number%2Cexposure_number%20LIMIT%2032000",
+   "bytes": 5148994,
+   "sha256": "db1fd5d9668941334d05cf17d50b3354901c732830e3c733b60e77592f92e03b",
+   "date": "2026-12-23"
+  }
+ ]
+}

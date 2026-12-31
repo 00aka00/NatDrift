@@ -1,0 +1,91 @@
+{
+ "domain": "business and finance",
+ "name": "BankFind Suite: quarterly bank financials",
+ "publisher": "US Federal Deposit Insurance Corporation",
+ "page": "https://api.fdic.gov/banks/docs/",
+ "licence": "US public domain (entry of the data on data.gov)",
+ "licence_url": "https://catalog.data.gov/dataset/institution-financial-and-regulatory-data",
+ "same_season": true,
+ "note": "All banks at the four quarter ends of 2005, 2014 and 2023, in random order within a quarter, one unbroken piece per quarter. Year-to-date sums are left out.",
+ "area": "federal",
+ "rows": [
+  35915,
+  26805,
+  18798
+ ],
+ "columns": 19,
+ "files": [
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20050331",
+   "bytes": 1843203,
+   "sha256": "554322dec599767db1fc5aa3e0b086987b671840537bad7db678726528a4a76e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20050630",
+   "bytes": 1830985,
+   "sha256": "446a3c9809b5d3856e47c0209de65aa01f6e28882c4722403b348442f62e92cc",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20050930",
+   "bytes": 1830235,
+   "sha256": "103bb0b30e13c569307d991c1af391f71cc49e50e6a64ee5dc46f4cefedeb887",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20051231",
+   "bytes": 1823425,
+   "sha256": "60b35598cb098881ca10bf63fd11de10f11601c1f8d79dcfa542a38ae639fe5e",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20140331",
+   "bytes": 1406562,
+   "sha256": "df91bc237bfb32004c8c1d56152ecd4150fca3927e630232520e24c23c05de95",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20140630",
+   "bytes": 1392420,
+   "sha256": "5d2c03f5632118934def8fa361d26a2ce821d1aec16a8f07a6423f0336e47ecd",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20140930",
+   "bytes": 1378910,
+   "sha256": "3a166d064924e099a66260125c23c1411996cbc2d6b9ee8b1e67f81b5d144053",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20141231",
+   "bytes": 1361924,
+   "sha256": "23aa423c11fdf802e3ce44edb361a2736a1efea98670cef3f5810ab80ea801ce",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20230331",
+   "bytes": 986332,
+   "sha256": "fc5144d32752e9a5ceefc599e56fa7dee0c1fa91f443d0ca0000ee27e2d17e5b",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20230630",
+   "bytes": 981566,
+   "sha256": "84467a268c2cb1e031e87e43e3bd577ee843589bc848620d0d2d095cff0f85b3",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20230930",
+   "bytes": 976233,
+   "sha256": "192ccdc2d472d7cae7fe86e7f22cd9231ad26dedcf5c31144daa2f4fe2e5fb35",
+   "date": "2026-12-23"
+  },
+  {
+   "url": "https://api.fdic.gov/banks/financials?fields=CERT,REPDTE,BKCLASS,SPECGRP,STNAME,ASSET,DEP,EQ,ROA,ROE,NIMY,EEFFR,LNLSNET,SC,LNATRES,NCLNLSR,RBC1AAJ,LNRE,LNCI,LNCON,LNAG,OFFDOM&sort_by=CERT&sort_order=ASC&limit=10000&offset=0&format=csv&filters=REPDTE%3A20231231",
+   "bytes": 971212,
+   "sha256": "5f6b2620b6b9387943f3360ff4d688216265dcbe789091167211c81e6906143a",
+   "date": "2026-12-23"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+\section{Results}
+\label{sec:results}
+
+\subsection{Rankings across windows and sources of change}
+\label{sec:ranking}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Spearman correlations of mean detector ranks on \nTab{} tables with equal fitting histories. The last two rows start from random injections and change one factor at a time. They give the resulting difference in correlation with the ranking on consecutive windows from different periods.}
+\label{tab:pairs}
+\setlength{\tabcolsep}{3pt}
+\input{rank_pairs}
+\end{table}
+
+Rankings agreed more closely across window types than across sources of change (Table~\ref{tab:pairs}). We measured this difference by subtracting the mean of the two correlations in the second panel from the mean in the first. The pairs also differ in which records they share. Regrouping a dated comparison preserves both test samples. Switching to injections replaces the later sample with edits to the reference records.
+
+\paragraph{Starting from random injections.}
+We used the ranking on consecutive windows from different periods as a target. Moving the injections from random groups to intact blocks increased the estimated agreement with this target in both splits, though both intervals include zero. Keeping random groups and switching to a period comparison gave a larger estimated increase in each split.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/ranking}
+\caption{Mean detector rankings in the original interleaved split. The left column uses random windows with injected changes. The other two use consecutive records from successive periods. Orange lines trace the seven history detectors.}
+\Description{Lines connect the ranks of 23 methods. All seven history detectors rise between the left and middle columns and move little between the two period comparisons.}
+\label{fig:ranking}
+\end{figure}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Rank agreement with the $P_2$ to $P_3$ comparison on consecutive windows, using the interleaved split. We report Spearman correlations of mean ranks across tables for all methods and for the two-sample subset of those ranks. The third column counts history detectors among the top seven.}
+\label{tab:agree}
+\setlength{\tabcolsep}{4pt}
+\input{tab_agree}
+\end{table}
+
+\paragraph{Earlier and later periods.}
+In the interleaved split, mean ranks agree closely between successive period comparisons ($\rho=\siAllPast$) and poorly between random injections and the later comparison ($\rho=-.05$). Both period comparisons use $P_2$. The seven history detectors account for much of the movement (Figure~\ref{fig:ranking}). They take six of the top seven places on consecutive records from different periods and none on random injections. Restricting the comparison to two-sample methods raises agreement to \siCommonUsual{} (Table~\ref{tab:agree}). Using a single edit type gives correlations ranging from \siOnlyShuffle{} for shuffling values within columns to \siOnlySwap{} for swapping columns (Appendix~\ref{app:usual}).
+
+In the chronological split we can compare $P_1$ with early $P_2$ before the test windows arrive. Agreement with the later ranking is \chroPastRankCI{}. Here the two rankings use disjoint test windows.
+
+\paragraph{Rankings on a single table.}
+In the interleaved split, we rank the two-sample methods on each half of a table's consecutive windows. The halves share fitted models and the same period comparison. Their mean rank correlation is \rRhoHalves{} \rRhoHalvesCI{}, compared with \rUsualAgreement{} \rUsualAgreementCI{} between each half and the random-injection ranking.
+
+\subsection{When reweighting helps or hurts}
+\label{sec:works}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Rank agreement and reweighting gains for the same 12 detectors. The first panel compares the two window types before reweighting, first for the overall ranking and then within tables. Gains are paired changes in AUROC.}
+\label{tab:strict}
+\setlength{\tabcolsep}{3pt}
+\input{effects}
+\end{table}
+
+Write $\Delta_{\mathrm c}$ and $\Delta_{\mathrm r}$ for the AUROC gains from reweighting on consecutive and random windows. Both can be positive even when $\Delta_{\mathrm c}>\Delta_{\mathrm r}$. A reversal like the one in Table~\ref{tab:example} requires $\Delta_{\mathrm c}>0>\Delta_{\mathrm r}$.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Mean change in AUROC for injections on each of the 12 methods. Diff.\ is $\Delta_{\mathrm c}-\Delta_{\mathrm r}$ before rounding. Positive differences mean larger gains on consecutive windows.}
+\label{tab:methods}
+\setlength{\tabcolsep}{3.1pt}
+\input{method_gains}
+\end{table}
+
+\paragraph{Individual detectors.}
+For the 12 unmodified detectors, the mean rankings on injected changes agree closely across window types. Agreement is lower when measured separately on each table and then averaged (Table~\ref{tab:strict}). Across the same \nTab{} tables, \greaterRecent{} of the 12 methods show a larger mean gain on consecutive windows in the chronological split and \greaterEarly{} in the whole-period split. One exception is the nearest-neighbour test, which benefits more on random windows in the whole-period split (Table~\ref{tab:methods}). Each comparison uses the detector's raw scores.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/cells}
+\caption{Original interleaved split. Effects on mean AUROC with 95\% intervals. The first two panels show changes for the 12-detector ensemble after reweighting or removing features. The third compares five history methods with their shuffled variants, averaging the individual AUROC differences.}
+\Description{For each source of change, the mean effect of reweighting is negative on random windows and positive on consecutive ones.}
+\label{fig:cells}
+\end{figure}
+
+\paragraph{A reversal with small reference samples.}
+In the interleaved split, reweighting raises mean AUROC on consecutive windows and lowers it on random windows for both sources of change (Figure~\ref{fig:cells}). We then matched window lengths and drew all positive dated windows from the later period (Table~\ref{tab:cells}). The difference in gains was .053 [.039, .068] for dated changes and .054 [.042, .065] for injections. On 21 of \nTab{} tables, the gains reversed sign for both sources of change.
+
+We kept the test windows fixed and replaced each fresh sample of $n$ reference records with the same 1,500 rows. On random injections, reweighting still lowered mean AUROC (\largerInj{}). The loss shrank by \shiftInj{}. This comparison changes both the number of reference records and their reuse.
+
+\paragraph{Ensemble results with equal histories.}
+For injections, reweighting helps more on consecutive windows in both time splits (Table~\ref{tab:strict}). The mean gains on random windows are also positive, though both intervals include zero. The difference in gains for dated changes is small relative to its uncertainty. A reversal for both sources occurs on \chroAllSigns{} tables in the chronological split and \wholeAllSigns{} in the whole-period split. Relative to the interleaved design, the time splits change the fitting records, feature screening and test windows along with the reference size.
+
+The ensemble uses separate calibrations for the two window types. When both use consecutive calibration, the gain difference for injections remains positive. With random calibration for both, the differences are smaller and the intervals include zero (Table~\ref{tab:calchecks}).
+
+\subsection{Predicting gains from block variation}
+\label{sec:predict}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/predictions}
+\caption{Each point represents one table. The left panel relates the predicted SNR gain to the change in AUROC on the forward split. The right relates the SNR gain ratio to the difference in AUROC changes between sampling schemes for dated changes.}
+\Description{Two scatter plots show positive associations with considerable variation between tables.}
+\label{fig:predictions}
+\end{figure}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Correlations between the predictions in Proposition~\ref{prop:gain} and observed gains across \nTab{} tables. We estimate design effects from 15 fitting blocks per table.}
+\label{tab:model}
+\setlength{\tabcolsep}{3.5pt}
+\input{model_checks}
+\end{table}
+
+\paragraph{Variation across features.}
+The bound $\operatorname{rms}(D)/\operatorname{mean}(D)$ is large when a few features have unusually variable block means. In the forward split, its correlation with the gain on consecutive windows is \hSOneFour{} \mbox{\hSOneFourCI{}} (Figure~\ref{fig:predictions}). The association persists when we estimate $D$ using only the 1,500 fitting records in each time split (Table~\ref{tab:model}).
+
+The ratio $\operatorname{rms}(D)\operatorname{rms}(1/D)$ relates to the difference in gains between window types. In the interleaved split the correlation is \hSOneSeven{} \hSOneSevenCI{} for dated changes and \gapInjected{} \gapInjectedCI{} for injections. In the two time splits, the association is much weaker for dated changes. Large variation in $D$ is a more consistent guide to where reweighting helps on consecutive records than to how far apart the two gains will be.
+
+\paragraph{Time features and alternatives.}
+Reweighting raises the ensemble's mean AUROC from \base{} to \scoreDivide{} in the forward split. On the \nNoClock{} tables without clock features the mean change is \hSThree{} \hSThreeCI{}. The corresponding estimate in the chronological split is \chroOtherGainCI{}. All \nClock{} tables with clock features are event logs. This overlap complicates comparisons between tables with and without clock features.
+
+Removing features improves the ensemble of \nDet{} methods by \hPTwo{} \hPTwoCI{} in the forward split. A larger reference on its own gives a gain similar to reweighting. Estimating $D$ after shuffling the fitting rows puts the estimates near one and changes mean AUROC by at most .001 in each interleaved setting. On the forward split, the mean AUROC difference between ordered and shuffled estimation is \hSOneSix{} \mbox{\hSOneSixCI{}} (Holm $p=\hSOneSixP$). Appendix~\ref{app:settings} compares all \nRep{} modifications.
+
+\subsection{Performance after detector selection}
+\label{sec:strict}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig/decisions}
+\caption{Switching from random windows (horizontal) to consecutive ones (vertical) in the chronological split. Left, later AUROC of each selected detector. Right, fraction of later reference blocks flagged by the same ensemble under two calibrations. Point area counts tables.}
+\Description{The left panel has points on both sides of the diagonal. In the right panel most points fall below it.}
+\label{fig:decisions}
+\end{figure}
+
+\paragraph{Selecting a detector.}
+For each table, we select a detector twice, using the same 18 edits on consecutive or randomly assembled windows. We evaluate both winners on the same later consecutive windows from $P_2$ and $P_3$ (Figure~\ref{fig:decisions}, left). In the chronological split, regrouping the records changes \chroChanged{} choices. The detector chosen on consecutive windows scores higher on \chroWon{} tables and lower on \chroLost{}. The other two pairs tie. The mean difference in test AUROC is \chroSelectCI{}. With selection in $P_1$, the winner changes on \wholeChanged{} tables and the mean difference is \wholeSelectCI{}. Selecting on the earlier dated comparison gives \chroPastCI{} relative to random injections in the chronological split.
+
+\paragraph{Fitting order.}
+For the seven history detectors we keep the 1,500 fitting rows fixed, permute them and refit each detector. Preserving the order raises mean AUROC on consecutive dated windows by \chroOrderCI{} and \wholeOrderCI{} in the two splits. The history methods occupy \chroTop{} of the top seven places in the chronological split and only \wholeTop{} in the whole-period split. Their mean lead in the former is sensitive to whether we include BBSD (Table~\ref{tab:strictmore}).
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Mean AUROC of the seven history detectors minus that of the indicated two-sample methods. Each setting determines its own top seven by mean AUROC. Reference sizes apply to the two-sample methods.}
+\label{tab:lead}
+\setlength{\tabcolsep}{4pt}
+\input{tab_lead}
+\end{table}
+
+\paragraph{A fixed chart versus per-table selection.}
+In the original design a $T^2$ chart on block means ranks first on the other tables under the consecutive dated comparison. Against a two-sample method selected separately for each table by random injections, the chart's forward advantage is \ysDefaultAllAbs{} \ysDefaultAllCI{} with $n$ reference rows and \faLargeForwardChoice{} \faLargeForwardChoiceCI{} with 1,500 (Table~\ref{tab:leads}). Here selection and evaluation can share rows. With separate stages and the full candidate set, the chart scores \chroFixedCI{} relative to selection by random injections. Table~\ref{tab:lead} shows how the family comparison depends on the reference and which methods enter the average.
+
+We also let random injections select among 11 modifications and the unmodified ensemble for each table in the original design. Always reweighting scores \hSOneEight{} \hSOneEightCI{} relative to this strategy. Appendix~\ref{app:earlier} revisits earlier comparisons.
+
+\subsection{Alarms, documented events and prediction loss}
+\label{sec:harm}
+
+\paragraph{Period membership and alarms.}
+Both detector families have mean AUROC above .5 when comparing earlier and later windows within $P_2$ (Appendix~\ref{app:leads}). For \evN{} additional tables we aligned the start of $P_3$ with a documented event, such as a change in police reporting software or a taxi surcharge. With consecutive calibration the unmodified ensemble flagged \auditEventRef{} of pre-event blocks and \auditEventHit{} of post-event blocks. None of the \evN{} first post-event blocks triggered an alarm. Ten events were stay-at-home orders in the same month (Appendix~\ref{app:events}).
+
+\paragraph{High prediction loss.}
+We train a random forest on observed labels. It predicts the modal class against the rest or, for a numeric outcome with more than 12 distinct values, whether it exceeds the reference median. We average $1-p(y\mid x)$ over observed labels in windows with at least 50\% coverage. A high-loss window exceeds a threshold set on earlier calibration windows.
+
+History detectors lead on high-loss windows in the forward split. Neither equal-history split shows a clear advantage for either family. Fewer tables qualify under the shorter tests. Random calibration finds more high-loss windows but flags many more of the other windows too. When reviewers inspect the top 5\% of windows, switching from random to consecutive calibration changes recall by \chroCapacity{} in the chronological split and \wholeCapacity{} in the whole-period split (Appendix~\ref{app:cells}).
