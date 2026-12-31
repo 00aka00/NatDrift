@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use NatDrift, please cite it as below.
+type: dataset
+title: "NatDrift 2.1"
+version: 2.1.0
+date-released: 2026-12-31
+url: "https://github.com/00aka00/NatDrift"
+repository-code: "https://github.com/00aka00/NatDrift"
+authors:
+  - family-names: Lin
+    given-names: Chenbo
+    affiliation: Newcastle University
+    email: C.Lin28@newcastle.ac.uk
+preferred-citation:
+  type: unpublished
+  title: "Judged on the Wrong Windows: Drift Detectors on Consecutive Records"
+  year: 2026
+  url: "https://github.com/00aka00/NatDrift"
+  authors:
+    - family-names: Lin
+      given-names: Chenbo
+      affiliation: Newcastle University

@@ -20,6 +20,8 @@ All 15 event score files and seven event inputs are included. For the remaining 
 
 ## Interpretation and responsible use
 
-Period differences can reflect seasonality, reporting changes, policy or changes in the measured process. A high change score alone provides limited information about risk to a particular classifier. Some inputs come from accident reports, police records or complaints. Columns can include coarse geographic, demographic and temporal information. Avoid attempts to identify people or to make decisions about individuals from these records.
+Period differences can reflect seasonality, reporting changes, policy or changes in the measured process. A high change score alone provides limited information about risk to a particular classifier. Some inputs come from accident reports, police records or complaints. The main tables contain no point coordinates. Two crash tables (`japan_npa_traffic_accidents` and `madrid_traffic_accidents`) include age group, and the second also includes sex. Four event inputs (`austin_311_home`, `la_crime_records_system`, `sf_311_home` and `sf_police_home`) keep the coordinates released by the publisher. Several event and development inputs include age, sex or ethnicity. Avoid attempts to identify people or to make decisions about individuals from these records.
+
+Report errors or requests to correct or remove data to [C.Lin28@newcastle.ac.uk](mailto:C.Lin28@newcastle.ac.uk).
 
 Language models assisted with finding candidate data sources and writing loaders. See the [paper](../paper/NatDrift2-KDD2027-ACM.pdf) for the research methods and tool disclosure, and the [license guide](DATA_LICENSES.md) for source-specific credit and reuse conditions.

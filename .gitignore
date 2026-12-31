@@ -1,14 +1,10 @@
 # Local workspaces, credentials, builds and downloads
-/private/
-/NatDrift-private/
 /tmp/
 /output/
 /reproduced/
 /rerun-*/
-/benchmark/earlier/
 /benchmark/results_custom/
 /benchmark/data/raw*/
-/benchmark/notes/original_code/
 **/__pycache__/
 *.py[cod]
 *.log

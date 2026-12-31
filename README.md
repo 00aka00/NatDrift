@@ -33,6 +33,18 @@ python benchmark/code/strict_events.py --out reproduced
 
 The [reproduction guide](benchmark/README.md) covers detector runs, tests and paper tables. To build the manuscript, run `latexmk -norc -pdf main.tex` in [paper/tex](paper/tex/).
 
+## Citation
+
+```bibtex
+@misc{lin2026natdrift,
+  author       = {Lin, Chenbo},
+  title        = {Judged on the Wrong Windows: Drift Detectors on Consecutive Records},
+  year         = {2026},
+  howpublished = {\url{https://github.com/00aka00/NatDrift}},
+  note         = {Preprint. NatDrift 2.1}
+}
+```
+
 ## Use and attribution
 
 Software is distributed under [MIT](LICENSE). Authored scores and results are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source datasets and the paper have separate terms. Consult the [source notices](benchmark/DATA_LICENSES.md) before reuse. Eight event inputs and 13 development inputs are omitted. The [machine-readable description](benchmark/croissant.json) accompanies the [source inventory](results/sources.csv).
@@ -40,3 +52,7 @@ Software is distributed under [MIT](LICENSE). Authored scores and results are av
 The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at www.retrosheet.org.
 
 Supported by National Energy SO Open Data. Housing & Development Board records are provided under the [Singapore Open Data Licence](https://data.gov.sg/open-data-licence).
+
+## Contact
+
+Send questions and corrections to [C.Lin28@newcastle.ac.uk](mailto:C.Lin28@newcastle.ac.uk). The [data guide](benchmark/DATASHEET.md#interpretation-and-responsible-use) lists the tables with demographic or location columns.

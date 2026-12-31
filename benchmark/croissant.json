@@ -50,6 +50,8 @@
   "conformsTo": "http://mlcommons.org/croissant/1.0",
   "name": "NatDrift",
   "version": "2.1.0",
+  "url": "https://github.com/00aka00/NatDrift",
+  "datePublished": "2026-12-31",
   "description": "NatDrift 2.1 contains 67 public tables with three dated periods per table and scores from up to 23 drift detectors. It compares consecutive and randomly sampled windows under injected changes and changes between periods. The chronological and whole-period splits use 1,500 fitting records. Code is MIT licensed, scores are CC BY 4.0 and source tables retain their own terms. See DATA_LICENSES.md and SOURCES.csv.",
   "license": "DATA_LICENSES.md",
   "distribution": [
